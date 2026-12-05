@@ -1,4 +1,6 @@
-export const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:3000';
+// Production build (Vercel) talks to the backend on the same domain under /api.
+export const API_URL =
+  process.env.REACT_APP_API_URL || (process.env.NODE_ENV === 'production' ? '/api' : 'http://localhost:3000');
 
 export interface Product {
   id: number;

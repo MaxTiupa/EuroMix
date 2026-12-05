@@ -57,3 +57,13 @@ npm run scraper
 | `GET /categories/:slug?lang=` | один розділ |
 | `GET /products?lang=&section=&category=&search=&minPrice=&maxPrice=&sort=&skip=&take=` | список товарів (без `section` — усі товари); `sort`: `price_asc`, `price_desc`, `name` |
 | `GET /products/:id?lang=` | товар + схожі товари |
+
+## Деплой на Vercel
+
+Увесь проєкт розгортається як **один** проєкт Vercel (налаштування — у `vercel.json`):
+
+- фронтенд збирається в статичний сайт (`frontend/build`);
+- бекенд NestJS працює як serverless-функція `api/index.js` → `backend/src/serverless.ts`, доступна на тому ж домені за адресою `/api/...` (наприклад, `/api/products?lang=en`);
+- у production-збірці фронтенд звертається до `/api`, тож змінні середовища не потрібні.
+
+У налаштуваннях проєкту Vercel: **Root Directory** — порожньо (корінь репозиторію), **Framework Preset** — `Other`. Кожен `git push` у `main` автоматично оновлює сайт.
