@@ -5,6 +5,7 @@ import Breadcrumbs from '../components/Breadcrumbs';
 import ProductCard from '../components/ProductCard';
 import { useAppData, useCart, useFetch } from '../hooks';
 import { useT } from '../i18n';
+import Icon from '../components/Icon';
 import NotFound from './NotFound';
 
 const TABS = ['tabAbout', 'tabSpecs', 'tabDelivery'] as const;
@@ -47,18 +48,20 @@ export default function Product() {
 
       <div className="product">
         <div className="product__gallery">
-          {product.image ? <img src={product.image} alt={product.name} /> : <span className="card__noimage">🛒</span>}
+          {product.image ? <img src={product.image} alt={product.name} /> : <span className="card__noimage">
+              <Icon name="bag" size={96} stroke={1} />
+            </span>}
         </div>
 
         <div className="product__info">
           <div className="buy-box">
             <div className={product.available ? 'status status--ok' : 'status'}>
-              {product.available ? `✓ ${t('inStock')}` : t('outOfStock')}
+              {product.available ? t('inStock') : t('outOfStock')}
             </div>
             <div className="buy-box__row">
               <div className="buy-box__price">{price(product.price)}</div>
               <button className={`btn btn--primary btn--buy ${inCart ? 'is-in-cart' : ''}`} onClick={() => add(product)}>
-                🛒 {inCart ? t('inCart') : t('buy')}
+                <Icon name={inCart ? 'check' : 'bag'} size={20} /> {inCart ? t('inCart') : t('buy')}
               </button>
             </div>
           </div>
@@ -108,13 +111,15 @@ export default function Product() {
           {(tab === 'tabDelivery' || tab === 'tabAbout') && store && (
             <div className="info-block">
               <h3>{t('deliveryTitle')}</h3>
-              <p>📍 {t('pickup')}: {store.address}</p>
               <p>
-                📞 {t('orderPhone')}: <a href={`tel:${store.phone.replace(/\s/g, '')}`}>{store.phone}</a>
+                <Icon name="pin" size={18} /> {t('pickup')}: {store.address}</p>
+              <p>
+                <Icon name="phone" size={18} /> {t('orderPhone')}: <a href={`tel:${store.phone.replace(/\s/g, '')}`}>{store.phone}</a>
               </p>
-              <p>🕘 {t('everyDay')} {store.workHours[0]?.from} – {store.workHours[0]?.till}</p>
               <p>
-                💳 {t('payment')}: {store.paymentMethods.map(paymentMethod).join(', ')}
+                <Icon name="clock" size={18} /> {t('everyDay')} {store.workHours[0]?.from} – {store.workHours[0]?.till}</p>
+              <p>
+                <Icon name="card" size={18} /> {t('payment')}: {store.paymentMethods.map(paymentMethod).join(', ')}
               </p>
             </div>
           )}

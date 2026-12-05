@@ -56,7 +56,7 @@ export default function CatalogMenu({ onClose }: { onClose: () => void }) {
               <div className="catalog-menu__subs">
                 {sections.map((s) => (
                   <Link key={s.id} to={`/catalog/${s.slug}`}>
-                    {s.icon} {s.name} <span className="muted">{s.productCount}</span>
+                    {s.name} <span className="muted">{s.productCount}</span>
                   </Link>
                 ))}
               </div>

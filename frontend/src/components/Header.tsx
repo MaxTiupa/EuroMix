@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-do
 import { cartTotals, useAppData, useCart } from '../hooks';
 import { useT } from '../i18n';
 import CatalogMenu from './CatalogMenu';
+import Icon from './Icon';
 import LanguageSwitcher from './LanguageSwitcher';
 
 export default function Header() {
@@ -16,6 +17,7 @@ export default function Header() {
   const setCartOpen = useCart((s) => s.setOpen);
   const { count } = cartTotals(items);
   const { t } = useT();
+  const hours = store?.workHours[0];
 
   // Close the catalog whenever the route changes.
   useEffect(() => {
@@ -30,6 +32,23 @@ export default function Header() {
 
   return (
     <header className="header">
+      {store && (
+        <div className="topbar">
+          <div className="container topbar__inner">
+            <span>
+              <Icon name="pin" size={14} /> {store.address}
+            </span>
+            {hours && (
+              <span>
+                <Icon name="clock" size={14} /> {t('everyDay')} {hours.from} – {hours.till}
+              </span>
+            )}
+            <a href={`tel:${store.phone.replace(/\s/g, '')}`}>
+              <Icon name="phone" size={14} /> {store.phone}
+            </a>
+          </div>
+        </div>
+      )}
       <div className="container header__inner">
         <Link to="/" className="logo">
           {store?.images.logo && <img src={store.images.logo} alt="" className="logo__img" />}
@@ -39,12 +58,14 @@ export default function Header() {
         </Link>
 
         <button className={`catalog-btn ${catalogOpen ? 'is-active' : ''}`} onClick={() => setCatalogOpen((v) => !v)}>
-          <span className="catalog-btn__icon">{catalogOpen ? '✕' : '☰'}</span>
+          <Icon name={catalogOpen ? 'close' : 'menu'} size={20} />
           <span className="catalog-btn__label">{t('catalog')}</span>
         </button>
 
         <form className="search" onSubmit={onSearch}>
-          <span className="search__icon">🔍</span>
+          <span className="search__icon">
+            <Icon name="search" size={18} />
+          </span>
           <input
             className="search__input"
             placeholder={t('searchPlaceholder')}
@@ -58,12 +79,16 @@ export default function Header() {
 
         <nav className="header__actions">
           <LanguageSwitcher />
-          <Link to="/contacts" className="header__action" title={t('contacts')}>
-            <span className="header__action-icon">📍</span>
+          <Link to="/contacts" className="header__action header__action--contacts" title={t('contacts')}>
+            <span className="header__action-icon">
+              <Icon name="pin" size={22} />
+            </span>
             <span className="header__action-label">{t('contacts')}</span>
           </Link>
           <button className="header__action" onClick={() => setCartOpen(true)} title={t('cart')}>
-            <span className="header__action-icon">🛒</span>
+            <span className="header__action-icon">
+              <Icon name="bag" size={22} />
+            </span>
             {count > 0 && <span className="badge">{count}</span>}
             <span className="header__action-label">{t('cart')}</span>
           </button>

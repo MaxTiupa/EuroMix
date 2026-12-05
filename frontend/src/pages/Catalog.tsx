@@ -109,7 +109,7 @@ export default function Catalog() {
         <div className="chips">
           {sections.map((s) => (
             <Link key={s.id} className="chip" to={`/catalog/${s.slug}`}>
-              {s.icon} {s.name}
+              {s.name}
             </Link>
           ))}
         </div>
@@ -141,11 +141,11 @@ export default function Catalog() {
           <div className="filter filter--list">
             <h4>{t('sections')}</h4>
             <Link className={`filter__link ${!slug && !isSearch ? 'is-active' : ''}`} to="/catalog">
-              🛍️ {t('allProducts')} <span className="muted">{totalAll}</span>
+              {t('allProducts')} <span className="muted">{totalAll}</span>
             </Link>
             {sections.map((s) => (
               <Link key={s.id} className={`filter__link ${s.slug === slug ? 'is-active' : ''}`} to={`/catalog/${s.slug}`}>
-                {s.icon} {s.name} <span className="muted">{s.productCount}</span>
+                {s.name} <span className="muted">{s.productCount}</span>
               </Link>
             ))}
           </div>

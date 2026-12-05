@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { cartTotals, useAppData, useCart } from '../hooks';
 import { useT } from '../i18n';
+import Icon from './Icon';
 
 export default function CartModal() {
   const { items, open, setOpen, setQty, remove, clear } = useCart();
@@ -24,13 +25,15 @@ export default function CartModal() {
         <div className="modal__header">
           <h2>{t('cart')}</h2>
           <button className="modal__close" onClick={() => setOpen(false)} aria-label={t('close')}>
-            ✕
+            <Icon name="close" size={22} />
           </button>
         </div>
 
         {items.length === 0 ? (
           <div className="cart-empty">
-            <div className="cart-empty__icon">🛒</div>
+            <div className="cart-empty__icon">
+              <Icon name="bag" size={72} stroke={1} />
+            </div>
             <h3>{t('cartEmpty')}</h3>
             <p>{t('cartEmptyHint')}</p>
           </div>
@@ -46,7 +49,7 @@ export default function CartModal() {
                     {product.name}
                   </Link>
                   <button className="cart-item__remove" onClick={() => remove(product.id)} title={t('remove')}>
-                    🗑
+                    <Icon name="trash" size={18} />
                   </button>
                   <div className="qty">
                     <button onClick={() => setQty(product.id, qty - 1)}>−</button>

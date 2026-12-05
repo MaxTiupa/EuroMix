@@ -5,6 +5,7 @@ import ProductCard from '../components/ProductCard';
 import Sidebar from '../components/Sidebar';
 import { useAppData, useFetch } from '../hooks';
 import { useT } from '../i18n';
+import Icon from '../components/Icon';
 
 /** One horizontal "shelf" of products from a section, like Rozetka's home page blocks. */
 function SectionShelf({ section }: { section: Section }) {
@@ -15,7 +16,7 @@ function SectionShelf({ section }: { section: Section }) {
     <section className="shelf">
       <div className="shelf__head">
         <h2>
-          {section.icon} {section.name}
+          {section.name}
         </h2>
         <Link to={`/catalog/${section.slug}`}>{t('viewAll')} ({section.productCount}) →</Link>
       </div>
@@ -39,10 +40,11 @@ export default function Home() {
       <div className="home__main">
         <div className="banner" style={store?.images.banner ? { backgroundImage: `url(${store.images.banner})` } : undefined}>
           <div className="banner__content">
+            {store && <span className="eyebrow">{store.address.split(',').slice(-2).join(' ·')}</span>}
             <h1>{store?.name || 'EuroMix Bazar'}</h1>
             <p>{t('storeTagline')}</p>
-            <Link to="/catalog" className="btn btn--primary">
-              {t('shopNow')}
+            <Link to="/catalog" className="btn btn--brass btn--lg">
+              {t('shopNow')} <Icon name="arrow" size={18} />
             </Link>
           </div>
         </div>

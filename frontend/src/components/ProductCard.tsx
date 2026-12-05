@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Product } from '../api';
 import { useCart } from '../hooks';
 import { useT } from '../i18n';
+import Icon from './Icon';
 
 export default function ProductCard({ product }: { product: Product }) {
   const add = useCart((s) => s.add);
@@ -15,7 +16,9 @@ export default function ProductCard({ product }: { product: Product }) {
         {product.image ? (
           <img src={product.thumbnail || product.image} alt={product.name} loading="lazy" />
         ) : (
-          <span className="card__noimage">🛒</span>
+          <span className="card__noimage">
+            <Icon name="bag" size={56} stroke={1} />
+          </span>
         )}
       </Link>
       <Link to={`/product/${product.id}`} className="card__title" title={product.name}>
@@ -29,7 +32,7 @@ export default function ProductCard({ product }: { product: Product }) {
           title={inCart ? t('addMore') : t('buy')}
           aria-label={t('addToCart')}
         >
-          {inCart ? '✓' : '🛒'}
+          <Icon name={inCart ? 'check' : 'bag'} size={20} />
         </button>
       </div>
       <div className="card__status">{product.available ? t('inStock') : t('outOfStock')}</div>

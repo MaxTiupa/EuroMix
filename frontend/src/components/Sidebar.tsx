@@ -30,7 +30,7 @@ export default function Sidebar() {
       </ul>
       {store && (
         <div className="sidebar__info">
-          <h4>📍 {t('ourStore')}</h4>
+          <h4>{t('ourStore')}</h4>
           <p>{store.address}</p>
           <p>
             <a href={`tel:${store.phone.replace(/\s/g, '')}`}>{store.phone}</a>
