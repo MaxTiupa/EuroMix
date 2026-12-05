@@ -1,0 +1,5016 @@
+{
+ "sections": {
+  "frozen": {
+   "uk": "Заморожені продукти",
+   "en": "Frozen food",
+   "ru": "Замороженные продукты",
+   "pl": "Mrożonki"
+  },
+  "meat-products": {
+   "uk": "М'ясні продукти",
+   "en": "Meat products",
+   "ru": "Мясные продукты",
+   "pl": "Wędliny i mięso"
+  },
+  "groats": {
+   "uk": "Крупи та макарони",
+   "en": "Grains & pasta",
+   "ru": "Крупы и макароны",
+   "pl": "Kasze i makarony"
+  },
+  "fish-products": {
+   "uk": "Рибні продукти",
+   "en": "Fish & seafood",
+   "ru": "Рыбные продукты",
+   "pl": "Ryby i owoce morza"
+  },
+  "snacks": {
+   "uk": "Снеки",
+   "en": "Snacks",
+   "ru": "Снеки",
+   "pl": "Przekąski"
+  },
+  "sauce": {
+   "uk": "Соуси та приправи",
+   "en": "Sauces & seasonings",
+   "ru": "Соусы и приправы",
+   "pl": "Sosy i przyprawy"
+  },
+  "milk-products": {
+   "uk": "Молочні продукти",
+   "en": "Dairy",
+   "ru": "Молочные продукты",
+   "pl": "Nabiał"
+  },
+  "beverages": {
+   "uk": "Напої",
+   "en": "Beverages",
+   "ru": "Напитки",
+   "pl": "Napoje"
+  },
+  "preserves": {
+   "uk": "Консервація",
+   "en": "Preserves",
+   "ru": "Консервация",
+   "pl": "Przetwory"
+  },
+  "soup": {
+   "uk": "Супи та локшина",
+   "en": "Soups & noodles",
+   "ru": "Супы и лапша",
+   "pl": "Zupy i makarony instant"
+  },
+  "dried-fruit-seeds": {
+   "uk": "Сухофрукти, насіння",
+   "en": "Dried fruit & seeds",
+   "ru": "Сухофрукты, семечки",
+   "pl": "Bakalie i pestki"
+  },
+  "hot-drinks": {
+   "uk": "Чай та кава",
+   "en": "Tea & coffee",
+   "ru": "Чай и кофе",
+   "pl": "Herbata i kawa"
+  },
+  "sweets": {
+   "uk": "Солодощі",
+   "en": "Sweets",
+   "ru": "Сладости",
+   "pl": "Słodycze"
+  },
+  "candy": {
+   "uk": "Цукерки",
+   "en": "Candy",
+   "ru": "Конфеты",
+   "pl": "Cukierki"
+  },
+  "baking-ingredients": {
+   "uk": "Для випічки",
+   "en": "Baking",
+   "ru": "Для выпечки",
+   "pl": "Do pieczenia"
+  },
+  "bread": {
+   "uk": "Хліб",
+   "en": "Bread",
+   "ru": "Хлеб",
+   "pl": "Pieczywo"
+  },
+  "svizhi-ovovhi": {
+   "uk": "Свіжі овочі",
+   "en": "Fresh vegetables",
+   "ru": "Свежие овощи",
+   "pl": "Świeże warzywa"
+  },
+  "non-food": {
+   "uk": "Непродовольчі товари",
+   "en": "Non-food",
+   "ru": "Непродовольственные товары",
+   "pl": "Artykuły niespożywcze"
+  }
+ },
+ "categories": {
+  "pelmeni-frozen": {
+   "uk": "Пельмені",
+   "en": "Pelmeni",
+   "ru": "Пельмени",
+   "pl": "Pielmieni"
+  },
+  "curd-snacks-frozen": {
+   "uk": "Сирки",
+   "en": "Curd bars",
+   "ru": "Сырки",
+   "pl": "Serki"
+  },
+  "snacks-frozen": {
+   "uk": "Млинці та сирники",
+   "en": "Crêpes & syrnyky",
+   "ru": "Блинчики и сырники",
+   "pl": "Naleśniki i syrniki"
+  },
+  "ice-cream": {
+   "uk": "Морозиво",
+   "en": "Ice cream",
+   "ru": "Мороженое",
+   "pl": "Lody"
+  },
+  "dumplings-frozen": {
+   "uk": "Вареники та хінкалі",
+   "en": "Varenyky & khinkali",
+   "ru": "Вареники и хинкали",
+   "pl": "Pierogi i chinkali"
+  },
+  "cakes-frozen": {
+   "uk": "Торти та тістечка",
+   "en": "Cakes & pastries",
+   "ru": "Торты и пирожные",
+   "pl": "Torty i ciastka"
+  },
+  "bread-frozen-lt": {
+   "uk": "Хліб заморожений (Литва)",
+   "en": "Frozen bread (LT)",
+   "ru": "Хлеб замороженный (Литва)",
+   "pl": "Pieczywo mrożone (LT)"
+  },
+  "mjaso-ta-ryba": {
+   "uk": "М'ясо та риба",
+   "en": "Meat & fish",
+   "ru": "Мясо и рыба",
+   "pl": "Mięso i ryby"
+  },
+  "cooked-sausages": {
+   "uk": "Ковбаси сирокопчені та напівкопчені",
+   "en": "Smoked sausages",
+   "ru": "Колбасы копчёные",
+   "pl": "Kiełbasy wędzone"
+  },
+  "boiled-sausage": {
+   "uk": "Ковбаси варені",
+   "en": "Boiled sausages",
+   "ru": "Колбасы варёные",
+   "pl": "Kiełbasy gotowane"
+  },
+  "sosysky": {
+   "uk": "Сосиски та сардельки",
+   "en": "Frankfurters & wieners",
+   "ru": "Сосиски и сардельки",
+   "pl": "Parówki i serdelki"
+  },
+  "pork-fat-and-bacon": {
+   "uk": "Сало та грудинка",
+   "en": "Salo & bacon",
+   "ru": "Сало и грудинка",
+   "pl": "Słonina i boczek"
+  },
+  "smoked-meat-products": {
+   "uk": "Копченості",
+   "en": "Smoked meats",
+   "ru": "Копчёности",
+   "pl": "Wędzonki"
+  },
+  "meat-snacks": {
+   "uk": "М'ясні снеки",
+   "en": "Meat snacks",
+   "ru": "Мясные снеки",
+   "pl": "Przekąski mięsne"
+  },
+  "canned-meat": {
+   "uk": "М'ясні консерви",
+   "en": "Canned meat",
+   "ru": "Мясные консервы",
+   "pl": "Konserwy mięsne"
+  },
+  "pasta": {
+   "uk": "Макарони",
+   "en": "Pasta",
+   "ru": "Макароны",
+   "pl": "Makarony"
+  },
+  "groats": {
+   "uk": "Крупи",
+   "en": "Grains",
+   "ru": "Крупы",
+   "pl": "Kasze"
+  },
+  "flour": {
+   "uk": "Борошно та крохмаль",
+   "en": "Flour & starch",
+   "ru": "Мука и крахмал",
+   "pl": "Mąka i skrobia"
+  },
+  "fish-products-and-sea-kale": {
+   "uk": "Ікра та морська капуста",
+   "en": "Roe & sea kale",
+   "ru": "Икра и морская капуста",
+   "pl": "Ikra i jarmuż morski"
+  },
+  "marinated-fish": {
+   "uk": "Мариновані риба та оселедець",
+   "en": "Marinated fish & herring",
+   "ru": "Маринованная рыба и сельдь",
+   "pl": "Ryby marynowane i śledzie"
+  },
+  "dried-fish": {
+   "uk": "В'ялена риба",
+   "en": "Dried fish",
+   "ru": "Вяленая рыба",
+   "pl": "Ryby suszone"
+  },
+  "canned-fish": {
+   "uk": "Рибні консерви",
+   "en": "Canned fish",
+   "ru": "Рыбные консервы",
+   "pl": "Konserwy rybne"
+  },
+  "smoked-fish": {
+   "uk": "Копчена риба",
+   "en": "Smoked fish",
+   "ru": "Копчёная рыба",
+   "pl": "Ryby wędzone"
+  },
+  "fish-snacks": {
+   "uk": "Рибні снеки",
+   "en": "Fish snacks",
+   "ru": "Рыбные снеки",
+   "pl": "Przekąski rybne"
+  },
+  "chips": {
+   "uk": "Чипси та сухарики",
+   "en": "Chips & croutons",
+   "ru": "Чипсы и сухарики",
+   "pl": "Chipsy i grzanki"
+  },
+  "snacks": {
+   "uk": "Насіння",
+   "en": "Sunflower seeds",
+   "ru": "Семечки",
+   "pl": "Pestki słonecznika"
+  },
+  "mayonez": {
+   "uk": "Майонез",
+   "en": "Mayonnaise",
+   "ru": "Майонез",
+   "pl": "Majonez"
+  },
+  "ketchup": {
+   "uk": "Кетчуп",
+   "en": "Ketchup",
+   "ru": "Кетчуп",
+   "pl": "Keczup"
+  },
+  "sous": {
+   "uk": "Соуси",
+   "en": "Sauces",
+   "ru": "Соусы",
+   "pl": "Sosy"
+  },
+  "girchytsia": {
+   "uk": "Гірчиця",
+   "en": "Mustard",
+   "ru": "Горчица",
+   "pl": "Musztarda"
+  },
+  "adzhyka": {
+   "uk": "Аджика та томатна паста",
+   "en": "Adjika & tomato paste",
+   "ru": "Аджика и томатная паста",
+   "pl": "Adżika i koncentrat pomidorowy"
+  },
+  "priprava": {
+   "uk": "Приправи",
+   "en": "Seasonings",
+   "ru": "Приправы",
+   "pl": "Przyprawy"
+  },
+  "milk-products": {
+   "uk": "Кисломолочний сир та сметана",
+   "en": "Cottage cheese & sour cream",
+   "ru": "Творог и сметана",
+   "pl": "Twaróg i śmietana"
+  },
+  "milk-and-kefir": {
+   "uk": "Молоко, кефір, ряжанка",
+   "en": "Milk, kefir & ryazhenka",
+   "ru": "Молоко, кефир, ряженка",
+   "pl": "Mleko, kefir, riażenka"
+  },
+  "butter": {
+   "uk": "Вершкове масло",
+   "en": "Butter",
+   "ru": "Сливочное масло",
+   "pl": "Masło"
+  },
+  "canned-milk-products": {
+   "uk": "Згущене молоко",
+   "en": "Condensed milk",
+   "ru": "Сгущённое молоко",
+   "pl": "Mleko skondensowane"
+  },
+  "cheese": {
+   "uk": "Сири",
+   "en": "Cheese",
+   "ru": "Сыры",
+   "pl": "Sery"
+  },
+  "juice": {
+   "uk": "Соки",
+   "en": "Juice",
+   "ru": "Соки",
+   "pl": "Soki"
+  },
+  "soft-drinks": {
+   "uk": "Безалкогольні напої",
+   "en": "Soft drinks",
+   "ru": "Безалкогольные напитки",
+   "pl": "Napoje bezalkoholowe"
+  },
+  "mineral-water": {
+   "uk": "Мінеральна вода",
+   "en": "Mineral water",
+   "ru": "Минеральная вода",
+   "pl": "Woda mineralna"
+  },
+  "energy-drinks": {
+   "uk": "Енергетики",
+   "en": "Energy drinks",
+   "ru": "Энергетики",
+   "pl": "Napoje energetyczne"
+  },
+  "kvas-fermented-beverages": {
+   "uk": "Квас",
+   "en": "Kvass",
+   "ru": "Квас",
+   "pl": "Kwas chlebowy"
+  },
+  "beer": {
+   "uk": "Пиво",
+   "en": "Beer",
+   "ru": "Пиво",
+   "pl": "Piwo"
+  },
+  "table-water-still": {
+   "uk": "Вода негазована",
+   "en": "Still water",
+   "ru": "Вода негазированная",
+   "pl": "Woda niegazowana"
+  },
+  "strong-alcoholic-drinks": {
+   "uk": "Міцний алкоголь",
+   "en": "Spirits",
+   "ru": "Крепкий алкоголь",
+   "pl": "Alkohole mocne"
+  },
+  "light-alcogolic-drinks": {
+   "uk": "Слабоалкогольні напої",
+   "en": "Low-alcohol drinks",
+   "ru": "Слабоалкогольные напитки",
+   "pl": "Napoje niskoalkoholowe"
+  },
+  "pickles": {
+   "uk": "Соління",
+   "en": "Pickles",
+   "ru": "Соления",
+   "pl": "Kiszonki"
+  },
+  "canned-vegetables": {
+   "uk": "Овочеві консерви",
+   "en": "Canned vegetables",
+   "ru": "Овощные консервы",
+   "pl": "Konserwy warzywne"
+  },
+  "soup": {
+   "uk": "Супи та локшина",
+   "en": "Soups & noodles",
+   "ru": "Супы и лапша",
+   "pl": "Zupy i makarony instant"
+  },
+  "seeds": {
+   "uk": "Насіння",
+   "en": "Seeds",
+   "ru": "Семечки",
+   "pl": "Pestki"
+  },
+  "coffee": {
+   "uk": "Кава",
+   "en": "Coffee",
+   "ru": "Кофе",
+   "pl": "Kawa"
+  },
+  "jacobs-coffee": {
+   "uk": "Кава Jacobs",
+   "en": "Jacobs coffee",
+   "ru": "Кофе Jacobs",
+   "pl": "Kawa Jacobs"
+  },
+  "tea": {
+   "uk": "Чай",
+   "en": "Tea",
+   "ru": "Чай",
+   "pl": "Herbata"
+  },
+  "waffles": {
+   "uk": "Вафлі та бісквіти",
+   "en": "Wafers & sponge cakes",
+   "ru": "Вафли и бисквиты",
+   "pl": "Wafle i biszkopty"
+  },
+  "marshmallow": {
+   "uk": "Зефір",
+   "en": "Zefir (marshmallow)",
+   "ru": "Зефир",
+   "pl": "Pianki zefir"
+  },
+  "marmalade": {
+   "uk": "Мармелад",
+   "en": "Marmalade",
+   "ru": "Мармелад",
+   "pl": "Żelki i marmolada"
+  },
+  "biscuits": {
+   "uk": "Печиво та пряники",
+   "en": "Cookies & gingerbread",
+   "ru": "Печенье и пряники",
+   "pl": "Ciastka i pierniki"
+  },
+  "pop-corn": {
+   "uk": "Кукурудзяні палички",
+   "en": "Sweet corn sticks",
+   "ru": "Кукурузные палочки",
+   "pl": "Chrupki kukurydziane"
+  },
+  "halva": {
+   "uk": "Халва",
+   "en": "Halva",
+   "ru": "Халва",
+   "pl": "Chałwa"
+  },
+  "lokum": {
+   "uk": "Лукум",
+   "en": "Turkish delight",
+   "ru": "Лукум",
+   "pl": "Rachatłukum"
+  },
+  "chocolate": {
+   "uk": "Шоколад",
+   "en": "Chocolate",
+   "ru": "Шоколад",
+   "pl": "Czekolada"
+  },
+  "corn-sticks": {
+   "uk": "Кукурудзяні палички",
+   "en": "Corn sticks",
+   "ru": "Кукурузные палочки",
+   "pl": "Chrupki kukurydziane"
+  },
+  "lollipop": {
+   "uk": "Льодяники",
+   "en": "Lollipops",
+   "ru": "Леденцы",
+   "pl": "Lizaki"
+  },
+  "candy-90kr-kg": {
+   "uk": "Цукерки 90 kr/кг",
+   "en": "Candy 90 kr/kg",
+   "ru": "Конфеты 90 kr/кг",
+   "pl": "Cukierki 90 kr/kg"
+  },
+  "candy-130kr-kg": {
+   "uk": "Цукерки 130 kr/кг",
+   "en": "Candy 130 kr/kg",
+   "ru": "Конфеты 130 kr/кг",
+   "pl": "Cukierki 130 kr/kg"
+  },
+  "candy-160-kr-kg": {
+   "uk": "Цукерки 160 kr/кг",
+   "en": "Candy 160 kr/kg",
+   "ru": "Конфеты 160 kr/кг",
+   "pl": "Cukierki 160 kr/kg"
+  },
+  "boxes": {
+   "uk": "Цукерки в коробках",
+   "en": "Boxed chocolates",
+   "ru": "Конфеты в коробках",
+   "pl": "Bombonierki"
+  },
+  "baking-ingredients": {
+   "uk": "Інгредієнти для випічки",
+   "en": "Baking ingredients",
+   "ru": "Ингредиенты для выпечки",
+   "pl": "Składniki do pieczenia"
+  },
+  "oil": {
+   "uk": "Олія",
+   "en": "Oil",
+   "ru": "Масло растительное",
+   "pl": "Olej"
+  },
+  "bread-fresh-pl": {
+   "uk": "Свіжий хліб",
+   "en": "Fresh bread",
+   "ru": "Свежий хлеб",
+   "pl": "Świeże pieczywo"
+  },
+  "ovochi": {
+   "uk": "Овочі",
+   "en": "Vegetables",
+   "ru": "Овощи",
+   "pl": "Warzywa"
+  },
+  "mylo": {
+   "uk": "Мило",
+   "en": "Soap",
+   "ru": "Мыло",
+   "pl": "Mydło"
+  }
+ },
+ "products": {
+  "puzata-hata-pelmeni-svinina-govyadina900g": {
+   "name": {
+    "uk": "Пузата Хата пельмені зі свининою та яловичиною, 900 г",
+    "en": "Puzata Hata pelmeni with pork and beef, 900 g",
+    "ru": "Пузата Хата пельмени со свининой и говядиной, 900 г",
+    "pl": "Puzata Hata pielmieni z wieprzowiną i wołowiną, 900 g"
+   }
+  },
+  "pasaka-syrok-v-shokoladi-cherry": {
+   "name": {
+    "uk": "Pasaka сирок у шоколаді з вишнею",
+    "en": "Pasaka chocolate-glazed curd bar, cherry",
+    "ru": "Pasaka сырок в шоколаде с вишней",
+    "pl": "Pasaka serek w czekoladzie, wiśnia"
+   }
+  },
+  "roshen-kievski-tort-850gr": {
+   "name": {
+    "uk": "Roshen Київський торт, 850 г",
+    "en": "Roshen Kyiv Cake, 850 g",
+    "ru": "Roshen Киевский торт, 850 г",
+    "pl": "Roshen tort Kijowski, 850 g"
+   }
+  },
+  "hortex-vishnya-vishya-bez-kostochek-450gr": {
+   "name": {
+    "uk": "Hortex вишня без кісточок заморожена, 450 г",
+    "en": "Hortex pitted cherries, frozen, 450 g",
+    "ru": "Hortex вишня без косточек замороженная, 450 г",
+    "pl": "Hortex wiśnie bez pestek mrożone, 450 g"
+   }
+  },
+  "puzata-hata-vareniki-vishnya-900g": {
+   "name": {
+    "uk": "Пузата Хата вареники з вишнею, 900 г",
+    "en": "Puzata Hata varenyky with cherries, 900 g",
+    "ru": "Пузата Хата вареники с вишней, 900 г",
+    "pl": "Puzata Hata pierogi z wiśniami, 900 g"
+   }
+  },
+  "syrnyky-500g": {
+   "name": {
+    "uk": "Сирники, 500 г",
+    "en": "Syrnyky (cottage cheese pancakes), 500 g",
+    "ru": "Сырники, 500 г",
+    "pl": "Syrniki (placuszki twarogowe), 500 g"
+   }
+  },
+  "puzata-hata-pelmeni-svinina-900gr-424": {
+   "name": {
+    "uk": "Пузата Хата пельмені зі свининою, 900 г",
+    "en": "Puzata Hata pelmeni with pork, 900 g",
+    "ru": "Пузата Хата пельмени со свининой, 900 г",
+    "pl": "Puzata Hata pielmieni z wieprzowiną, 900 g"
+   },
+   "description": {
+    "uk": "Пельмені",
+    "en": "Pelmeni",
+    "ru": "Пельмени",
+    "pl": "Pielmieni"
+   }
+  },
+  "pasaka-syrok-v-shokoladi-blueberry": {
+   "name": {
+    "uk": "Pasaka сирок у шоколаді з чорницею",
+    "en": "Pasaka chocolate-glazed curd bar, blueberry",
+    "ru": "Pasaka сырок в шоколаде с черникой",
+    "pl": "Pasaka serek w czekoladzie, borówka"
+   }
+  },
+  "roshen-kyevski-tort-450-g": {
+   "name": {
+    "uk": "Roshen Київський торт, 450 г",
+    "en": "Roshen Kyiv Cake, 450 g",
+    "ru": "Roshen Киевский торт, 450 г",
+    "pl": "Roshen tort Kijowski, 450 g"
+   }
+  },
+  "proste-historie-vishya-bez-kostochek-450gr": {
+   "name": {
+    "uk": "Proste Historie вишня без кісточок заморожена, 450 г",
+    "en": "Proste Historie pitted cherries, frozen, 450 g",
+    "ru": "Proste Historie вишня без косточек замороженная, 450 г",
+    "pl": "Proste Historie wiśnie bez pestek mrożone, 450 g"
+   }
+  },
+  "puzata-hata-vareniki-kartoplya-zybulya-900g": {
+   "name": {
+    "uk": "Пузата Хата вареники з картоплею та цибулею, 900 г",
+    "en": "Puzata Hata varenyky with potato and onion, 900 g",
+    "ru": "Пузата Хата вареники с картофелем и луком, 900 г",
+    "pl": "Puzata Hata pierogi z ziemniakami i cebulą, 900 g"
+   }
+  },
+  "mlyntsi-z-tworogom-500g": {
+   "name": {
+    "uk": "Млинці з сиром, 500 г",
+    "en": "Crêpes with cottage cheese, 500 g",
+    "ru": "Блинчики с творогом, 500 г",
+    "pl": "Naleśniki z twarogiem, 500 g"
+   }
+  },
+  "germes-vareniki-s-kartoshkoy-450gr": {
+   "name": {
+    "uk": "Germes вареники з картоплею, 450 г",
+    "en": "Germes varenyky with potato, 450 g",
+    "ru": "Germes вареники с картошкой, 450 г",
+    "pl": "Germes pierogi z ziemniakami, 450 g"
+   }
+  },
+  "pasaka-syrok-v-shokoladi-candy": {
+   "name": {
+    "uk": "Pasaka сирок у шоколаді «Candy»",
+    "en": "Pasaka chocolate-glazed curd bar, Candy",
+    "ru": "Pasaka сырок в шоколаде «Candy»",
+    "pl": "Pasaka serek w czekoladzie, Candy"
+   }
+  },
+  "roshen-tort-truffle-550gr": {
+   "name": {
+    "uk": "Roshen торт «Трюфельний», 550 г",
+    "en": "Roshen Truffle Cake, 550 g",
+    "ru": "Roshen торт «Трюфельный», 550 г",
+    "pl": "Roshen tort truflowy, 550 g"
+   }
+  },
+  "rud-morozyvo-100-stakanchik": {
+   "name": {
+    "uk": "Рудь морозиво «100%» у стаканчику",
+    "en": "Rud ice cream \"100%\" in a cup",
+    "ru": "Рудь мороженое «100%» в стаканчике",
+    "pl": "Rud lody „100%” w kubku"
+   }
+  },
+  "myaso-krolya-morozhene-1.3kg": {
+   "name": {
+    "uk": "М'ясо кролика заморожене, 1,3 кг",
+    "en": "Frozen rabbit meat, 1.3 kg",
+    "ru": "Мясо кролика замороженное, 1,3 кг",
+    "pl": "Mięso królika mrożone, 1,3 kg"
+   }
+  },
+  "mlyntsi-z-mjasom-500g": {
+   "name": {
+    "uk": "Млинці з м'ясом, 500 г",
+    "en": "Crêpes with meat, 500 g",
+    "ru": "Блинчики с мясом, 500 г",
+    "pl": "Naleśniki z mięsem, 500 g"
+   }
+  },
+  "pasaka-syrok-v-shokoladi-belgian-chocolate": {
+   "name": {
+    "uk": "Pasaka сирок у бельгійському шоколаді",
+    "en": "Pasaka curd bar in Belgian chocolate",
+    "ru": "Pasaka сырок в бельгийском шоколаде",
+    "pl": "Pasaka serek w belgijskiej czekoladzie"
+   }
+  },
+  "tarta-legenda-kieva-cake-450gr": {
+   "name": {
+    "uk": "Tarta торт «Легенда Києва», 450 г",
+    "en": "Tarta \"Legend of Kyiv\" cake, 450 g",
+    "ru": "Tarta торт «Легенда Киева», 450 г",
+    "pl": "Tarta tort „Legenda Kijowa”, 450 g"
+   }
+  },
+  "rud-morozyvo-100-931": {
+   "name": {
+    "uk": "Рудь морозиво «100%»",
+    "en": "Rud ice cream \"100%\"",
+    "ru": "Рудь мороженое «100%»",
+    "pl": "Rud lody „100%”"
+   }
+  },
+  "shenel-svynyachi-kopyta-na-holodez-price-za-kg": {
+   "name": {
+    "uk": "Shenel свинячі ніжки на холодець (ціна за кг)",
+    "en": "Shenel pork trotters for aspic (price per kg)",
+    "ru": "Shenel свиные ножки на холодец (цена за кг)",
+    "pl": "Shenel nóżki wieprzowe na galaretę (cena za kg)"
+   }
+  },
+  "mlyntsi-z-shunkoju-ta-syrom-500g": {
+   "name": {
+    "uk": "Млинці з шинкою та сиром, 500 г",
+    "en": "Crêpes with ham and cheese, 500 g",
+    "ru": "Блинчики с ветчиной и сыром, 500 г",
+    "pl": "Naleśniki z szynką i serem, 500 g"
+   }
+  },
+  "germes-peimeni-retro-1kg": {
+   "name": {
+    "uk": "Germes пельмені «Ретро», 1 кг",
+    "en": "Germes pelmeni \"Retro\", 1 kg",
+    "ru": "Germes пельмени «Ретро», 1 кг",
+    "pl": "Germes pielmieni „Retro”, 1 kg"
+   },
+   "description": {
+    "uk": "Свинина та яловичина",
+    "en": "Pork and beef",
+    "ru": "Свинина и говядина",
+    "pl": "Wieprzowina i wołowina"
+   }
+  },
+  "germes-pelmeni-s-indyushatina-450-gr": {
+   "name": {
+    "uk": "Germes пельмені з індичатиною, 450 г",
+    "en": "Germes pelmeni with turkey, 450 g",
+    "ru": "Germes пельмени с индюшатиной, 450 г",
+    "pl": "Germes pielmieni z indykiem, 450 g"
+   }
+  },
+  "marlenka-medovik-classic-800gr": {
+   "name": {
+    "uk": "Marlenka медовик класичний, 800 г",
+    "en": "Marlenka honey cake Classic, 800 g",
+    "ru": "Marlenka медовик классический, 800 г",
+    "pl": "Marlenka tort miodowy klasyczny, 800 g"
+   }
+  },
+  "nostalgie-style-plombir-6st": {
+   "name": {
+    "uk": "Nostalgie Style пломбір, 6 шт",
+    "en": "Nostalgie Style plombir ice cream, 6 pcs",
+    "ru": "Nostalgie Style пломбир, 6 шт",
+    "pl": "Nostalgie Style lody plombir, 6 szt."
+   }
+  },
+  "pasaka-syrok-v-shokoladi-poppy-seeds": {
+   "name": {
+    "uk": "Pasaka сирок у шоколаді з маком",
+    "en": "Pasaka chocolate-glazed curd bar, poppy seed",
+    "ru": "Pasaka сырок в шоколаде с маком",
+    "pl": "Pasaka serek w czekoladzie z makiem"
+   }
+  },
+  "germes-varenyky-z-tvorogom-450g": {
+   "name": {
+    "uk": "Germes вареники з сиром, 450 г",
+    "en": "Germes varenyky with cottage cheese, 450 g",
+    "ru": "Germes вареники с творогом, 450 г",
+    "pl": "Germes pierogi z twarogiem, 450 g"
+   }
+  },
+  "pechen-kuryacha-0.5kg": {
+   "name": {
+    "uk": "Печінка куряча, 0,5 кг",
+    "en": "Chicken liver, 0.5 kg",
+    "ru": "Печень куриная, 0,5 кг",
+    "pl": "Wątróbka drobiowa, 0,5 kg"
+   }
+  },
+  "vse-bude-dobre-pelmeni-svinina-1kg": {
+   "name": {
+    "uk": "Все буде добре пельмені зі свининою, 1 кг",
+    "en": "Vse Bude Dobre pelmeni with pork, 1 kg",
+    "ru": "Все буде добре пельмени со свининой, 1 кг",
+    "pl": "Vse Bude Dobre pielmieni z wieprzowiną, 1 kg"
+   }
+  },
+  "marlenka-napoleonky-300g": {
+   "name": {
+    "uk": "Marlenka тістечка «Наполеон», 300 г",
+    "en": "Marlenka Napoleon pastries, 300 g",
+    "ru": "Marlenka пирожные «Наполеон», 300 г",
+    "pl": "Marlenka ciastka „Napoleonki”, 300 g"
+   }
+  },
+  "espresso-mlynci-z-subproduktamy": {
+   "name": {
+    "uk": "Espresso млинці з субпродуктами",
+    "en": "Espresso crêpes with offal",
+    "ru": "Espresso блинчики с субпродуктами",
+    "pl": "Espresso naleśniki z podrobami"
+   }
+  },
+  "pasaka-syrok-v-shokoladi-with-candy": {
+   "name": {
+    "uk": "Pasaka сирок у шоколаді з цукерками",
+    "en": "Pasaka chocolate-glazed curd bar with candy pieces",
+    "ru": "Pasaka сырок в шоколаде с конфетами",
+    "pl": "Pasaka serek w czekoladzie z cukierkami"
+   }
+  },
+  "bkk-eklery-zgushene-moloko-6ps": {
+   "name": {
+    "uk": "БКК еклери зі згущеним молоком, 6 шт",
+    "en": "BKK éclairs with condensed milk, 6 pcs",
+    "ru": "БКК эклеры со сгущённым молоком, 6 шт",
+    "pl": "BKK eklery z mlekiem skondensowanym, 6 szt."
+   }
+  },
+  "nostalgie-style-morozyvo-plombir-stakanchik": {
+   "name": {
+    "uk": "Nostalgie Style морозиво пломбір у стаканчику",
+    "en": "Nostalgie Style plombir ice cream in a cup",
+    "ru": "Nostalgie Style мороженое пломбир в стаканчике",
+    "pl": "Nostalgie Style lody plombir w kubku"
+   }
+  },
+  "zheludki-0.5kg": {
+   "name": {
+    "uk": "Шлунки курячі, 0,5 кг",
+    "en": "Chicken gizzards, 0.5 kg",
+    "ru": "Желудки куриные, 0,5 кг",
+    "pl": "Żołądki drobiowe, 0,5 kg"
+   }
+  },
+  "dovgan-mlynci-z-vyshnjamy": {
+   "name": {
+    "uk": "Довгань млинці з вишнями",
+    "en": "Dovgan crêpes with cherries",
+    "ru": "Довгань блинчики с вишней",
+    "pl": "Dovgan naleśniki z wiśniami"
+   }
+  },
+  "karums-syrok-vanilla": {
+   "name": {
+    "uk": "Karums сирок ванільний",
+    "en": "Karums curd bar, vanilla",
+    "ru": "Karums сырок ванильный",
+    "pl": "Karums serek waniliowy"
+   }
+  },
+  "berger-pelmeni-ukrainskie-2kg": {
+   "name": {
+    "uk": "Berger пельмені «Українські», 2 кг",
+    "en": "Berger \"Ukrainian\" pelmeni, 2 kg",
+    "ru": "Berger пельмени «Украинские», 2 кг",
+    "pl": "Berger pielmieni „Ukraińskie”, 2 kg"
+   }
+  },
+  "bkk-eklery-zkremom-6ps": {
+   "name": {
+    "uk": "БКК еклери з кремом, 6 шт",
+    "en": "BKK éclairs with cream, 6 pcs",
+    "ru": "БКК эклеры с кремом, 6 шт",
+    "pl": "BKK eklery z kremem, 6 szt."
+   }
+  },
+  "limo-morozyvo-klasychne-bile-stakanchik": {
+   "name": {
+    "uk": "Limo морозиво класичне біле у стаканчику",
+    "en": "Limo classic white ice cream in a cup",
+    "ru": "Limo мороженое классическое белое в стаканчике",
+    "pl": "Limo lody klasyczne białe w kubku"
+   }
+  },
+  "karums-syrok-v-shokoladi-chokolade": {
+   "name": {
+    "uk": "Karums сирок у шоколаді, шоколадний",
+    "en": "Karums curd bar in chocolate, chocolate flavour",
+    "ru": "Karums сырок в шоколаде, шоколадный",
+    "pl": "Karums serek w czekoladzie, czekoladowy"
+   }
+  },
+  "berger-pelmeni-uralskie-2kg": {
+   "name": {
+    "uk": "Berger пельмені «Уральські», 2 кг",
+    "en": "Berger \"Ural\" pelmeni, 2 kg",
+    "ru": "Berger пельмени «Уральские», 2 кг",
+    "pl": "Berger pielmieni „Uralskie”, 2 kg"
+   }
+  },
+  "medaus-medovik-cake-1kg": {
+   "name": {
+    "uk": "Medaus торт-медовик, 1 кг",
+    "en": "Medaus honey cake, 1 kg",
+    "ru": "Medaus торт-медовик, 1 кг",
+    "pl": "Medaus tort miodowy, 1 kg"
+   }
+  },
+  "roshen-tort-grilyazh-450g": {
+   "name": {
+    "uk": "Roshen торт «Гриляж», 450 г",
+    "en": "Roshen \"Grillage\" cake, 450 g",
+    "ru": "Roshen торт «Грильяж», 450 г",
+    "pl": "Roshen tort „Grylaż”, 450 g"
+   }
+  },
+  "karums-syrok-v-shokoladi-makovy": {
+   "name": {
+    "uk": "Karums сирок у шоколаді з маком",
+    "en": "Karums curd bar in chocolate, poppy seed",
+    "ru": "Karums сырок в шоколаде с маком",
+    "pl": "Karums serek w czekoladzie z makiem"
+   }
+  },
+  "getiko-xek-price-za-kg": {
+   "name": {
+    "uk": "Getiko хек (ціна за кг)",
+    "en": "Getiko hake (price per kg)",
+    "ru": "Getiko хек (цена за кг)",
+    "pl": "Getiko morszczuk (cena za kg)"
+   },
+   "description": {
+    "uk": "Заморожений",
+    "en": "Frozen",
+    "ru": "Замороженный",
+    "pl": "Mrożony"
+   }
+  },
+  "bila-bereza-plombir-stakanchik": {
+   "name": {
+    "uk": "Біла Береза пломбір у стаканчику",
+    "en": "Bila Bereza plombir ice cream in a cup",
+    "ru": "Белая Берёза пломбир в стаканчике",
+    "pl": "Bila Bereza lody plombir w kubku"
+   }
+  },
+  "bkk-kiev-cake-1-kg": {
+   "name": {
+    "uk": "БКК Київський торт, 1 кг",
+    "en": "BKK Kyiv Cake, 1 kg",
+    "ru": "БКК Киевский торт, 1 кг",
+    "pl": "BKK tort Kijowski, 1 kg"
+   }
+  },
+  "fishland-skumbriya-price-za-kg": {
+   "name": {
+    "uk": "Fishland скумбрія (ціна за кг)",
+    "en": "Fishland mackerel (price per kg)",
+    "ru": "Fishland скумбрия (цена за кг)",
+    "pl": "Fishland makrela (cena za kg)"
+   },
+   "description": {
+    "uk": "Заморожена, 2 шт в упаковці",
+    "en": "Frozen, 2 pieces per pack",
+    "ru": "Замороженная, 2 шт в упаковке",
+    "pl": "Mrożona, 2 szt. w opakowaniu"
+   }
+  },
+  "lasunka-stakan-velykan-plombir": {
+   "name": {
+    "uk": "Ласунка «Стакан-велетень» пломбір",
+    "en": "Lasunka \"Giant Cup\" plombir ice cream",
+    "ru": "Ласунка «Стакан-великан» пломбир",
+    "pl": "Lasunka „Kubek-olbrzym” lody plombir"
+   }
+  },
+  "veladis-karas-1kg": {
+   "name": {
+    "uk": "Veladis карась, 1 кг",
+    "en": "Veladis crucian carp, 1 kg",
+    "ru": "Veladis карась, 1 кг",
+    "pl": "Veladis karaś, 1 kg"
+   }
+  },
+  "lasunka-stakan-velykan-vyshnja-abrikos": {
+   "name": {
+    "uk": "Ласунка «Стакан-велетень» вишня-абрикос",
+    "en": "Lasunka \"Giant Cup\" cherry & apricot",
+    "ru": "Ласунка «Стакан-великан» вишня-абрикос",
+    "pl": "Lasunka „Kubek-olbrzym” wiśnia-morela"
+   }
+  },
+  "roshen-praga-520g": {
+   "name": {
+    "uk": "Roshen торт «Прага», 520 г",
+    "en": "Roshen \"Praha\" cake, 520 g",
+    "ru": "Roshen торт «Прага», 520 г",
+    "pl": "Roshen tort „Praga”, 520 g"
+   }
+  },
+  "karums-syrok-v-shokoladi-z-zhele": {
+   "name": {
+    "uk": "Karums сирок у шоколаді з желе",
+    "en": "Karums curd bar in chocolate with jelly",
+    "ru": "Karums сырок в шоколаде с желе",
+    "pl": "Karums serek w czekoladzie z galaretką"
+   }
+  },
+  "tree-beers-konus-mango": {
+   "name": {
+    "uk": "Три Ведмеді ріжок «Манго»",
+    "en": "Tri Vedmedi ice cream cone, mango",
+    "ru": "Три Ведмеді рожок «Манго»",
+    "pl": "Tri Vedmedi rożek, mango"
+   }
+  },
+  "rohen-4-styhii-850g": {
+   "name": {
+    "uk": "Roshen торт «4 стихії», 850 г",
+    "en": "Roshen \"4 Elements\" cake, 850 g",
+    "ru": "Roshen торт «4 стихии», 850 г",
+    "pl": "Roshen tort „4 żywioły”, 850 g"
+   }
+  },
+  "skumbrija-vagova-1kg": {
+   "name": {
+    "uk": "Скумбрія вагова, 1 кг",
+    "en": "Mackerel, by weight, 1 kg",
+    "ru": "Скумбрия весовая, 1 кг",
+    "pl": "Makrela na wagę, 1 kg"
+   }
+  },
+  "vici-khinkali-400g": {
+   "name": {
+    "uk": "Vici хінкалі, 400 г",
+    "en": "Vici khinkali, 400 g",
+    "ru": "Vici хинкали, 400 г",
+    "pl": "Vici chinkali, 400 g"
+   },
+   "description": {
+    "uk": "Свинина та яловичина",
+    "en": "Pork and beef",
+    "ru": "Свинина и говядина",
+    "pl": "Wieprzowina i wołowina"
+   }
+  },
+  "tree-beers-konus-malyna-goluba": {
+   "name": {
+    "uk": "Три Ведмеді ріжок «Блакитна малина»",
+    "en": "Tri Vedmedi ice cream cone, blue raspberry",
+    "ru": "Три Ведмеді рожок «Голубая малина»",
+    "pl": "Tri Vedmedi rożek, niebieska malina"
+   }
+  },
+  "tarta-eklery-z-kremom-5st": {
+   "name": {
+    "uk": "Tarta еклери з кремом, 5 шт",
+    "en": "Tarta éclairs with cream, 5 pcs",
+    "ru": "Tarta эклеры с кремом, 5 шт",
+    "pl": "Tarta eklery z kremem, 5 szt."
+   }
+  },
+  "tree-beers-konus-jagidne": {
+   "name": {
+    "uk": "Три Ведмеді ріжок ягідний",
+    "en": "Tri Vedmedi ice cream cone, berry",
+    "ru": "Три Ведмеді рожок ягодный",
+    "pl": "Tri Vedmedi rożek jagodowy"
+   }
+  },
+  "tarta-eklery-karamel-5st": {
+   "name": {
+    "uk": "Tarta еклери з карамеллю, 5 шт",
+    "en": "Tarta caramel éclairs, 5 pcs",
+    "ru": "Tarta эклеры с карамелью, 5 шт",
+    "pl": "Tarta eklery karmelowe, 5 szt."
+   }
+  },
+  "ludex-pelmeni-govyadina-1kg": {
+   "name": {
+    "uk": "Ludex пельмені з яловичиною, 1 кг",
+    "en": "Ludex pelmeni with beef, 1 kg",
+    "ru": "Ludex пельмени с говядиной, 1 кг",
+    "pl": "Ludex pielmieni z wołowiną, 1 kg"
+   }
+  },
+  "tree-beers-konus-gorihy-chocolate": {
+   "name": {
+    "uk": "Три Ведмеді ріжок горіхи-шоколад",
+    "en": "Tri Vedmedi ice cream cone, nuts & chocolate",
+    "ru": "Три Ведмеді рожок орехи-шоколад",
+    "pl": "Tri Vedmedi rożek, orzechy i czekolada"
+   }
+  },
+  "tarta-griliaj": {
+   "name": {
+    "uk": "Tarta торт «Гриляж»",
+    "en": "Tarta \"Grillage\" cake",
+    "ru": "Tarta торт «Грильяж»",
+    "pl": "Tarta tort „Grylaż”"
+   }
+  },
+  "liutukas-pelmeni-ukrainski-svinina-1.75kg": {
+   "name": {
+    "uk": "Liutukas пельмені «Українські» зі свининою, 1,75 кг",
+    "en": "Liutukas \"Ukrainian\" pelmeni with pork, 1.75 kg",
+    "ru": "Liutukas пельмени «Украинские» со свининой, 1,75 кг",
+    "pl": "Liutukas pielmieni „Ukraińskie” z wieprzowiną, 1,75 kg"
+   }
+  },
+  "mishka-pelmeni-svinina-1kg": {
+   "name": {
+    "uk": "Mishka пельмені зі свининою, 1 кг",
+    "en": "Mishka pelmeni with pork, 1 kg",
+    "ru": "Mishka пельмени со свининой, 1 кг",
+    "pl": "Mishka pielmieni z wieprzowiną, 1 kg"
+   }
+  },
+  "magija-syrok-v-shokoladi-zgushene-moloko": {
+   "name": {
+    "uk": "Magija сирок у шоколаді зі згущеним молоком",
+    "en": "Magija curd bar in chocolate, condensed milk",
+    "ru": "Magija сырок в шоколаде со сгущёнкой",
+    "pl": "Magija serek w czekoladzie z mlekiem skondensowanym"
+   }
+  },
+  "magija-syrok-v-shokoladi-s-makom": {
+   "name": {
+    "uk": "Magija сирок у шоколаді з маком",
+    "en": "Magija curd bar in chocolate, poppy seed",
+    "ru": "Magija сырок в шоколаде с маком",
+    "pl": "Magija serek w czekoladzie z makiem"
+   }
+  },
+  "judex-pelmeni-kuryza-500g": {
+   "name": {
+    "uk": "Ludex пельмені з куркою, 500 г",
+    "en": "Ludex pelmeni with chicken, 500 g",
+    "ru": "Ludex пельмени с курицей, 500 г",
+    "pl": "Ludex pielmieni z kurczakiem, 500 g"
+   }
+  },
+  "big-family-pelmeni-s2.5kg": {
+   "name": {
+    "uk": "Big Family пельмені, 2,5 кг",
+    "en": "Big Family pelmeni, 2.5 kg",
+    "ru": "Big Family пельмени, 2,5 кг",
+    "pl": "Big Family pielmieni, 2,5 kg"
+   }
+  },
+  "magija-syrok-v-shokolad-chokolade": {
+   "name": {
+    "uk": "Magija сирок у шоколаді, шоколадний",
+    "en": "Magija curd bar in chocolate, chocolate flavour",
+    "ru": "Magija сырок в шоколаде, шоколадный",
+    "pl": "Magija serek w czekoladzie, czekoladowy"
+   }
+  },
+  "germes-pelmeni-500g-svinina-gov-yadina": {
+   "name": {
+    "uk": "Germes пельмені зі свининою та яловичиною, 500 г",
+    "en": "Germes pelmeni with pork and beef, 500 g",
+    "ru": "Germes пельмени со свининой и говядиной, 500 г",
+    "pl": "Germes pielmieni z wieprzowiną i wołowiną, 500 g"
+   },
+   "description": {
+    "uk": "Свинина та яловичина",
+    "en": "Pork and beef",
+    "ru": "Свинина и говядина",
+    "pl": "Wieprzowina i wołowina"
+   }
+  },
+  "dadu-syrok-chochokolade": {
+   "name": {
+    "uk": "Dadu сирок шоколадний",
+    "en": "Dadu curd bar, chocolate",
+    "ru": "Dadu сырок шоколадный",
+    "pl": "Dadu serek czekoladowy"
+   }
+  },
+  "rytas-syrok-vaniliia": {
+   "name": {
+    "uk": "Rytas сирок ванільний",
+    "en": "Rytas curd bar, vanilla",
+    "ru": "Rytas сырок ванильный",
+    "pl": "Rytas serek waniliowy"
+   }
+  },
+  "rytas-syrok-rodzinki": {
+   "name": {
+    "uk": "Rytas сирок з родзинками",
+    "en": "Rytas curd bar with raisins",
+    "ru": "Rytas сырок с изюмом",
+    "pl": "Rytas serek z rodzynkami"
+   }
+  },
+  "nykstukas-syrok-vaniliia": {
+   "name": {
+    "uk": "Nykštukas сирок ванільний",
+    "en": "Nykštukas curd bar, vanilla",
+    "ru": "Nykštukas сырок ванильный",
+    "pl": "Nykštukas serek waniliowy"
+   }
+  },
+  "nykstukas-syrok-z-makom": {
+   "name": {
+    "uk": "Nykštukas сирок з маком",
+    "en": "Nykštukas curd bar with poppy seed",
+    "ru": "Nykštukas сырок с маком",
+    "pl": "Nykštukas serek z makiem"
+   }
+  },
+  "nykstukas-z-polunytseju": {
+   "name": {
+    "uk": "Nykštukas сирок з полуницею",
+    "en": "Nykštukas curd bar, strawberry",
+    "ru": "Nykštukas сырок с клубникой",
+    "pl": "Nykštukas serek truskawkowy"
+   }
+  },
+  "nykstukas-z-shokoladom": {
+   "name": {
+    "uk": "Nykštukas сирок з шоколадом",
+    "en": "Nykštukas curd bar, chocolate",
+    "ru": "Nykštukas сырок с шоколадом",
+    "pl": "Nykštukas serek z czekoladą"
+   }
+  },
+  "leon-tusheny-kuryny-okorok-525gr": {
+   "name": {
+    "uk": "Leon тушковані курячі стегна, 525 г",
+    "en": "Leon stewed chicken thighs, 525 g",
+    "ru": "Leon тушёный куриный окорок, 525 г",
+    "pl": "Leon duszone udka kurczaka, 525 g"
+   }
+  },
+  "litva-salo": {
+   "name": {
+    "uk": "Сало литовське",
+    "en": "Lithuanian salo (cured pork fat)",
+    "ru": "Сало литовское",
+    "pl": "Słonina litewska"
+   },
+   "description": {
+    "uk": "~300 г",
+    "en": "~300 g",
+    "ru": "~300 г",
+    "pl": "~300 g"
+   }
+  },
+  "saltivskiy-grudinka": {
+   "name": {
+    "uk": "Салтівський грудинка",
+    "en": "Saltivskyi pork belly",
+    "ru": "Салтовский грудинка",
+    "pl": "Saltivskyi boczek"
+   },
+   "description": {
+    "uk": "135 kr за 1 кг, шматок 300–400 г",
+    "en": "135 kr per kg, piece 300–400 g",
+    "ru": "135 kr за 1 кг, кусок 300–400 г",
+    "pl": "135 kr za 1 kg, kawałek 300–400 g"
+   }
+  },
+  "saltyvsky-kovbasa-lykarska": {
+   "name": {
+    "uk": "Салтівський ковбаса «Лікарська»",
+    "en": "Saltivskyi \"Likarska\" sausage",
+    "ru": "Салтовский колбаса «Лекарская»",
+    "pl": "Saltivskyi kiełbasa „Likarska”"
+   },
+   "description": {
+    "uk": "90 kr за 1 кг, батон 500–550 г",
+    "en": "90 kr per kg, piece 500–550 g",
+    "ru": "90 kr за 1 кг, батон 500–550 г",
+    "pl": "90 kr za 1 kg, baton 500–550 g"
+   }
+  },
+  "saltyvsky-kovbasa-salami-starokiivska-300gr": {
+   "name": {
+    "uk": "Салтівський салямі «Старокиївська», 300 г",
+    "en": "Saltivskyi \"Starokyivska\" salami, 300 g",
+    "ru": "Салтовский салями «Старокиевская», 300 г",
+    "pl": "Saltivskyi salami „Starokijowska”, 300 g"
+   }
+  },
+  "saltiv-vuha-svyniachi-kopcheni-rizani": {
+   "name": {
+    "uk": "Салтівський вуха свинячі копчені різані",
+    "en": "Saltivskyi smoked sliced pork ears",
+    "ru": "Салтовский уши свиные копчёные резаные",
+    "pl": "Saltivskyi uszy wieprzowe wędzone krojone"
+   },
+   "description": {
+    "uk": "240 г",
+    "en": "240 g",
+    "ru": "240 г",
+    "pl": "240 g"
+   }
+  },
+  "leon-tushena-indeika-kuryza-525g": {
+   "name": {
+    "uk": "Leon тушкована індичка з куркою, 525 г",
+    "en": "Leon stewed turkey and chicken, 525 g",
+    "ru": "Leon тушёная индейка с курицей, 525 г",
+    "pl": "Leon duszony indyk z kurczakiem, 525 g"
+   }
+  },
+  "saltivskiy-shponder": {
+   "name": {
+    "uk": "Салтівський шпондер",
+    "en": "Saltivskyi shponder (smoked pork brisket)",
+    "ru": "Салтовский шпондер",
+    "pl": "Saltivskyi szponder"
+   },
+   "description": {
+    "uk": "150 kr за 1 кг, шматок 250–400 г",
+    "en": "150 kr per kg, piece 250–400 g",
+    "ru": "150 kr за 1 кг, кусок 250–400 г",
+    "pl": "150 kr za 1 kg, kawałek 250–400 g"
+   }
+  },
+  "saltivskiy-kovbasa-molochna-1.5kg": {
+   "name": {
+    "uk": "Салтівський ковбаса «Молочна», 1,5 кг",
+    "en": "Saltivskyi \"Molochna\" milk sausage, 1.5 kg",
+    "ru": "Салтовский колбаса «Молочная», 1,5 кг",
+    "pl": "Saltivskyi kiełbasa „Mleczna”, 1,5 kg"
+   },
+   "description": {
+    "uk": "70 kr за 1 кг, батон 1,5 кг",
+    "en": "70 kr per kg, piece 1.5 kg",
+    "ru": "70 kr за 1 кг, батон 1,5 кг",
+    "pl": "70 kr za 1 kg, baton 1,5 kg"
+   }
+  },
+  "saltyvsky-kovbasa-servelat-ukrainska-300g": {
+   "name": {
+    "uk": "Салтівський сервелат «Український», 300 г",
+    "en": "Saltivskyi \"Ukrainian\" cervelat, 300 g",
+    "ru": "Салтовский сервелат «Украинский», 300 г",
+    "pl": "Saltivskyi serwolatka „Ukraińska”, 300 g"
+   }
+  },
+  "kabanosy-100g-krekenavos-lytva": {
+   "name": {
+    "uk": "Krekenavos кабаноси, 100 г (Литва)",
+    "en": "Krekenavos kabanos sausages, 100 g (Lithuania)",
+    "ru": "Krekenavos кабаносы, 100 г (Литва)",
+    "pl": "Krekenavos kabanosy, 100 g (Litwa)"
+   }
+  },
+  "tushena-govjadyna-525gr": {
+   "name": {
+    "uk": "Тушкована яловичина, 525 г",
+    "en": "Stewed beef, 525 g",
+    "ru": "Тушёная говядина, 525 г",
+    "pl": "Wołowina duszona, 525 g"
+   }
+  },
+  "saltivskiy-grudinka-provans": {
+   "name": {
+    "uk": "Салтівський грудинка «Прованс»",
+    "en": "Saltivskyi pork belly \"Provence\"",
+    "ru": "Салтовский грудинка «Прованс»",
+    "pl": "Saltivskyi boczek „Prowansalski”"
+   },
+   "description": {
+    "uk": "150 kr за 1 кг, шматок 250–400 г",
+    "en": "150 kr per kg, piece 250–400 g",
+    "ru": "150 kr за 1 кг, кусок 250–400 г",
+    "pl": "150 kr za 1 kg, kawałek 250–400 g"
+   }
+  },
+  "saltivskiy-kovbasa-doktorska-1.5kg": {
+   "name": {
+    "uk": "Салтівський ковбаса «Докторська», 1,5 кг",
+    "en": "Saltivskyi \"Doktorska\" sausage, 1.5 kg",
+    "ru": "Салтовский колбаса «Докторская», 1,5 кг",
+    "pl": "Saltivskyi kiełbasa „Doktorska”, 1,5 kg"
+   },
+   "description": {
+    "uk": "70 kr за 1 кг, батон 1,5 кг",
+    "en": "70 kr per kg, piece 1.5 kg",
+    "ru": "70 kr за 1 кг, батон 1,5 кг",
+    "pl": "70 kr za 1 kg, baton 1,5 kg"
+   }
+  },
+  "saltyvsky-kovbasa-drogobytska-320gr": {
+   "name": {
+    "uk": "Салтівський ковбаса «Дрогобицька», 320 г",
+    "en": "Saltivskyi \"Drohobytska\" sausage, 320 g",
+    "ru": "Салтовский колбаса «Дрогобычская», 320 г",
+    "pl": "Saltivskyi kiełbasa „Drohobycka”, 320 g"
+   }
+  },
+  "saltyvsky-salo-z-petrushkoy-300gr": {
+   "name": {
+    "uk": "Салтівський сало з петрушкою, 300 г",
+    "en": "Saltivskyi salo with parsley, 300 g",
+    "ru": "Салтовский сало с петрушкой, 300 г",
+    "pl": "Saltivskyi słonina z pietruszką, 300 g"
+   }
+  },
+  "vucha-kopcheni-lytva-200g": {
+   "name": {
+    "uk": "Вуха свинячі копчені, 200 г (Литва)",
+    "en": "Smoked pork ears, 200 g (Lithuania)",
+    "ru": "Уши свиные копчёные, 200 г (Литва)",
+    "pl": "Uszy wieprzowe wędzone, 200 g (Litwa)"
+   }
+  },
+  "kuryza-tushena-525g": {
+   "name": {
+    "uk": "Курка тушкована, 525 г",
+    "en": "Stewed chicken, 525 g",
+    "ru": "Курица тушёная, 525 г",
+    "pl": "Kurczak duszony, 525 g"
+   }
+  },
+  "haga-grudinka-kopchena": {
+   "name": {
+    "uk": "Haga грудинка копчена",
+    "en": "Haga smoked pork belly",
+    "ru": "Haga грудинка копчёная",
+    "pl": "Haga boczek wędzony"
+   },
+   "description": {
+    "uk": "120 kr за 1 кг, ~500 г",
+    "en": "120 kr per kg, ~500 g",
+    "ru": "120 kr за 1 кг, ~500 г",
+    "pl": "120 kr za 1 kg, ~500 g"
+   }
+  },
+  "saltyvsky-kovbasa-likarska-v-naturalniy-obolonci": {
+   "name": {
+    "uk": "Салтівський ковбаса «Лікарська» в натуральній оболонці",
+    "en": "Saltivskyi \"Likarska\" sausage in natural casing",
+    "ru": "Салтовский колбаса «Лекарская» в натуральной оболочке",
+    "pl": "Saltivskyi kiełbasa „Likarska” w naturalnej osłonce"
+   },
+   "description": {
+    "uk": "100 kr за 1 кг, батон 550–750 г",
+    "en": "100 kr per kg, piece 550–750 g",
+    "ru": "100 kr за 1 кг, батон 550–750 г",
+    "pl": "100 kr za 1 kg, baton 550–750 g"
+   }
+  },
+  "saltyvsky-kovbasa-sumska-350gr": {
+   "name": {
+    "uk": "Салтівський ковбаса «Сумська», 350 г",
+    "en": "Saltivskyi \"Sumska\" sausage, 350 g",
+    "ru": "Салтовский колбаса «Сумская», 350 г",
+    "pl": "Saltivskyi kiełbasa „Sumska”, 350 g"
+   }
+  },
+  "saltyvsky-salo-z-perzem-300gr": {
+   "name": {
+    "uk": "Салтівський сало з перцем, 300 г",
+    "en": "Saltivskyi salo with pepper, 300 g",
+    "ru": "Салтовский сало с перцем, 300 г",
+    "pl": "Saltivskyi słonina z pieprzem, 300 g"
+   }
+  },
+  "bogoduhivskiy-kovbasa-varena-500gr-olivye": {
+   "name": {
+    "uk": "Богодухівський ковбаса варена «Олів'є», 500 г",
+    "en": "Bohodukhivskyi boiled sausage \"Olivier\", 500 g",
+    "ru": "Богодуховский колбаса варёная «Оливье», 500 г",
+    "pl": "Bohodukhivskyi kiełbasa gotowana „Olivier”, 500 g"
+   }
+  },
+  "saltyvsky-kovbasa-kievska-320gr": {
+   "name": {
+    "uk": "Салтівський ковбаса «Київська», 320 г",
+    "en": "Saltivskyi \"Kyivska\" sausage, 320 g",
+    "ru": "Салтовский колбаса «Киевская», 320 г",
+    "pl": "Saltivskyi kiełbasa „Kijowska”, 320 g"
+   }
+  },
+  "saltiv-kovbasa-domashnya-rublena": {
+   "name": {
+    "uk": "Салтівський ковбаса домашня рублена",
+    "en": "Saltivskyi homemade chopped sausage",
+    "ru": "Салтовский колбаса домашняя рубленая",
+    "pl": "Saltivskyi kiełbasa domowa siekana"
+   },
+   "description": {
+    "uk": "Батон 265–270 г",
+    "en": "Piece 265–270 g",
+    "ru": "Батон 265–270 г",
+    "pl": "Sztuka 265–270 g"
+   }
+  },
+  "kolbassoff-salo-duzhe-smachne-350g": {
+   "name": {
+    "uk": "Kolbassoff сало «Дуже смачне», 350 г",
+    "en": "Kolbassoff salo \"Very Tasty\", 350 g",
+    "ru": "Kolbassoff сало «Очень вкусное», 350 г",
+    "pl": "Kolbassoff słonina „Bardzo smaczna”, 350 g"
+   }
+  },
+  "bogoduhivskiy-kovbasa-liubitelska-500gr": {
+   "name": {
+    "uk": "Богодухівський ковбаса «Любительська», 500 г",
+    "en": "Bohodukhivskyi \"Liubytelska\" sausage, 500 g",
+    "ru": "Богодуховский колбаса «Любительская», 500 г",
+    "pl": "Bohodukhivskyi kiełbasa „Lubitelska”, 500 g"
+   }
+  },
+  "saltyvskiy-salo-z-chasnykom": {
+   "name": {
+    "uk": "Салтівський сало з часником",
+    "en": "Saltivskyi salo with garlic",
+    "ru": "Салтовский сало с чесноком",
+    "pl": "Saltivskyi słonina z czosnkiem"
+   },
+   "description": {
+    "uk": "300 г",
+    "en": "300 g",
+    "ru": "300 г",
+    "pl": "300 g"
+   }
+  },
+  "bogoduhivskiy-kovbasa-molochna-500gr": {
+   "name": {
+    "uk": "Богодухівський ковбаса «Молочна», 500 г",
+    "en": "Bohodukhivskyi \"Molochna\" milk sausage, 500 g",
+    "ru": "Богодуховский колбаса «Молочная», 500 г",
+    "pl": "Bohodukhivskyi kiełbasa „Mleczna”, 500 g"
+   }
+  },
+  "berger-kovbasa-domashnia-vagova": {
+   "name": {
+    "uk": "Berger ковбаса домашня (вагова)",
+    "en": "Berger homemade sausage (by weight)",
+    "ru": "Berger колбаса домашняя (весовая)",
+    "pl": "Berger kiełbasa domowa (na wagę)"
+   },
+   "description": {
+    "uk": "300–350 г",
+    "en": "300–350 g",
+    "ru": "300–350 г",
+    "pl": "300–350 g"
+   }
+  },
+  "saltivsky-sosysky-shkilni-kr-kg": {
+   "name": {
+    "uk": "Салтівський сосиски «Шкільні» (ціна за кг)",
+    "en": "Saltivskyi \"Shkilni\" frankfurters (price per kg)",
+    "ru": "Салтовский сосиски «Школьные» (цена за кг)",
+    "pl": "Saltivskyi parówki „Szkolne” (cena za kg)"
+   },
+   "description": {
+    "uk": "Упаковка 650–700 г",
+    "en": "Pack 650–700 g",
+    "ru": "Упаковка 650–700 г",
+    "pl": "Opakowanie 650–700 g"
+   }
+  },
+  "bogoduhivskiy-kovbasa-likarska-500gr": {
+   "name": {
+    "uk": "Богодухівський ковбаса «Лікарська», 500 г",
+    "en": "Bohodukhivskyi \"Likarska\" sausage, 500 g",
+    "ru": "Богодуховский колбаса «Лекарская», 500 г",
+    "pl": "Bohodukhivskyi kiełbasa „Likarska”, 500 g"
+   }
+  },
+  "saltivskyj-krakivska-400g": {
+   "name": {
+    "uk": "Салтівський ковбаса «Краківська», 400 г",
+    "en": "Saltivskyi \"Krakivska\" sausage, 400 g",
+    "ru": "Салтовский колбаса «Краковская», 400 г",
+    "pl": "Saltivskyi kiełbasa „Krakowska”, 400 g"
+   }
+  },
+  "bogoduhivsky-kovbasa-telyacha-600g": {
+   "name": {
+    "uk": "Богодухівський ковбаса «Теляча», 600 г",
+    "en": "Bohodukhivskyi veal sausage, 600 g",
+    "ru": "Богодуховский колбаса «Телячья», 600 г",
+    "pl": "Bohodukhivskyi kiełbasa „Cielęca”, 600 g"
+   }
+  },
+  "varena-kovbasa-pasaka-lytva-1kg": {
+   "name": {
+    "uk": "Pasaka ковбаса варена, 1 кг (Литва)",
+    "en": "Pasaka boiled sausage, 1 kg (Lithuania)",
+    "ru": "Pasaka колбаса варёная, 1 кг (Литва)",
+    "pl": "Pasaka kiełbasa gotowana, 1 kg (Litwa)"
+   }
+  },
+  "rebra-kopcheni-500g": {
+   "name": {
+    "uk": "Ребра копчені, 500 г",
+    "en": "Smoked ribs, 500 g",
+    "ru": "Рёбра копчёные, 500 г",
+    "pl": "Żeberka wędzone, 500 g"
+   }
+  },
+  "biovela-kovbasa-doktorska-600g": {
+   "name": {
+    "uk": "Biovela ковбаса «Докторська», 600 г",
+    "en": "Biovela \"Doktorska\" sausage, 600 g",
+    "ru": "Biovela колбаса «Докторская», 600 г",
+    "pl": "Biovela kiełbasa „Doktorska”, 600 g"
+   }
+  },
+  "saltyvsky-sardeli-z-syrom": {
+   "name": {
+    "uk": "Салтівський сардельки з сиром",
+    "en": "Saltivskyi wieners with cheese",
+    "ru": "Салтовский сардельки с сыром",
+    "pl": "Saltivskyi serdelki z serem"
+   },
+   "description": {
+    "uk": "Упаковка 700–750 г",
+    "en": "Pack 700–750 g",
+    "ru": "Упаковка 700–750 г",
+    "pl": "Opakowanie 700–750 g"
+   }
+  },
+  "madzharov-lukanka-madzharov-180gr": {
+   "name": {
+    "uk": "Madzharov луканка, 180 г",
+    "en": "Madzharov lukanka (dry sausage), 180 g",
+    "ru": "Madzharov луканка, 180 г",
+    "pl": "Madzharov łukanka, 180 g"
+   }
+  },
+  "madzharov-lukanka-panagurska-170gr": {
+   "name": {
+    "uk": "Madzharov луканка «Панагюрська», 170 г",
+    "en": "Madzharov \"Panagyurska\" lukanka, 170 g",
+    "ru": "Madzharov луканка «Панагюрская», 170 г",
+    "pl": "Madzharov łukanka „Panagjurska”, 170 g"
+   }
+  },
+  "saltyvsky-sardeli-firmovy": {
+   "name": {
+    "uk": "Салтівський сардельки «Фірмові»",
+    "en": "Saltivskyi \"Firmovi\" wieners",
+    "ru": "Салтовский сардельки «Фирменные»",
+    "pl": "Saltivskyi serdelki „Firmowe”"
+   },
+   "description": {
+    "uk": "80 kr за 1 кг, упаковка 700–750 г",
+    "en": "80 kr per kg, pack 700–750 g",
+    "ru": "80 kr за 1 кг, упаковка 700–750 г",
+    "pl": "80 kr za 1 kg, opakowanie 700–750 g"
+   }
+  },
+  "madzharov-sudzhuk-po-strandzhanski-170gr": {
+   "name": {
+    "uk": "Madzharov суджук «Странджанський», 170 г",
+    "en": "Madzharov \"Strandzha\" sudzhuk, 170 g",
+    "ru": "Madzharov суджук «Странджанский», 170 г",
+    "pl": "Madzharov sudżuk „Strandżański”, 170 g"
+   }
+  },
+  "saltison-price-za-kg": {
+   "name": {
+    "uk": "Сальтисон (ціна за кг)",
+    "en": "Saltison (head cheese) (price per kg)",
+    "ru": "Сальтисон (цена за кг)",
+    "pl": "Salceson (cena za kg)"
+   },
+   "description": {
+    "uk": "Дуже смачний, шматок 350–400 г",
+    "en": "Very tasty, piece 350–400 g",
+    "ru": "Очень вкусный, кусок 350–400 г",
+    "pl": "Bardzo smaczny, kawałek 350–400 g"
+   }
+  },
+  "bogoduhivskiy-sardelky-z-syrom-price-za-kg": {
+   "name": {
+    "uk": "Богодухівський сардельки з сиром (ціна за кг)",
+    "en": "Bohodukhivskyi wieners with cheese (price per kg)",
+    "ru": "Богодуховский сардельки с сыром (цена за кг)",
+    "pl": "Bohodukhivskyi serdelki z serem (cena za kg)"
+   },
+   "description": {
+    "uk": "96 kr за 1 кг, упаковка 700–750 г",
+    "en": "96 kr per kg, pack 700–750 g",
+    "ru": "96 kr за 1 кг, упаковка 700–750 г",
+    "pl": "96 kr za 1 kg, opakowanie 700–750 g"
+   }
+  },
+  "cis-krahmal-kukuruzny-200g": {
+   "name": {
+    "uk": "CIS крохмаль кукурудзяний, 200 г",
+    "en": "CIS corn starch, 200 g",
+    "ru": "CIS крахмал кукурузный, 200 г",
+    "pl": "CIS skrobia kukurydziana, 200 g"
+   }
+  },
+  "valdo-grechka-1kg-8h125": {
+   "name": {
+    "uk": "Valdo гречка, 1 кг (8×125 г)",
+    "en": "Valdo buckwheat, 1 kg (8×125 g)",
+    "ru": "Valdo гречка, 1 кг (8×125 г)",
+    "pl": "Valdo kasza gryczana, 1 kg (8×125 g)"
+   }
+  },
+  "lubella-makarony-do-supa-350gr": {
+   "name": {
+    "uk": "Lubella макарони до супу, 350 г",
+    "en": "Lubella soup pasta, 350 g",
+    "ru": "Lubella макароны для супа, 350 г",
+    "pl": "Lubella makaron do zupy, 350 g"
+   }
+  },
+  "limor-jachnevaja-800g": {
+   "name": {
+    "uk": "Limor крупа ячна, 800 г",
+    "en": "Limor barley grits, 800 g",
+    "ru": "Limor крупа ячневая, 800 г",
+    "pl": "Limor kasza jęczmienna, 800 g"
+   }
+  },
+  "lubella-makarony-litery-400gr": {
+   "name": {
+    "uk": "Lubella макарони «Літери», 400 г",
+    "en": "Lubella alphabet pasta, 400 g",
+    "ru": "Lubella макароны «Буквы», 400 г",
+    "pl": "Lubella makaron literki, 400 g"
+   }
+  },
+  "zhitniza-krohmal-400g": {
+   "name": {
+    "uk": "Житниця крохмаль, 400 г",
+    "en": "Zhytnytsia starch, 400 g",
+    "ru": "Житница крахмал, 400 г",
+    "pl": "Zhytnytsia skrobia, 400 g"
+   }
+  },
+  "limor-gregka-krupa-4-100": {
+   "name": {
+    "uk": "Limor гречана крупа, 4×100 г",
+    "en": "Limor buckwheat, 4×100 g",
+    "ru": "Limor гречневая крупа, 4×100 г",
+    "pl": "Limor kasza gryczana, 4×100 g"
+   }
+  },
+  "limor-grechka-krupa-800g": {
+   "name": {
+    "uk": "Limor гречана крупа, 800 г",
+    "en": "Limor buckwheat, 800 g",
+    "ru": "Limor гречневая крупа, 800 г",
+    "pl": "Limor kasza gryczana, 800 g"
+   }
+  },
+  "limor-pshenychnaja-800g": {
+   "name": {
+    "uk": "Limor крупа пшенична, 800 г",
+    "en": "Limor wheat grits, 800 g",
+    "ru": "Limor крупа пшеничная, 800 г",
+    "pl": "Limor kasza pszenna, 800 g"
+   }
+  },
+  "limor-fasol-400gr": {
+   "name": {
+    "uk": "Limor квасоля, 400 г",
+    "en": "Limor beans, 400 g",
+    "ru": "Limor фасоль, 400 г",
+    "pl": "Limor fasola, 400 g"
+   }
+  },
+  "zhitniza-perlova-krupa-800gr": {
+   "name": {
+    "uk": "Житниця перлова крупа, 800 г",
+    "en": "Zhytnytsia pearl barley, 800 g",
+    "ru": "Житница перловая крупа, 800 г",
+    "pl": "Zhytnytsia kasza perłowa, 800 g"
+   }
+  },
+  "limor-manna-krupa-800gr": {
+   "name": {
+    "uk": "Limor манна крупа, 800 г",
+    "en": "Limor semolina, 800 g",
+    "ru": "Limor манная крупа, 800 г",
+    "pl": "Limor kasza manna, 800 g"
+   }
+  },
+  "melvit-rys-4-100g": {
+   "name": {
+    "uk": "Melvit рис, 4×100 г",
+    "en": "Melvit rice, 4×100 g",
+    "ru": "Melvit рис, 4×100 г",
+    "pl": "Melvit ryż, 4×100 g"
+   }
+  },
+  "melvit-grechka-kasha-400g": {
+   "name": {
+    "uk": "Melvit гречана каша, 400 г",
+    "en": "Melvit buckwheat, 400 g",
+    "ru": "Melvit гречневая каша, 400 г",
+    "pl": "Melvit kasza gryczana, 400 g"
+   }
+  },
+  "melvit-grechka-kasha-zelenaja-4-100g": {
+   "name": {
+    "uk": "Melvit зелена гречка, 4×100 г",
+    "en": "Melvit green buckwheat, 4×100 g",
+    "ru": "Melvit зелёная гречка, 4×100 г",
+    "pl": "Melvit zielona kasza gryczana, 4×100 g"
+   }
+  },
+  "melvit-pseno-kasha-400g": {
+   "name": {
+    "uk": "Melvit пшоно, 400 г",
+    "en": "Melvit millet, 400 g",
+    "ru": "Melvit пшено, 400 г",
+    "pl": "Melvit kasza jaglana, 400 g"
+   }
+  },
+  "galinta-grechka-krupa-800g": {
+   "name": {
+    "uk": "Галінта гречана крупа, 800 г",
+    "en": "Galinta buckwheat, 800 g",
+    "ru": "Галинта гречневая крупа, 800 г",
+    "pl": "Galinta kasza gryczana, 800 g"
+   }
+  },
+  "galinta-kus-kus-500g": {
+   "name": {
+    "uk": "Галінта кус-кус, 500 г",
+    "en": "Galinta couscous, 500 g",
+    "ru": "Галинта кус-кус, 500 г",
+    "pl": "Galinta kuskus, 500 g"
+   }
+  },
+  "melvit-bulgur-4-100g": {
+   "name": {
+    "uk": "Melvit булгур, 4×100 г",
+    "en": "Melvit bulgur, 4×100 g",
+    "ru": "Melvit булгур, 4×100 г",
+    "pl": "Melvit bulgur, 4×100 g"
+   }
+  },
+  "biorina-grechka-400x100g": {
+   "name": {
+    "uk": "Biorina гречка, 4×100 г",
+    "en": "Biorina buckwheat, 4×100 g",
+    "ru": "Biorina гречка, 4×100 г",
+    "pl": "Biorina kasza gryczana, 4×100 g"
+   }
+  },
+  "biorina-grechka-800gr": {
+   "name": {
+    "uk": "Biorina гречка, 800 г",
+    "en": "Biorina buckwheat, 800 g",
+    "ru": "Biorina гречка, 800 г",
+    "pl": "Biorina kasza gryczana, 800 g"
+   }
+  },
+  "terra-grechka-800g": {
+   "name": {
+    "uk": "Terra гречка, 800 г",
+    "en": "Terra buckwheat, 800 g",
+    "ru": "Terra гречка, 800 г",
+    "pl": "Terra kasza gryczana, 800 g"
+   }
+  },
+  "terra-perlova-krupa-900gr": {
+   "name": {
+    "uk": "Terra перлова крупа, 900 г",
+    "en": "Terra pearl barley, 900 g",
+    "ru": "Terra перловая крупа, 900 г",
+    "pl": "Terra kasza perłowa, 900 g"
+   }
+  },
+  "tautos-grechka-krupa-400g": {
+   "name": {
+    "uk": "Tautos гречана крупа, 400 г",
+    "en": "Tautos buckwheat, 400 g",
+    "ru": "Tautos гречневая крупа, 400 г",
+    "pl": "Tautos kasza gryczana, 400 g"
+   }
+  },
+  "tautos-goroh-kolotii-800gr": {
+   "name": {
+    "uk": "Tautos горох колотий, 800 г",
+    "en": "Tautos split peas, 800 g",
+    "ru": "Tautos горох колотый, 800 г",
+    "pl": "Tautos groch łuskany, 800 g"
+   }
+  },
+  "tautos-rys-4-100g": {
+   "name": {
+    "uk": "Tautos рис, 4×100 г",
+    "en": "Tautos rice, 4×100 g",
+    "ru": "Tautos рис, 4×100 г",
+    "pl": "Tautos ryż, 4×100 g"
+   }
+  },
+  "tautos-manna-800g-396": {
+   "name": {
+    "uk": "Tautos манна крупа, 800 г",
+    "en": "Tautos semolina, 800 g",
+    "ru": "Tautos манная крупа, 800 г",
+    "pl": "Tautos kasza manna, 800 g"
+   }
+  },
+  "valdo-grechka-1kg-168": {
+   "name": {
+    "uk": "Valdo гречка, 1 кг",
+    "en": "Valdo buckwheat, 1 kg",
+    "ru": "Valdo гречка, 1 кг",
+    "pl": "Valdo kasza gryczana, 1 kg"
+   }
+  },
+  "zmenka-grechka-800g": {
+   "name": {
+    "uk": "Жменька гречка, 800 г",
+    "en": "Zhmenka buckwheat, 800 g",
+    "ru": "Жменька гречка, 800 г",
+    "pl": "Zhmenka kasza gryczana, 800 g"
+   }
+  },
+  "zmenka-grechka-1kg": {
+   "name": {
+    "uk": "Жменька гречка, 1 кг",
+    "en": "Zhmenka buckwheat, 1 kg",
+    "ru": "Жменька гречка, 1 кг",
+    "pl": "Zhmenka kasza gryczana, 1 kg"
+   }
+  },
+  "zhmenka-perlova-krupa-900gr": {
+   "name": {
+    "uk": "Жменька перлова крупа, 900 г",
+    "en": "Zhmenka pearl barley, 900 g",
+    "ru": "Жменька перловая крупа, 900 г",
+    "pl": "Zhmenka kasza perłowa, 900 g"
+   }
+  },
+  "veladis-ikra-tryski-losos-100g": {
+   "name": {
+    "uk": "Veladis ікра тріски з копченим лососем, 100 г",
+    "en": "Veladis cod roe with smoked salmon, 100 g",
+    "ru": "Veladis икра трески с копчёным лососем, 100 г",
+    "pl": "Veladis ikra dorsza z wędzonym łososiem, 100 g"
+   },
+   "description": {
+    "uk": "Копчений лосось",
+    "en": "Smoked salmon",
+    "ru": "Копчёный лосось",
+    "pl": "Wędzony łosoś"
+   }
+  },
+  "ryba-shuka-300g": {
+   "name": {
+    "uk": "Риба щука, 300 г",
+    "en": "Pike, 300 g",
+    "ru": "Рыба щука, 300 г",
+    "pl": "Szczupak, 300 g"
+   },
+   "description": {
+    "uk": "245 kr за 1 кг (вагова)",
+    "en": "245 kr per kg (by weight)",
+    "ru": "245 kr за 1 кг (весовая)",
+    "pl": "245 kr za 1 kg (na wagę)"
+   }
+  },
+  "ryba-salaka-kopchena-400g": {
+   "name": {
+    "uk": "Салака копчена, 400 г",
+    "en": "Smoked Baltic herring, 400 g",
+    "ru": "Салака копчёная, 400 г",
+    "pl": "Śledź bałtycki wędzony, 400 g"
+   },
+   "description": {
+    "uk": "90 kr за 1 кг",
+    "en": "90 kr per kg",
+    "ru": "90 kr за 1 кг",
+    "pl": "90 kr za 1 kg"
+   }
+  },
+  "oseledec-1ps": {
+   "name": {
+    "uk": "Оселедець, 1 шт",
+    "en": "Herring, 1 pc",
+    "ru": "Сельдь, 1 шт",
+    "pl": "Śledź, 1 szt."
+   },
+   "description": {
+    "uk": "65 kr за 1 кг, ~350–450 г",
+    "en": "65 kr per kg, ~350–450 g",
+    "ru": "65 kr за 1 кг, ~350–450 г",
+    "pl": "65 kr za 1 kg, ~350–450 g"
+   }
+  },
+  "kalmar-vyaleny-s-kunzhutom-price-za-200g": {
+   "name": {
+    "uk": "Кальмар в'ялений з кунжутом (ціна за 200 г)",
+    "en": "Dried squid with sesame (price per 200 g)",
+    "ru": "Кальмар вяленый с кунжутом (цена за 200 г)",
+    "pl": "Kalmar suszony z sezamem (cena za 200 g)"
+   }
+  },
+  "santa-bremor-salat-chuka-150gr": {
+   "name": {
+    "uk": "Santa Bremor салат «Чука», 150 г",
+    "en": "Santa Bremor chuka seaweed salad, 150 g",
+    "ru": "Santa Bremor салат «Чука», 150 г",
+    "pl": "Santa Bremor sałatka z wodorostów chuka, 150 g"
+   }
+  },
+  "veladis-ikra-triski-naturalna-100g": {
+   "name": {
+    "uk": "Veladis ікра тріски натуральна, 100 г",
+    "en": "Veladis natural cod roe, 100 g",
+    "ru": "Veladis икра трески натуральная, 100 г",
+    "pl": "Veladis ikra dorsza naturalna, 100 g"
+   },
+   "description": {
+    "uk": "Натуральна",
+    "en": "Natural",
+    "ru": "Натуральная",
+    "pl": "Naturalna"
+   }
+  },
+  "losos-hrebet-500g": {
+   "name": {
+    "uk": "Хребти лосося, 500 г",
+    "en": "Salmon backbones, 500 g",
+    "ru": "Хребты лосося, 500 г",
+    "pl": "Grzbiety łososia, 500 g"
+   },
+   "description": {
+    "uk": "50 kr за 1 кг",
+    "en": "50 kr per kg",
+    "ru": "50 kr за 1 кг",
+    "pl": "50 kr za 1 kg"
+   }
+  },
+  "santa-bremor-morskaya-kapusta-klasik-200gr": {
+   "name": {
+    "uk": "Santa Bremor морська капуста класична, 200 г",
+    "en": "Santa Bremor sea kale salad, classic, 200 g",
+    "ru": "Santa Bremor морская капуста классическая, 200 г",
+    "pl": "Santa Bremor sałatka z jarmużu morskiego klasyczna, 200 g"
+   }
+  },
+  "tushka-vialenogo-ljasha-220gr": {
+   "name": {
+    "uk": "Тушка в'яленого ляща, 220 г",
+    "en": "Dried bream, 220 g",
+    "ru": "Тушка вяленого леща, 220 г",
+    "pl": "Leszcz suszony, 220 g"
+   },
+   "description": {
+    "uk": "Вага в упаковці різна",
+    "en": "Weight per pack varies",
+    "ru": "Вес в упаковке разный",
+    "pl": "Waga w opakowaniu różna"
+   }
+  },
+  "skumbriya-v-olii-shmatochky-vagova-300g": {
+   "name": {
+    "uk": "Скумбрія в олії шматочки (вагова), 300 г",
+    "en": "Mackerel pieces in oil (by weight), 300 g",
+    "ru": "Скумбрия в масле кусочки (весовая), 300 г",
+    "pl": "Makrela w oleju, kawałki (na wagę), 300 g"
+   },
+   "description": {
+    "uk": "165 kr за 1 кг",
+    "en": "165 kr per kg",
+    "ru": "165 kr за 1 кг",
+    "pl": "165 kr za 1 kg"
+   }
+  },
+  "ryba-hek-vyaleny-300gr": {
+   "name": {
+    "uk": "Хек в'ялений, 300 г",
+    "en": "Dried hake, 300 g",
+    "ru": "Хек вяленый, 300 г",
+    "pl": "Morszczuk suszony, 300 g"
+   },
+   "description": {
+    "uk": "200 kr за 1 кг (вагова)",
+    "en": "200 kr per kg (by weight)",
+    "ru": "200 kr за 1 кг (весовая)",
+    "pl": "200 kr za 1 kg (na wagę)"
+   }
+  },
+  "losos-bryushki-300g": {
+   "name": {
+    "uk": "Черевця лосося, 300 г",
+    "en": "Salmon belly strips, 300 g",
+    "ru": "Брюшки лосося, 300 г",
+    "pl": "Boczki z łososia, 300 g"
+   },
+   "description": {
+    "uk": "120 kr за 1 кг (вагові)",
+    "en": "120 kr per kg (by weight)",
+    "ru": "120 kr за 1 кг (весовые)",
+    "pl": "120 kr za 1 kg (na wagę)"
+   }
+  },
+  "putasu-s-paprikoy-price-za-200g": {
+   "name": {
+    "uk": "Путасу з паприкою (ціна за 200 г)",
+    "en": "Blue whiting snack with paprika (price per 200 g)",
+    "ru": "Путассу с паприкой (цена за 200 г)",
+    "pl": "Błękitek z papryką (cena za 200 g)"
+   }
+  },
+  "santa-bremor-morskaya-kapusta-s-morkovkoy-200gr": {
+   "name": {
+    "uk": "Santa Bremor морська капуста з морквою, 200 г",
+    "en": "Santa Bremor sea kale salad with carrot, 200 g",
+    "ru": "Santa Bremor морская капуста с морковью, 200 г",
+    "pl": "Santa Bremor sałatka z jarmużu morskiego z marchewką, 200 g"
+   }
+  },
+  "midii-v-masle-200g": {
+   "name": {
+    "uk": "Мідії в олії, 200 г",
+    "en": "Mussels in oil, 200 g",
+    "ru": "Мидии в масле, 200 г",
+    "pl": "Małże w oleju, 200 g"
+   },
+   "description": {
+    "uk": "220 kr за 1 кг (вагові)",
+    "en": "220 kr per kg (by weight)",
+    "ru": "220 kr за 1 кг (весовые)",
+    "pl": "220 kr za 1 kg (na wagę)"
+   }
+  },
+  "ryba-treska-sushena-za-300": {
+   "name": {
+    "uk": "Тріска сушена, 300 г",
+    "en": "Dried cod, 300 g",
+    "ru": "Треска сушёная, 300 г",
+    "pl": "Dorsz suszony, 300 g"
+   },
+   "description": {
+    "uk": "150 kr за 1 кг (вагова)",
+    "en": "150 kr per kg (by weight)",
+    "ru": "150 kr за 1 кг (весовая)",
+    "pl": "150 kr za 1 kg (na wagę)"
+   }
+  },
+  "ryba-file-oseledec-kopcheny-500g": {
+   "name": {
+    "uk": "Філе оселедця копчене, 500 г",
+    "en": "Smoked herring fillet, 500 g",
+    "ru": "Филе сельди копчёное, 500 г",
+    "pl": "Filet śledziowy wędzony, 500 g"
+   },
+   "description": {
+    "uk": "120 kr за 1 кг (вагове)",
+    "en": "120 kr per kg (by weight)",
+    "ru": "120 kr за 1 кг (весовое)",
+    "pl": "120 kr za 1 kg (na wagę)"
+   }
+  },
+  "kalmar-vyaleny-price-za-200g": {
+   "name": {
+    "uk": "Кальмар в'ялений (ціна за 200 г)",
+    "en": "Dried squid (price per 200 g)",
+    "ru": "Кальмар вяленый (цена за 200 г)",
+    "pl": "Kalmar suszony (cena za 200 g)"
+   }
+  },
+  "nord-port-morskaya-kapusta-perez-luk-200gr": {
+   "name": {
+    "uk": "Nord Port морська капуста з перцем і цибулею, 200 г",
+    "en": "Nord Port sea kale salad with pepper and onion, 200 g",
+    "ru": "Nord Port морская капуста с перцем и луком, 200 г",
+    "pl": "Nord Port sałatka z jarmużu morskiego z papryką i cebulą, 200 g"
+   }
+  },
+  "riga-gold-250g": {
+   "name": {
+    "uk": "Riga Gold шпроти, 250 г",
+    "en": "Riga Gold sprats, 250 g",
+    "ru": "Riga Gold шпроты, 250 г",
+    "pl": "Riga Gold szprotki, 250 g"
+   }
+  },
+  "file-oseledec-v-olii-500g": {
+   "name": {
+    "uk": "Філе оселедця в олії, 500 г",
+    "en": "Herring fillet in oil, 500 g",
+    "ru": "Филе сельди в масле, 500 г",
+    "pl": "Filet śledziowy w oleju, 500 g"
+   },
+   "description": {
+    "uk": "90 kr за 1 кг (вагове)",
+    "en": "90 kr per kg (by weight)",
+    "ru": "90 kr за 1 кг (весовое)",
+    "pl": "90 kr za 1 kg (na wagę)"
+   }
+  },
+  "ryba-okun-morsky-vialeny-za-200g": {
+   "name": {
+    "uk": "Окунь морський в'ялений, 200 г",
+    "en": "Dried sea bass, 200 g",
+    "ru": "Окунь морской вяленый, 200 г",
+    "pl": "Okoń morski suszony, 200 g"
+   },
+   "description": {
+    "uk": "240 kr за 1 кг (вагова)",
+    "en": "240 kr per kg (by weight)",
+    "ru": "240 kr за 1 кг (весовая)",
+    "pl": "240 kr za 1 kg (na wagę)"
+   }
+  },
+  "ryba-zheltyi-polosatik-price-za-200g": {
+   "name": {
+    "uk": "Жовтий смугастик (ціна за 200 г)",
+    "en": "Yellow-striped fish snack (price per 200 g)",
+    "ru": "Желтый полосатик (цена за 200 г)",
+    "pl": "Żółty pasiak (cena za 200 g)"
+   }
+  },
+  "veladis-ikra-z-syomgoy-160g": {
+   "name": {
+    "uk": "Veladis ікра з сьомгою, 160 г",
+    "en": "Veladis roe spread with salmon, 160 g",
+    "ru": "Veladis икра с сёмгой, 160 г",
+    "pl": "Veladis pasta z ikry z łososiem, 160 g"
+   }
+  },
+  "skumbrija-v-marynadi-shmatochky-400g": {
+   "name": {
+    "uk": "Скумбрія в маринаді шматочки, 400 г",
+    "en": "Marinated mackerel pieces, 400 g",
+    "ru": "Скумбрия в маринаде кусочки, 400 г",
+    "pl": "Makrela marynowana, kawałki, 400 g"
+   },
+   "description": {
+    "uk": "145 kr за 1 кг (вагова)",
+    "en": "145 kr per kg (by weight)",
+    "ru": "145 kr за 1 кг (весовая)",
+    "pl": "145 kr za 1 kg (na wagę)"
+   }
+  },
+  "ryba-koryushka-za-200g": {
+   "name": {
+    "uk": "Корюшка (ціна за 200 г)",
+    "en": "Smelt (price per 200 g)",
+    "ru": "Корюшка (цена за 200 г)",
+    "pl": "Stynka (cena za 200 g)"
+   },
+   "description": {
+    "uk": "225 kr за 1 кг",
+    "en": "225 kr per kg",
+    "ru": "225 kr за 1 кг",
+    "pl": "225 kr za 1 kg"
+   }
+  },
+  "ryba-moyva-kopchena-500g": {
+   "name": {
+    "uk": "Мойва копчена, 500 г",
+    "en": "Smoked capelin, 500 g",
+    "ru": "Мойва копчёная, 500 г",
+    "pl": "Gromadnik wędzony, 500 g"
+   },
+   "description": {
+    "uk": "120 kr за 1 кг",
+    "en": "120 kr per kg",
+    "ru": "120 kr за 1 кг",
+    "pl": "120 kr za 1 kg"
+   }
+  },
+  "vici-oseledec-do-kartopli-240g": {
+   "name": {
+    "uk": "Vici оселедець до картоплі, 240 г",
+    "en": "Vici herring for potatoes, 240 g",
+    "ru": "Vici сельдь к картошке, 240 г",
+    "pl": "Vici śledź do ziemniaków, 240 g"
+   }
+  },
+  "solomka-lyash-price-za-200g": {
+   "name": {
+    "uk": "Соломка з ляща (ціна за 200 г)",
+    "en": "Bream strips (price per 200 g)",
+    "ru": "Соломка из леща (цена за 200 г)",
+    "pl": "Paski z leszcza (cena za 200 g)"
+   }
+  },
+  "veladis-ikra-z-krevetkoy-160g": {
+   "name": {
+    "uk": "Veladis ікра з креветкою, 160 г",
+    "en": "Veladis roe spread with shrimp, 160 g",
+    "ru": "Veladis икра с креветкой, 160 г",
+    "pl": "Veladis pasta z ikry z krewetkami, 160 g"
+   }
+  },
+  "bychki-vyaleni-xl-za-200g": {
+   "name": {
+    "uk": "Бички в'ялені XL (ціна за 200 г)",
+    "en": "Dried gobies XL (price per 200 g)",
+    "ru": "Бычки вяленые XL (цена за 200 г)",
+    "pl": "Babki suszone XL (cena za 200 g)"
+   },
+   "description": {
+    "uk": "315 kr за 1 кг (вагові)",
+    "en": "315 kr per kg (by weight)",
+    "ru": "315 kr за 1 кг (весовые)",
+    "pl": "315 kr za 1 kg (na wagę)"
+   }
+  },
+  "vici-krabovie-palochki-500g": {
+   "name": {
+    "uk": "Vici крабові палички, 500 г",
+    "en": "Vici crab sticks, 500 g",
+    "ru": "Vici крабовые палочки, 500 г",
+    "pl": "Vici paluszki krabowe, 500 g"
+   }
+  },
+  "skumbria-hol-kopchehya": {
+   "name": {
+    "uk": "Скумбрія холодного копчення",
+    "en": "Cold-smoked mackerel",
+    "ru": "Скумбрия холодного копчения",
+    "pl": "Makrela wędzona na zimno"
+   },
+   "description": {
+    "uk": "~340 г одна штука, 130 kr за 1 кг",
+    "en": "~340 g per piece, 130 kr per kg",
+    "ru": "~340 г одна штука, 130 kr за 1 кг",
+    "pl": "~340 g za sztukę, 130 kr za 1 kg"
+   }
+  },
+  "kalmar-kolca-price-za-200g": {
+   "name": {
+    "uk": "Кальмар кільця (ціна за 200 г)",
+    "en": "Squid rings (price per 200 g)",
+    "ru": "Кальмар кольца (цена за 200 г)",
+    "pl": "Krążki z kalmara (cena za 200 g)"
+   }
+  },
+  "veladis-ikra-z-krabom-160g": {
+   "name": {
+    "uk": "Veladis ікра з крабом, 160 г",
+    "en": "Veladis roe spread with crab, 160 g",
+    "ru": "Veladis икра с крабом, 160 г",
+    "pl": "Veladis pasta z ikry z krabem, 160 g"
+   }
+  },
+  "vici-krabovie-palochki-200g": {
+   "name": {
+    "uk": "Vici крабові палички, 200 г",
+    "en": "Vici crab sticks, 200 g",
+    "ru": "Vici крабовые палочки, 200 г",
+    "pl": "Vici paluszki krabowe, 200 g"
+   }
+  },
+  "lyash-kopchehy-price-za-500g": {
+   "name": {
+    "uk": "Лящ копчений (ціна за 500 г)",
+    "en": "Smoked bream (price per 500 g)",
+    "ru": "Лещ копчёный (цена за 500 г)",
+    "pl": "Leszcz wędzony (cena za 500 g)"
+   },
+   "description": {
+    "uk": "85 kr за 1 кг (ваговий)",
+    "en": "85 kr per kg (by weight)",
+    "ru": "85 kr за 1 кг (весовой)",
+    "pl": "85 kr za 1 kg (na wagę)"
+   }
+  },
+  "solomka-kalmar-chervony-price-za-200g": {
+   "name": {
+    "uk": "Соломка з кальмара червона (ціна за 200 г)",
+    "en": "Red squid strips (price per 200 g)",
+    "ru": "Соломка из кальмара красная (цена за 200 г)",
+    "pl": "Paski z kalmara czerwone (cena za 200 g)"
+   }
+  },
+  "chihon-vialena-ryba-price-za-300g": {
+   "name": {
+    "uk": "Чехонь в'ялена (ціна за 300 г)",
+    "en": "Dried sabre carp (price per 300 g)",
+    "ru": "Чехонь вяленая (цена за 300 г)",
+    "pl": "Ciosa suszona (cena za 300 g)"
+   },
+   "description": {
+    "uk": "165 kr за 1 кг",
+    "en": "165 kr per kg",
+    "ru": "165 kr за 1 кг",
+    "pl": "165 kr za 1 kg"
+   }
+  },
+  "ryba-vobla-300g": {
+   "name": {
+    "uk": "Вобла, 300 г",
+    "en": "Vobla (dried roach), 300 g",
+    "ru": "Вобла, 300 г",
+    "pl": "Wobła (płoć suszona), 300 g"
+   },
+   "description": {
+    "uk": "Вагова, 140 kr за 1 кг",
+    "en": "By weight, 140 kr per kg",
+    "ru": "Весовая, 140 kr за 1 кг",
+    "pl": "Na wagę, 140 kr za 1 kg"
+   }
+  },
+  "santa-bremor-oseledec-slabosoleny-240gr": {
+   "name": {
+    "uk": "Santa Bremor оселедець слабосолений, 240 г",
+    "en": "Santa Bremor lightly salted herring, 240 g",
+    "ru": "Santa Bremor сельдь слабосолёная, 240 г",
+    "pl": "Santa Bremor śledź lekko solony, 240 g"
+   }
+  },
+  "solomka-putasu-price-za-200g": {
+   "name": {
+    "uk": "Соломка з путасу (ціна за 200 г)",
+    "en": "Blue whiting strips (price per 200 g)",
+    "ru": "Соломка из путассу (цена за 200 г)",
+    "pl": "Paski z błękitka (cena za 200 g)"
+   }
+  },
+  "bochki-lososia-shyroki-kopcheni-300g": {
+   "name": {
+    "uk": "Боки лосося широкі копчені, 300 г",
+    "en": "Smoked salmon belly flaps, 300 g",
+    "ru": "Бока лосося широкие копчёные, 300 г",
+    "pl": "Boczki z łososia wędzone, 300 g"
+   },
+   "description": {
+    "uk": "185 kr за 1 кг",
+    "en": "185 kr per kg",
+    "ru": "185 kr за 1 кг",
+    "pl": "185 kr za 1 kg"
+   }
+  },
+  "vobla-kopchena-z-ikroy-vagova-400g": {
+   "name": {
+    "uk": "Вобла копчена з ікрою (вагова), 400 г",
+    "en": "Smoked vobla with roe (by weight), 400 g",
+    "ru": "Вобла копчёная с икрой (весовая), 400 г",
+    "pl": "Wobła wędzona z ikrą (na wagę), 400 g"
+   },
+   "description": {
+    "uk": "120 kr за 1 кг",
+    "en": "120 kr per kg",
+    "ru": "120 kr за 1 кг",
+    "pl": "120 kr za 1 kg"
+   }
+  },
+  "nasha-baltyka-ryba-kilka-500g": {
+   "name": {
+    "uk": "Наша Балтика кілька, 500 г",
+    "en": "Nasha Baltyka sprats, 500 g",
+    "ru": "Наша Балтика килька, 500 г",
+    "pl": "Nasza Bałtyka szprotki, 500 g"
+   }
+  },
+  "vomer-kopcheny-400g": {
+   "name": {
+    "uk": "Вомер копчений, 400 г",
+    "en": "Smoked moonfish (vomer), 400 g",
+    "ru": "Вомер копчёный, 400 г",
+    "pl": "Vomer wędzony, 400 g"
+   },
+   "description": {
+    "uk": "130 kr за 1 кг (ваговий)",
+    "en": "130 kr per kg (by weight)",
+    "ru": "130 kr за 1 кг (весовой)",
+    "pl": "130 kr za 1 kg (na wagę)"
+   }
+  },
+  "nasha-baltyka-ryba-kylka-1kg": {
+   "name": {
+    "uk": "Наша Балтика кілька, 1 кг",
+    "en": "Nasha Baltyka sprats, 1 kg",
+    "ru": "Наша Балтика килька, 1 кг",
+    "pl": "Nasza Bałtyka szprotki, 1 kg"
+   }
+  },
+  "okun-gariachogo-kopchennia-400g": {
+   "name": {
+    "uk": "Окунь гарячого копчення, 400 г",
+    "en": "Hot-smoked perch, 400 g",
+    "ru": "Окунь горячего копчения, 400 г",
+    "pl": "Okoń wędzony na gorąco, 400 g"
+   },
+   "description": {
+    "uk": "130 kr за 1 кг (ваговий)",
+    "en": "130 kr per kg (by weight)",
+    "ru": "130 kr за 1 кг (весовой)",
+    "pl": "130 kr za 1 kg (na wagę)"
+   }
+  },
+  "seko-ryba-po-gredku-200g": {
+   "name": {
+    "uk": "Seko риба по-грецьки, 200 г",
+    "en": "Seko Greek-style fish, 200 g",
+    "ru": "Seko рыба по-гречески, 200 г",
+    "pl": "Seko ryba po grecku, 200 g"
+   }
+  },
+  "uab-saldoga-ryba": {
+   "name": {
+    "uk": "Saldoga риба",
+    "en": "Saldoga fish",
+    "ru": "Saldoga рыба",
+    "pl": "Saldoga ryba"
+   }
+  },
+  "lemberg-ikra-chervona-losos-140g": {
+   "name": {
+    "uk": "Lemberg ікра червона лососева, 140 г",
+    "en": "Lemberg red salmon caviar, 140 g",
+    "ru": "Lemberg икра красная лососевая, 140 г",
+    "pl": "Lemberg kawior czerwony z łososia, 140 g"
+   }
+  },
+  "lemberg-ikra-keta-100g": {
+   "name": {
+    "uk": "Lemberg ікра кети, 100 г",
+    "en": "Lemberg chum salmon caviar, 100 g",
+    "ru": "Lemberg икра кеты, 100 г",
+    "pl": "Lemberg kawior z kety, 100 g"
+   }
+  },
+  "chipsers-cheese-60g": {
+   "name": {
+    "uk": "Chipsters чипси «Сир», 60 г",
+    "en": "Chipsters chips, cheese, 60 g",
+    "ru": "Chipsters чипсы «Сыр», 60 г",
+    "pl": "Chipsters chipsy serowe, 60 g"
+   }
+  },
+  "chipsters-borsh-100g": {
+   "name": {
+    "uk": "Chipsters чипси «Борщ», 100 г",
+    "en": "Chipsters chips, borscht, 100 g",
+    "ru": "Chipsters чипсы «Борщ», 100 г",
+    "pl": "Chipsters chipsy barszczowe, 100 g"
+   }
+  },
+  "flint-suhariki-krab-110g": {
+   "name": {
+    "uk": "Flint сухарики «Краб», 110 г",
+    "en": "Flint croutons, crab, 110 g",
+    "ru": "Flint сухарики «Краб», 110 г",
+    "pl": "Flint grzanki krabowe, 110 g"
+   }
+  },
+  "chipsters-becon-120gr": {
+   "name": {
+    "uk": "Chipsters чипси «Бекон», 120 г",
+    "en": "Chipsters chips, bacon, 120 g",
+    "ru": "Chipsters чипсы «Бекон», 120 г",
+    "pl": "Chipsters chipsy bekonowe, 120 g"
+   }
+  },
+  "flint-suhariki-cheese-70g": {
+   "name": {
+    "uk": "Flint сухарики «Сир», 70 г",
+    "en": "Flint croutons, cheese, 70 g",
+    "ru": "Flint сухарики «Сыр», 70 г",
+    "pl": "Flint grzanki serowe, 70 g"
+   }
+  },
+  "chipsters-smetana-zelen-120gr": {
+   "name": {
+    "uk": "Chipsters чипси «Сметана та зелень», 120 г",
+    "en": "Chipsters chips, sour cream & herbs, 120 g",
+    "ru": "Chipsters чипсы «Сметана и зелень», 120 г",
+    "pl": "Chipsters chipsy śmietana i zioła, 120 g"
+   }
+  },
+  "flint-suhariki-cmetana-zelen-70g": {
+   "name": {
+    "uk": "Flint сухарики «Сметана та зелень», 70 г",
+    "en": "Flint croutons, sour cream & herbs, 70 g",
+    "ru": "Flint сухарики «Сметана и зелень», 70 г",
+    "pl": "Flint grzanki śmietana i zioła, 70 g"
+   }
+  },
+  "chipsters-krab-120gr": {
+   "name": {
+    "uk": "Chipsters чипси «Краб», 120 г",
+    "en": "Chipsters chips, crab, 120 g",
+    "ru": "Chipsters чипсы «Краб», 120 г",
+    "pl": "Chipsters chipsy krabowe, 120 g"
+   }
+  },
+  "flint-suhariki-ikra-70g": {
+   "name": {
+    "uk": "Flint сухарики «Червона ікра», 70 г",
+    "en": "Flint croutons, red caviar, 70 g",
+    "ru": "Flint сухарики «Красная икра», 70 г",
+    "pl": "Flint grzanki o smaku kawioru, 70 g"
+   }
+  },
+  "chipsters-syr-zybulya-120gr": {
+   "name": {
+    "uk": "Chipsters чипси «Сир та цибуля», 120 г",
+    "en": "Chipsters chips, cheese & onion, 120 g",
+    "ru": "Chipsters чипсы «Сыр и лук», 120 г",
+    "pl": "Chipsters chipsy ser i cebula, 120 g"
+   }
+  },
+  "flint-hrin-holodez-70g": {
+   "name": {
+    "uk": "Flint сухарики «Холодець з хроном», 70 г",
+    "en": "Flint croutons, aspic & horseradish, 70 g",
+    "ru": "Flint сухарики «Холодец с хреном», 70 г",
+    "pl": "Flint grzanki galareta z chrzanem, 70 g"
+   }
+  },
+  "chips-lux-paprika-125g": {
+   "name": {
+    "uk": "Chips Lux чипси «Паприка», 125 г",
+    "en": "Chips Lux chips, paprika, 125 g",
+    "ru": "Chips Lux чипсы «Паприка», 125 г",
+    "pl": "Chips Lux chipsy paprykowe, 125 g"
+   }
+  },
+  "chips-lux-losos-vershki": {
+   "name": {
+    "uk": "Chips Lux чипси «Лосось у вершках»",
+    "en": "Chips Lux chips, salmon in cream",
+    "ru": "Chips Lux чипсы «Лосось в сливках»",
+    "pl": "Chips Lux chipsy łosoś w śmietanie"
+   }
+  },
+  "chips-lux-krab-125g": {
+   "name": {
+    "uk": "Chips Lux чипси «Краб», 125 г",
+    "en": "Chips Lux chips, crab, 125 g",
+    "ru": "Chips Lux чипсы «Краб», 125 г",
+    "pl": "Chips Lux chipsy krabowe, 125 g"
+   }
+  },
+  "san-sanych-semky-classic-xxl-285gr": {
+   "name": {
+    "uk": "Сан Санич насіння класичне XXL, 285 г",
+    "en": "San Sanych sunflower seeds classic XXL, 285 g",
+    "ru": "Сан Саныч семечки классические XXL, 285 г",
+    "pl": "San Sanych pestki słonecznika klasyczne XXL, 285 g"
+   }
+  },
+  "san-sanych-semky-solene-xxl-285gr": {
+   "name": {
+    "uk": "Сан Санич насіння солоне XXL, 285 г",
+    "en": "San Sanych salted sunflower seeds XXL, 285 g",
+    "ru": "Сан Саныч семечки солёные XXL, 285 г",
+    "pl": "San Sanych pestki słonecznika solone XXL, 285 g"
+   }
+  },
+  "semki-solone-240g": {
+   "name": {
+    "uk": "Насіння соняшнику солоне, 240 г",
+    "en": "Salted sunflower seeds, 240 g",
+    "ru": "Семечки солёные, 240 г",
+    "pl": "Pestki słonecznika solone, 240 g"
+   }
+  },
+  "semki-klasichni-240g-821": {
+   "name": {
+    "uk": "Насіння соняшнику класичне, 240 г",
+    "en": "Sunflower seeds classic, 240 g",
+    "ru": "Семечки классические, 240 г",
+    "pl": "Pestki słonecznika klasyczne, 240 g"
+   }
+  },
+  "chumak-sous-tartar-200gr": {
+   "name": {
+    "uk": "Чумак соус «Тартар», 200 г",
+    "en": "Chumak tartar sauce, 200 g",
+    "ru": "Чумак соус «Тартар», 200 г",
+    "pl": "Chumak sos tatarski, 200 g"
+   }
+  },
+  "torchin-ketchup-do-shashlyku-250gr": {
+   "name": {
+    "uk": "Торчин кетчуп до шашлику, 250 г",
+    "en": "Torchyn barbecue ketchup, 250 g",
+    "ru": "Торчин кетчуп к шашлыку, 250 г",
+    "pl": "Torchyn keczup do szaszłyków, 250 g"
+   }
+  },
+  "avokado-do-koreyskoyi-morkvi": {
+   "name": {
+    "uk": "Avokado приправа до корейської моркви",
+    "en": "Avokado seasoning for Korean carrots",
+    "ru": "Avokado приправа для моркови по-корейски",
+    "pl": "Avokado przyprawa do marchewki po koreańsku"
+   }
+  },
+  "chumak-sous-burger-200gr": {
+   "name": {
+    "uk": "Чумак соус «Бургер», 200 г",
+    "en": "Chumak burger sauce, 200 g",
+    "ru": "Чумак соус «Бургер», 200 г",
+    "pl": "Chumak sos burgerowy, 200 g"
+   }
+  },
+  "chumak-ketchup-do-shashlyku-250gr": {
+   "name": {
+    "uk": "Чумак кетчуп до шашлику, 250 г",
+    "en": "Chumak barbecue ketchup, 250 g",
+    "ru": "Чумак кетчуп к шашлыку, 250 г",
+    "pl": "Chumak keczup do szaszłyków, 250 g"
+   }
+  },
+  "veres-adzhika-po-gruzynski-310g": {
+   "name": {
+    "uk": "Верес аджика по-грузинськи, 310 г",
+    "en": "Veres Georgian-style adjika, 310 g",
+    "ru": "Верес аджика по-грузински, 310 г",
+    "pl": "Veres adżika po gruzińsku, 310 g"
+   }
+  },
+  "avokado-hmeli-suneli": {
+   "name": {
+    "uk": "Avokado хмелі-сунелі",
+    "en": "Avokado khmeli suneli spice mix",
+    "ru": "Avokado хмели-сунели",
+    "pl": "Avokado przyprawa chmeli-suneli"
+   }
+  },
+  "olis-sous-syrny-180g": {
+   "name": {
+    "uk": "Оліс соус сирний, 180 г",
+    "en": "Olis cheese sauce, 180 g",
+    "ru": "Олис соус сырный, 180 г",
+    "pl": "Olis sos serowy, 180 g"
+   }
+  },
+  "szczedro-majonez-premium-72-doypack-300g": {
+   "name": {
+    "uk": "Szczedro майонез «Premium 72%», дой-пак, 300 г",
+    "en": "Szczedro mayonnaise \"Premium 72%\", doypack, 300 g",
+    "ru": "Szczedro майонез «Premium 72%», дой-пак, 300 г",
+    "pl": "Szczedro majonez „Premium 72%”, doypack, 300 g"
+   }
+  },
+  "veres-adzhyka-gostra-500g": {
+   "name": {
+    "uk": "Верес аджика гостра, 500 г",
+    "en": "Veres hot adjika, 500 g",
+    "ru": "Верес аджика острая, 500 г",
+    "pl": "Veres adżika ostra, 500 g"
+   }
+  },
+  "runa-ketchup-dytyachy-kids": {
+   "name": {
+    "uk": "Runa кетчуп дитячий «Kids»",
+    "en": "Runa kids' ketchup",
+    "ru": "Runa кетчуп детский «Kids»",
+    "pl": "Runa keczup dla dzieci „Kids”"
+   }
+  },
+  "avokado-do-plovu": {
+   "name": {
+    "uk": "Avokado приправа до плову",
+    "en": "Avokado seasoning for plov",
+    "ru": "Avokado приправа для плова",
+    "pl": "Avokado przyprawa do plovu"
+   }
+  },
+  "olis-sous-chasnykovy-180gr": {
+   "name": {
+    "uk": "Оліс соус часниковий, 180 г",
+    "en": "Olis garlic sauce, 180 g",
+    "ru": "Олис соус чесночный, 180 г",
+    "pl": "Olis sos czosnkowy, 180 g"
+   }
+  },
+  "chumak-mayonez-provansal-500gr": {
+   "name": {
+    "uk": "Чумак майонез «Провансаль», 500 г",
+    "en": "Chumak \"Provençal\" mayonnaise, 500 g",
+    "ru": "Чумак майонез «Провансаль», 500 г",
+    "pl": "Chumak majonez „Prowansalski”, 500 g"
+   }
+  },
+  "shedro-ketchup-lagidnyj-doypack-250g": {
+   "name": {
+    "uk": "Щедро кетчуп «Лагідний», дой-пак, 250 г",
+    "en": "Shchedro mild ketchup, doypack, 250 g",
+    "ru": "Щедро кетчуп «Нежный», дой-пак, 250 г",
+    "pl": "Szczedro keczup łagodny, doypack, 250 g"
+   }
+  },
+  "runa-adgyka-485g": {
+   "name": {
+    "uk": "Runa аджика, 485 г",
+    "en": "Runa adjika, 485 g",
+    "ru": "Runa аджика, 485 г",
+    "pl": "Runa adżika, 485 g"
+   }
+  },
+  "shedro-chili-doypack-250g": {
+   "name": {
+    "uk": "Щедро кетчуп «Чилі», дой-пак, 250 г",
+    "en": "Shchedro chili ketchup, doypack, 250 g",
+    "ru": "Щедро кетчуп «Чили», дой-пак, 250 г",
+    "pl": "Szczedro keczup chili, doypack, 250 g"
+   }
+  },
+  "szczedro-majonez-prowansal-67-doypack-300g": {
+   "name": {
+    "uk": "Szczedro майонез «Провансаль 67%», дой-пак, 300 г",
+    "en": "Szczedro mayonnaise \"Provençal 67%\", doypack, 300 g",
+    "ru": "Szczedro майонез «Провансаль 67%», дой-пак, 300 г",
+    "pl": "Szczedro majonez „Prowansalski 67%”, doypack, 300 g"
+   }
+  },
+  "torchin-zapravka-220g-z-marinovanymi-ogirkami": {
+   "name": {
+    "uk": "Торчин заправка з маринованими огірками, 220 г",
+    "en": "Torchyn dressing with pickled cucumbers, 220 g",
+    "ru": "Торчин заправка с маринованными огурцами, 220 г",
+    "pl": "Torchyn sos z ogórkami marynowanymi, 220 g"
+   }
+  },
+  "primat-girchyzya-francuzka-180g": {
+   "name": {
+    "uk": "Primat гірчиця французька, 180 г",
+    "en": "Primat French mustard, 180 g",
+    "ru": "Primat горчица французская, 180 г",
+    "pl": "Primat musztarda francuska, 180 g"
+   }
+  },
+  "torchin-sous-barbecue-200gr": {
+   "name": {
+    "uk": "Торчин соус «Барбекю», 200 г",
+    "en": "Torchyn barbecue sauce, 200 g",
+    "ru": "Торчин соус «Барбекю», 200 г",
+    "pl": "Torchyn sos barbecue, 200 g"
+   }
+  },
+  "olis-mayonez-extra-40-560gr": {
+   "name": {
+    "uk": "Оліс майонез «Екстра» 40%, 560 г",
+    "en": "Olis mayonnaise \"Extra\" 40%, 560 g",
+    "ru": "Олис майонез «Экстра» 40%, 560 г",
+    "pl": "Olis majonez „Extra” 40%, 560 g"
+   }
+  },
+  "olis-mayonez-chudovy-50-560g": {
+   "name": {
+    "uk": "Оліс майонез «Чудовий» 50%, 560 г",
+    "en": "Olis mayonnaise \"Chudovyi\" 50%, 560 g",
+    "ru": "Олис майонез «Чудесный» 50%, 560 г",
+    "pl": "Olis majonez „Wspaniały” 50%, 560 g"
+   }
+  },
+  "torchin-zapravka-tomatna-z-bolgarskim-perzem-220g": {
+   "name": {
+    "uk": "Торчин заправка томатна з болгарським перцем, 220 г",
+    "en": "Torchyn tomato dressing with bell pepper, 220 g",
+    "ru": "Торчин заправка томатная с болгарским перцем, 220 г",
+    "pl": "Torchyn sos pomidorowy z papryką, 220 g"
+   }
+  },
+  "olis-mayonez-stolovy-67-560g": {
+   "name": {
+    "uk": "Оліс майонез «Столовий» 67%, 560 г",
+    "en": "Olis mayonnaise \"Stolovyi\" 67%, 560 g",
+    "ru": "Олис майонез «Столовый» 67%, 560 г",
+    "pl": "Olis majonez „Stołowy” 67%, 560 g"
+   }
+  },
+  "veres-girchyza-z-hronom-130gr": {
+   "name": {
+    "uk": "Верес гірчиця з хроном, 130 г",
+    "en": "Veres mustard with horseradish, 130 g",
+    "ru": "Верес горчица с хреном, 130 г",
+    "pl": "Veres musztarda z chrzanem, 130 g"
+   }
+  },
+  "olis-mayonez-67-300g": {
+   "name": {
+    "uk": "Оліс майонез 67%, 300 г",
+    "en": "Olis mayonnaise 67%, 300 g",
+    "ru": "Олис майонез 67%, 300 г",
+    "pl": "Olis majonez 67%, 300 g"
+   }
+  },
+  "torchin-zapravka-buryakovo-tomatna-220g": {
+   "name": {
+    "uk": "Торчин заправка буряково-томатна, 220 г",
+    "en": "Torchyn beetroot & tomato dressing, 220 g",
+    "ru": "Торчин заправка свекольно-томатная, 220 г",
+    "pl": "Torchyn sos buraczano-pomidorowy, 220 g"
+   }
+  },
+  "veres-girchyza-amerykanska-120gr": {
+   "name": {
+    "uk": "Верес гірчиця «Американська», 120 г",
+    "en": "Veres American mustard, 120 g",
+    "ru": "Верес горчица «Американская», 120 г",
+    "pl": "Veres musztarda amerykańska, 120 g"
+   }
+  },
+  "veres-girchyza-ukrainska-mizna-130gr": {
+   "name": {
+    "uk": "Верес гірчиця «Українська» міцна, 130 г",
+    "en": "Veres \"Ukrainian\" strong mustard, 130 g",
+    "ru": "Верес горчица «Украинская» крепкая, 130 г",
+    "pl": "Veres musztarda „Ukraińska” ostra, 130 g"
+   }
+  },
+  "torchin-mayonez-europeisky-72-520g": {
+   "name": {
+    "uk": "Торчин майонез «Європейський» 72%, 520 г",
+    "en": "Torchyn \"European\" mayonnaise 72%, 520 g",
+    "ru": "Торчин майонез «Европейский» 72%, 520 г",
+    "pl": "Torchyn majonez „Europejski” 72%, 520 g"
+   }
+  },
+  "veres-adzhika-kavjazka-gostra-130g": {
+   "name": {
+    "uk": "Верес аджика кавказька гостра, 130 г",
+    "en": "Veres hot Caucasian adjika, 130 g",
+    "ru": "Верес аджика кавказская острая, 130 г",
+    "pl": "Veres adżika kaukaska ostra, 130 g"
+   }
+  },
+  "torchin-sous-gribny-200g": {
+   "name": {
+    "uk": "Торчин соус грибний, 200 г",
+    "en": "Torchyn mushroom sauce, 200 g",
+    "ru": "Торчин соус грибной, 200 г",
+    "pl": "Torchyn sos grzybowy, 200 g"
+   }
+  },
+  "torchin-sous-franzuzkiy-200g": {
+   "name": {
+    "uk": "Торчин соус «Французький», 200 г",
+    "en": "Torchyn French sauce, 200 g",
+    "ru": "Торчин соус «Французский», 200 г",
+    "pl": "Torchyn sos francuski, 200 g"
+   }
+  },
+  "torchin-sous-chasnykoviy.-200g": {
+   "name": {
+    "uk": "Торчин соус часниковий, 200 г",
+    "en": "Torchyn garlic sauce, 200 g",
+    "ru": "Торчин соус чесночный, 200 г",
+    "pl": "Torchyn sos czosnkowy, 200 g"
+   }
+  },
+  "shedro-sous-hersonskiy-480g": {
+   "name": {
+    "uk": "Щедро соус «Херсонський», 480 г",
+    "en": "Shchedro \"Khersonskyi\" sauce, 480 g",
+    "ru": "Щедро соус «Херсонский», 480 г",
+    "pl": "Szczedro sos „Chersoński”, 480 g"
+   }
+  },
+  "shedro-sous-bbq-doypack-200g": {
+   "name": {
+    "uk": "Щедро соус «BBQ», дой-пак, 200 г",
+    "en": "Shchedro BBQ sauce, doypack, 200 g",
+    "ru": "Щедро соус «BBQ», дой-пак, 200 г",
+    "pl": "Szczedro sos BBQ, doypack, 200 g"
+   }
+  },
+  "runa-tomatna-pasta-490g": {
+   "name": {
+    "uk": "Runa томатна паста, 490 г",
+    "en": "Runa tomato paste, 490 g",
+    "ru": "Runa томатная паста, 490 г",
+    "pl": "Runa koncentrat pomidorowy, 490 g"
+   }
+  },
+  "veres-sous-sacibeli-360g": {
+   "name": {
+    "uk": "Верес соус «Сацибелі», 360 г",
+    "en": "Veres satsibeli sauce, 360 g",
+    "ru": "Верес соус «Сацибели», 360 г",
+    "pl": "Veres sos satsibeli, 360 g"
+   }
+  },
+  "ferma-maslo-shokoladne-62.5": {
+   "name": {
+    "uk": "Ферма масло шоколадне 62,5%",
+    "en": "Ferma chocolate butter 62.5%",
+    "ru": "Ферма масло шоколадное 62,5%",
+    "pl": "Ferma masło czekoladowe 62,5%"
+   }
+  },
+  "jaunpils-tvorog-9-600gr": {
+   "name": {
+    "uk": "Jaunpils сир кисломолочний 9%, 600 г",
+    "en": "Jaunpils cottage cheese 9%, 600 g",
+    "ru": "Jaunpils творог 9%, 600 г",
+    "pl": "Jaunpils twaróg 9%, 600 g"
+   },
+   "description": {
+    "uk": "Латвія",
+    "en": "Latvia",
+    "ru": "Латвия",
+    "pl": "Łotwa"
+   }
+  },
+  "laciate-moloko-3.2-1l-duzhe-smachne": {
+   "name": {
+    "uk": "Łaciate молоко 3,2%, 1 л (дуже смачне)",
+    "en": "Łaciate milk 3.2%, 1 l (very tasty)",
+    "ru": "Łaciate молоко 3,2%, 1 л (очень вкусное)",
+    "pl": "Łaciate mleko 3,2%, 1 l (bardzo smaczne)"
+   },
+   "description": {
+    "uk": "Польща",
+    "en": "Poland",
+    "ru": "Польша",
+    "pl": "Polska"
+   }
+  },
+  "komo-sheese-krevetochny": {
+   "name": {
+    "uk": "Komo сир креветковий у тюбику",
+    "en": "Komo shrimp cheese spread in a tube",
+    "ru": "Komo сыр креветочный в тюбике",
+    "pl": "Komo serek krewetkowy w tubce"
+   },
+   "description": {
+    "uk": "У тюбику",
+    "en": "In a tube",
+    "ru": "В тюбике",
+    "pl": "W tubce"
+   }
+  },
+  "jaunpils-tvorog-5-600gr": {
+   "name": {
+    "uk": "Jaunpils сир кисломолочний 5%, 600 г",
+    "en": "Jaunpils cottage cheese 5%, 600 g",
+    "ru": "Jaunpils творог 5%, 600 г",
+    "pl": "Jaunpils twaróg 5%, 600 g"
+   },
+   "description": {
+    "uk": "Латвія",
+    "en": "Latvia",
+    "ru": "Латвия",
+    "pl": "Łotwa"
+   }
+  },
+  "steinhauer-moloko-zgushene-397g-857": {
+   "name": {
+    "uk": "Steinhauer молоко згущене, 397 г",
+    "en": "Steinhauer condensed milk, 397 g",
+    "ru": "Steinhauer молоко сгущённое, 397 г",
+    "pl": "Steinhauer mleko skondensowane, 397 g"
+   }
+  },
+  "milochka-tvorog-30-275gr": {
+   "name": {
+    "uk": "Milochka сир кисломолочний 30%, 275 г",
+    "en": "Milochka cottage cheese 30%, 275 g",
+    "ru": "Milochka творог 30%, 275 г",
+    "pl": "Milochka twaróg 30%, 275 g"
+   },
+   "description": {
+    "uk": "Польща",
+    "en": "Poland",
+    "ru": "Польша",
+    "pl": "Polska"
+   }
+  },
+  "komo-cheese-gorihovy-185g": {
+   "name": {
+    "uk": "Komo сир горіховий, 185 г",
+    "en": "Komo cheese with nuts, 185 g",
+    "ru": "Komo сыр ореховый, 185 г",
+    "pl": "Komo ser orzechowy, 185 g"
+   }
+  },
+  "milochka-maslo-82": {
+   "name": {
+    "uk": "Milochka масло вершкове 82%",
+    "en": "Milochka butter 82%",
+    "ru": "Milochka масло сливочное 82%",
+    "pl": "Milochka masło 82%"
+   }
+  },
+  "moya-semya-ryazhenka-3-5-1l": {
+   "name": {
+    "uk": "Моя Сім'я ряжанка 3,5%, 1 л",
+    "en": "Moya Semya ryazhenka (baked milk kefir) 3.5%, 1 l",
+    "ru": "Моя Семья ряженка 3,5%, 1 л",
+    "pl": "Moja Rodzina riażenka 3,5%, 1 l"
+   }
+  },
+  "steinhauer-moloko-zgushene-varene-295g": {
+   "name": {
+    "uk": "Steinhauer молоко згущене варене, 295 г",
+    "en": "Steinhauer boiled condensed milk (dulce), 295 g",
+    "ru": "Steinhauer молоко сгущённое варёное, 295 г",
+    "pl": "Steinhauer mleko skondensowane gotowane, 295 g"
+   }
+  },
+  "milochka-tvorog-15-275gr": {
+   "name": {
+    "uk": "Milochka сир кисломолочний 15%, 275 г",
+    "en": "Milochka cottage cheese 15%, 275 g",
+    "ru": "Milochka творог 15%, 275 г",
+    "pl": "Milochka twaróg 15%, 275 g"
+   },
+   "description": {
+    "uk": "Польща",
+    "en": "Poland",
+    "ru": "Польша",
+    "pl": "Polska"
+   }
+  },
+  "komo-cheese-tradyciyniy-185g": {
+   "name": {
+    "uk": "Komo сир «Традиційний», 185 г",
+    "en": "Komo \"Traditional\" cheese, 185 g",
+    "ru": "Komo сыр «Традиционный», 185 г",
+    "pl": "Komo ser „Tradycyjny”, 185 g"
+   }
+  },
+  "rodnaya-derevnya-kefir-1l": {
+   "name": {
+    "uk": "Родная Деревня кефір, 1 л",
+    "en": "Rodnaya Derevnya kefir, 1 l",
+    "ru": "Родная Деревня кефир, 1 л",
+    "pl": "Rodnaja Dieriewnia kefir, 1 l"
+   }
+  },
+  "moloko-zgushene-290g-912": {
+   "name": {
+    "uk": "Молоко згущене, 290 г",
+    "en": "Condensed milk, 290 g",
+    "ru": "Молоко сгущённое, 290 г",
+    "pl": "Mleko skondensowane, 290 g"
+   }
+  },
+  "komo-cheese-tenero-185g": {
+   "name": {
+    "uk": "Komo сир «Tenero», 185 г",
+    "en": "Komo \"Tenero\" cheese, 185 g",
+    "ru": "Komo сыр «Tenero», 185 г",
+    "pl": "Komo ser „Tenero”, 185 g"
+   }
+  },
+  "jaunpils-tvorog-0.5-600gr": {
+   "name": {
+    "uk": "Jaunpils сир кисломолочний 0,5%, 600 г",
+    "en": "Jaunpils cottage cheese 0.5%, 600 g",
+    "ru": "Jaunpils творог 0,5%, 600 г",
+    "pl": "Jaunpils twaróg 0,5%, 600 g"
+   },
+   "description": {
+    "uk": "Латвія",
+    "en": "Latvia",
+    "ru": "Латвия",
+    "pl": "Łotwa"
+   }
+  },
+  "zorka-moya-ryazhenka-500g": {
+   "name": {
+    "uk": "Зорька «Моя» ряжанка, 500 г",
+    "en": "Zorka \"Moya\" ryazhenka, 500 g",
+    "ru": "Зорька «Моя» ряженка, 500 г",
+    "pl": "Zorka „Moja” riażenka, 500 g"
+   }
+  },
+  "komo-cheese-plavleny-chasnyk-zelen-75gr": {
+   "name": {
+    "uk": "Komo сир плавлений з часником і зеленню, 75 г",
+    "en": "Komo processed cheese with garlic & herbs, 75 g",
+    "ru": "Komo сыр плавленый с чесноком и зеленью, 75 г",
+    "pl": "Komo serek topiony z czosnkiem i ziołami, 75 g"
+   }
+  },
+  "milochka-tvorog-zernisty-16-600gr": {
+   "name": {
+    "uk": "Milochka сир зернистий 16%, 600 г",
+    "en": "Milochka granular cottage cheese 16%, 600 g",
+    "ru": "Milochka творог зернистый 16%, 600 г",
+    "pl": "Milochka serek ziarnisty 16%, 600 g"
+   },
+   "description": {
+    "uk": "Латвія",
+    "en": "Latvia",
+    "ru": "Латвия",
+    "pl": "Łotwa"
+   }
+  },
+  "myau-molochnyj-napij-z-polunytseju-250g": {
+   "name": {
+    "uk": "Мяу молочний напій з полуницею, 250 мл",
+    "en": "Miau strawberry milk drink, 250 ml",
+    "ru": "Мяу молочный напиток с клубникой, 250 мл",
+    "pl": "Miau napój mleczny truskawkowy, 250 ml"
+   },
+   "description": {
+    "uk": "250 мл",
+    "en": "250 ml",
+    "ru": "250 мл",
+    "pl": "250 ml"
+   }
+  },
+  "milochka-tvorog-zernisty-30-600gr": {
+   "name": {
+    "uk": "Milochka сир зернистий 30%, 600 г",
+    "en": "Milochka granular cottage cheese 30%, 600 g",
+    "ru": "Milochka творог зернистый 30%, 600 г",
+    "pl": "Milochka serek ziarnisty 30%, 600 g"
+   },
+   "description": {
+    "uk": "Латвія",
+    "en": "Latvia",
+    "ru": "Латвия",
+    "pl": "Łotwa"
+   }
+  },
+  "komo-cheese-plavleny-75gr": {
+   "name": {
+    "uk": "Komo сир плавлений, 75 г",
+    "en": "Komo processed cheese, 75 g",
+    "ru": "Komo сыр плавленый, 75 г",
+    "pl": "Komo serek topiony, 75 g"
+   }
+  },
+  "wloszczowa-tvorog-8-1kg": {
+   "name": {
+    "uk": "Włoszczowa сир кисломолочний 8%, 1 кг",
+    "en": "Włoszczowa cottage cheese 8%, 1 kg",
+    "ru": "Włoszczowa творог 8%, 1 кг",
+    "pl": "Włoszczowa twaróg 8%, 1 kg"
+   },
+   "description": {
+    "uk": "Польща",
+    "en": "Poland",
+    "ru": "Польша",
+    "pl": "Polska"
+   }
+  },
+  "komo-cheese-plavleny-golandsky-75gr": {
+   "name": {
+    "uk": "Komo сир плавлений «Голландський», 75 г",
+    "en": "Komo processed cheese \"Dutch\", 75 g",
+    "ru": "Komo сыр плавленый «Голландский», 75 г",
+    "pl": "Komo serek topiony „Holenderski”, 75 g"
+   }
+  },
+  "syrni-palychky-mu-mu-ka-80g": {
+   "name": {
+    "uk": "Сирні палички «Му-му-ка», 80 г",
+    "en": "Mu Mu Ka cheese sticks, 80 g",
+    "ru": "Сырные палочки «Му-му-ка», 80 г",
+    "pl": "Paluszki serowe „Mu Mu Ka”, 80 g"
+   }
+  },
+  "miau-molochnyj-napij-z-shokoladom-250g": {
+   "name": {
+    "uk": "Мяу молочний напій з шоколадом, 250 мл",
+    "en": "Miau chocolate milk drink, 250 ml",
+    "ru": "Мяу молочный напиток с шоколадом, 250 мл",
+    "pl": "Miau napój mleczny czekoladowy, 250 ml"
+   },
+   "description": {
+    "uk": "250 мл",
+    "en": "250 ml",
+    "ru": "250 мл",
+    "pl": "250 ml"
+   }
+  },
+  "mlekpol-tvorog-8-275gr": {
+   "name": {
+    "uk": "Mlekpol сир кисломолочний 8%, 275 г",
+    "en": "Mlekpol cottage cheese 8%, 275 g",
+    "ru": "Mlekpol творог 8%, 275 г",
+    "pl": "Mlekpol twaróg 8%, 275 g"
+   },
+   "description": {
+    "uk": "Польща",
+    "en": "Poland",
+    "ru": "Польша",
+    "pl": "Polska"
+   }
+  },
+  "mlekpol-syr-kovbasnyj-kopchenyj-tverdyj": {
+   "name": {
+    "uk": "Mlekpol сир ковбасний копчений твердий",
+    "en": "Mlekpol smoked sausage-shaped hard cheese",
+    "ru": "Mlekpol сыр колбасный копчёный твёрдый",
+    "pl": "Mlekpol ser wędzony twardy (kiełbaskowy)"
+   },
+   "description": {
+    "uk": "Шматок 600–700 г",
+    "en": "Piece 600–700 g",
+    "ru": "Кусок 600–700 г",
+    "pl": "Kawałek 600–700 g"
+   }
+  },
+  "mlrkpol-tvorog-4-275g": {
+   "name": {
+    "uk": "Mlekpol сир кисломолочний 4%, 275 г",
+    "en": "Mlekpol cottage cheese 4%, 275 g",
+    "ru": "Mlekpol творог 4%, 275 г",
+    "pl": "Mlekpol twaróg 4%, 275 g"
+   },
+   "description": {
+    "uk": "Польща",
+    "en": "Poland",
+    "ru": "Польша",
+    "pl": "Polska"
+   }
+  },
+  "mlekpol-syr-kovbasnyj-kopchenyj-price-za-kg": {
+   "name": {
+    "uk": "Mlekpol сир ковбасний копчений (ціна за кг)",
+    "en": "Mlekpol smoked sausage-shaped cheese (price per kg)",
+    "ru": "Mlekpol сыр колбасный копчёный (цена за кг)",
+    "pl": "Mlekpol ser wędzony kiełbaskowy (cena za kg)"
+   },
+   "description": {
+    "uk": "250–350 г",
+    "en": "250–350 g",
+    "ru": "250–350 г",
+    "pl": "250–350 g"
+   }
+  },
+  "arpi-syr-adygejskyj-400g": {
+   "name": {
+    "uk": "Arpi сир «Адигейський», 400 г",
+    "en": "Arpi Adyghe cheese, 400 g",
+    "ru": "Arpi сыр «Адыгейский», 400 г",
+    "pl": "Arpi ser adygejski, 400 g"
+   }
+  },
+  "ferma-brynza-180gr": {
+   "name": {
+    "uk": "Ферма бринза, 180 г",
+    "en": "Ferma brynza (brined cheese), 180 g",
+    "ru": "Ферма брынза, 180 г",
+    "pl": "Ferma bryndza, 180 g"
+   }
+  },
+  "arpi-syr-suli-guli-400g": {
+   "name": {
+    "uk": "Arpi сир «Сулугуні», 400 г",
+    "en": "Arpi suluguni cheese, 400 g",
+    "ru": "Arpi сыр «Сулугуни», 400 г",
+    "pl": "Arpi ser suluguni, 400 g"
+   }
+  },
+  "svalya-tvorog-zernisty-9-450g": {
+   "name": {
+    "uk": "Свалява сир зернистий 9%, 450 г",
+    "en": "Svaliava granular cottage cheese 9%, 450 g",
+    "ru": "Свалява творог зернистый 9%, 450 г",
+    "pl": "Swaliawa serek ziarnisty 9%, 450 g"
+   }
+  },
+  "milochka-syrguni-400g": {
+   "name": {
+    "uk": "Milochka сир «Сиргуні», 400 г",
+    "en": "Milochka \"Syrguni\" cheese, 400 g",
+    "ru": "Milochka сыр «Сыргуни», 400 г",
+    "pl": "Milochka ser „Syrguni”, 400 g"
+   }
+  },
+  "arpi-syr-pletenyj-kopchenyj-50g": {
+   "name": {
+    "uk": "Arpi сир плетений копчений, 50 г",
+    "en": "Arpi smoked braided cheese, 50 g",
+    "ru": "Arpi сыр плетёный копчёный, 50 г",
+    "pl": "Arpi ser pleciony wędzony, 50 g"
+   }
+  },
+  "platnika-smetana-200g-12": {
+   "name": {
+    "uk": "Platnika сметана 12%, 200 г",
+    "en": "Platnika sour cream 12%, 200 g",
+    "ru": "Platnika сметана 12%, 200 г",
+    "pl": "Platnika śmietana 12%, 200 g"
+   }
+  },
+  "platnika-smetana-200g-18": {
+   "name": {
+    "uk": "Platnika сметана 18%, 200 г",
+    "en": "Platnika sour cream 18%, 200 g",
+    "ru": "Platnika сметана 18%, 200 г",
+    "pl": "Platnika śmietana 18%, 200 g"
+   }
+  },
+  "platnika-smetana-18-400g": {
+   "name": {
+    "uk": "Platnika сметана 18%, 400 г",
+    "en": "Platnika sour cream 18%, 400 g",
+    "ru": "Platnika сметана 18%, 400 г",
+    "pl": "Platnika śmietana 18%, 400 g"
+   }
+  },
+  "platnika-smetana-12-400g": {
+   "name": {
+    "uk": "Platnika сметана 12%, 400 г",
+    "en": "Platnika sour cream 12%, 400 g",
+    "ru": "Platnika сметана 12%, 400 г",
+    "pl": "Platnika śmietana 12%, 400 g"
+   }
+  },
+  "leonka-syr-kopchenyj-kosychka-105g": {
+   "name": {
+    "uk": "Leonka сир копчений «Косичка», 105 г",
+    "en": "Leonka smoked braided cheese, 105 g",
+    "ru": "Leonka сыр копчёный «Косичка», 105 г",
+    "pl": "Leonka ser wędzony warkocz, 105 g"
+   }
+  },
+  "kvas-taras-0.5": {
+   "name": {
+    "uk": "Квас «Тарас», 0,5 л",
+    "en": "Kvass \"Taras\", 0.5 l",
+    "ru": "Квас «Тарас», 0,5 л",
+    "pl": "Kwas „Taras”, 0,5 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "borzhomi-1l": {
+   "name": {
+    "uk": "Боржомі, 1 л",
+    "en": "Borjomi mineral water, 1 l",
+    "ru": "Боржоми, 1 л",
+    "pl": "Borjomi woda mineralna, 1 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "revo-vodka-energy-330-ml-10": {
+   "name": {
+    "uk": "Revo Vodka Energy 10%, 330 мл",
+    "en": "Revo Vodka Energy 10%, 330 ml",
+    "ru": "Revo Vodka Energy 10%, 330 мл",
+    "pl": "Revo Vodka Energy 10%, 330 ml"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "nash-sik-granat-950gr": {
+   "name": {
+    "uk": "Наш Сік гранатовий, 950 мл",
+    "en": "Nash Sik pomegranate juice, 950 ml",
+    "ru": "Наш Сок гранатовый, 950 мл",
+    "pl": "Nash Sik sok z granatu, 950 ml"
+   }
+  },
+  "borjomi-0.5l": {
+   "name": {
+    "uk": "Боржомі, 0,5 л",
+    "en": "Borjomi mineral water, 0.5 l",
+    "ru": "Боржоми, 0,5 л",
+    "pl": "Borjomi woda mineralna, 0,5 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "hell-strong-classic-250ml": {
+   "name": {
+    "uk": "Hell Strong Classic, 250 мл",
+    "en": "Hell Strong Classic, 250 ml",
+    "ru": "Hell Strong Classic, 250 мл",
+    "pl": "Hell Strong Classic, 250 ml"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "kvas-taras-2l": {
+   "name": {
+    "uk": "Квас «Тарас», 2 л",
+    "en": "Kvass \"Taras\", 2 l",
+    "ru": "Квас «Тарас», 2 л",
+    "pl": "Kwas „Taras”, 2 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "nash-sik-yabluko-950gr": {
+   "name": {
+    "uk": "Наш Сік яблучний, 950 мл",
+    "en": "Nash Sik apple juice, 950 ml",
+    "ru": "Наш Сок яблочный, 950 мл",
+    "pl": "Nash Sik sok jabłkowy, 950 ml"
+   }
+  },
+  "kvas-taras-bily-1.5": {
+   "name": {
+    "uk": "Квас «Тарас» білий, 1,5 л",
+    "en": "Kvass \"Taras\" white, 1.5 l",
+    "ru": "Квас «Тарас» белый, 1,5 л",
+    "pl": "Kwas „Taras” biały, 1,5 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "hortytsa-vodka-ice-0.5l": {
+   "name": {
+    "uk": "Хортиця горілка «Ice», 0,5 л",
+    "en": "Khortytsa vodka \"Ice\", 0.5 l",
+    "ru": "Хортица водка «Ice», 0,5 л",
+    "pl": "Chortyca wódka „Ice”, 0,5 l"
+   }
+  },
+  "zgivchik-grusha-2l": {
+   "name": {
+    "uk": "Живчик грушевий, 2 л",
+    "en": "Zhyvchyk pear soft drink, 2 l",
+    "ru": "Живчик грушевый, 2 л",
+    "pl": "Żywczyk napój gruszkowy, 2 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "nash-sik-multivitamin-nektar-950gr": {
+   "name": {
+    "uk": "Наш Сік мультивітамінний нектар, 950 мл",
+    "en": "Nash Sik multivitamin nectar, 950 ml",
+    "ru": "Наш Сок мультивитаминный нектар, 950 мл",
+    "pl": "Nash Sik nektar multiwitaminowy, 950 ml"
+   }
+  },
+  "kozel-pyvo-svitle-glas-0.5": {
+   "name": {
+    "uk": "Velkopopovický Kozel пиво світле, скло 0,5 л",
+    "en": "Kozel lager beer, glass bottle 0.5 l",
+    "ru": "Velkopopovický Kozel пиво светлое, стекло 0,5 л",
+    "pl": "Kozel piwo jasne, butelka 0,5 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "hortytsa-vodka-platinum-0.5l": {
+   "name": {
+    "uk": "Хортиця горілка «Platinum», 0,5 л",
+    "en": "Khortytsa vodka \"Platinum\", 0.5 l",
+    "ru": "Хортица водка «Platinum», 0,5 л",
+    "pl": "Chortyca wódka „Platinum”, 0,5 l"
+   }
+  },
+  "zgivchik-grusha-1l": {
+   "name": {
+    "uk": "Живчик грушевий, 1 л",
+    "en": "Zhyvchyk pear soft drink, 1 l",
+    "ru": "Живчик грушевый, 1 л",
+    "pl": "Żywczyk napój gruszkowy, 1 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "nash-sik-yabluko-vinograd-1.93l": {
+   "name": {
+    "uk": "Наш Сік яблучно-виноградний, 1,93 л",
+    "en": "Nash Sik apple & grape juice, 1.93 l",
+    "ru": "Наш Сок яблочно-виноградный, 1,93 л",
+    "pl": "Nash Sik sok jabłkowo-winogronowy, 1,93 l"
+   }
+  },
+  "kozel-pyvo-temne-glas-0.5": {
+   "name": {
+    "uk": "Velkopopovický Kozel пиво темне, скло 0,5 л",
+    "en": "Kozel dark beer, glass bottle 0.5 l",
+    "ru": "Velkopopovický Kozel пиво тёмное, стекло 0,5 л",
+    "pl": "Kozel piwo ciemne, butelka 0,5 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "hortytsa-vodka-classic-0.5l": {
+   "name": {
+    "uk": "Хортиця горілка «Classic», 0,5 л",
+    "en": "Khortytsa vodka \"Classic\", 0.5 l",
+    "ru": "Хортица водка «Classic», 0,5 л",
+    "pl": "Chortyca wódka „Classic”, 0,5 l"
+   }
+  },
+  "non-stop-energy-drink-original-250ml": {
+   "name": {
+    "uk": "Non Stop енергетик «Original», 250 мл",
+    "en": "Non Stop energy drink Original, 250 ml",
+    "ru": "Non Stop энергетик «Original», 250 мл",
+    "pl": "Non Stop napój energetyczny Original, 250 ml"
+   }
+  },
+  "nash-sik-multifrukt-1.93l": {
+   "name": {
+    "uk": "Наш Сік мультифрукт, 1,93 л",
+    "en": "Nash Sik multifruit juice, 1.93 l",
+    "ru": "Наш Сок мультифрукт, 1,93 л",
+    "pl": "Nash Sik sok wieloowocowy, 1,93 l"
+   }
+  },
+  "hortytsa-silver-ice-0.5l": {
+   "name": {
+    "uk": "Хортиця «Silver Ice», 0,5 л",
+    "en": "Khortytsa \"Silver Ice\", 0.5 l",
+    "ru": "Хортица «Silver Ice», 0,5 л",
+    "pl": "Chortyca „Silver Ice”, 0,5 l"
+   }
+  },
+  "non-stop-energy-drink-jungle-250ml": {
+   "name": {
+    "uk": "Non Stop енергетик «Jungle», 250 мл",
+    "en": "Non Stop energy drink Jungle, 250 ml",
+    "ru": "Non Stop энергетик «Jungle», 250 мл",
+    "pl": "Non Stop napój energetyczny Jungle, 250 ml"
+   }
+  },
+  "nash-sik-multivitamin-z-myakotyu-1.93l": {
+   "name": {
+    "uk": "Наш Сік мультивітамін з м'якоттю, 1,93 л",
+    "en": "Nash Sik multivitamin juice with pulp, 1.93 l",
+    "ru": "Наш Сок мультивитамин с мякотью, 1,93 л",
+    "pl": "Nash Sik sok multiwitaminowy z miąższem, 1,93 l"
+   }
+  },
+  "hortytsa-vodka-premium-0.5l": {
+   "name": {
+    "uk": "Хортиця горілка «Premium», 0,5 л",
+    "en": "Khortytsa vodka \"Premium\", 0.5 l",
+    "ru": "Хортица водка «Premium», 0,5 л",
+    "pl": "Chortyca wódka „Premium”, 0,5 l"
+   }
+  },
+  "bon-buasson-tayga-2l": {
+   "name": {
+    "uk": "Бон Буассон «Тайга», 2 л",
+    "en": "Bon Boisson \"Taiga\" soft drink, 2 l",
+    "ru": "Бон Буассон «Тайга», 2 л",
+    "pl": "Bon Boisson „Tajga”, 2 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "polyana-kvasova-1.5l": {
+   "name": {
+    "uk": "Поляна квасова, 1,5 л",
+    "en": "Poliana Kvasova mineral water, 1.5 l",
+    "ru": "Поляна Квасова, 1,5 л",
+    "pl": "Polana Kwasowa woda mineralna, 1,5 l"
+   },
+   "description": {
+    "uk": "+3 kr застава (пант)",
+    "en": "+3 kr deposit (pant)",
+    "ru": "+3 kr залог (пант)",
+    "pl": "+3 kr kaucja (pant)"
+   }
+  },
+  "bon-buasson-moxito-polunitsa-2l": {
+   "name": {
+    "uk": "Бон Буассон «Мохіто полуниця», 2 л",
+    "en": "Bon Boisson \"Mojito strawberry\", 2 l",
+    "ru": "Бон Буассон «Мохито клубника», 2 л",
+    "pl": "Bon Boisson „Mojito truskawka”, 2 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "polyana-kvasova-1.5lh-6sht": {
+   "name": {
+    "uk": "Поляна квасова, 1,5 л × 6 шт",
+    "en": "Poliana Kvasova mineral water, 1.5 l × 6 pcs",
+    "ru": "Поляна Квасова, 1,5 л × 6 шт",
+    "pl": "Polana Kwasowa woda mineralna, 1,5 l × 6 szt."
+   },
+   "description": {
+    "uk": "+18 kr застава (пант)",
+    "en": "+18 kr deposit (pant)",
+    "ru": "+18 kr залог (пант)",
+    "pl": "+18 kr kaucja (pant)"
+   }
+  },
+  "lvivske-1715-pyvo-svitle-1.12l": {
+   "name": {
+    "uk": "Львівське 1715 пиво світле, 1,12 л",
+    "en": "Lvivske 1715 lager, 1.12 l",
+    "ru": "Львовское 1715 пиво светлое, 1,12 л",
+    "pl": "Lwowskie 1715 piwo jasne, 1,12 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "jaffa-sik-tropical-950g": {
+   "name": {
+    "uk": "Jaffa сік «Тропічний», 950 мл",
+    "en": "Jaffa tropical juice, 950 ml",
+    "ru": "Jaffa сок «Тропический», 950 мл",
+    "pl": "Jaffa sok tropikalny, 950 ml"
+   }
+  },
+  "bon-buasson-moxito-lime-2l": {
+   "name": {
+    "uk": "Бон Буассон «Мохіто лайм», 2 л",
+    "en": "Bon Boisson \"Mojito lime\", 2 l",
+    "ru": "Бон Буассон «Мохито лайм», 2 л",
+    "pl": "Bon Boisson „Mojito limonka”, 2 l"
+   }
+  },
+  "lvivske-pyvo-svitle-0.9ml": {
+   "name": {
+    "uk": "Львівське пиво світле, 0,9 л",
+    "en": "Lvivske lager, 0.9 l",
+    "ru": "Львовское пиво светлое, 0,9 л",
+    "pl": "Lwowskie piwo jasne, 0,9 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1,5 kr",
+    "en": "Deposit (pant) 1.5 kr",
+    "ru": "Залог (пант) 1,5 kr",
+    "pl": "Kaucja (pant) 1,5 kr"
+   }
+  },
+  "lvivske-myake-pyvo-0.48l-metal": {
+   "name": {
+    "uk": "Львівське «М'яке» пиво, банка 0,48 л",
+    "en": "Lvivske \"Myake\" beer, can 0.48 l",
+    "ru": "Львовское «Мягкое» пиво, банка 0,48 л",
+    "pl": "Lwowskie piwo „Miękkie”, puszka 0,48 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "ukrainka-vodka-z-medom-perzem-0.7l": {
+   "name": {
+    "uk": "Українка горілка з медом та перцем, 0,7 л",
+    "en": "Ukrainka honey & pepper vodka, 0.7 l",
+    "ru": "Украинка водка с мёдом и перцем, 0,7 л",
+    "pl": "Ukrainka wódka z miodem i pieprzem, 0,7 l"
+   }
+  },
+  "jaffa-sik-tomat-950g": {
+   "name": {
+    "uk": "Jaffa сік томатний, 950 мл",
+    "en": "Jaffa tomato juice, 950 ml",
+    "ru": "Jaffa сок томатный, 950 мл",
+    "pl": "Jaffa sok pomidorowy, 950 ml"
+   }
+  },
+  "hlibny-dar-vodka-classic-0.7l": {
+   "name": {
+    "uk": "Хлібний Дар горілка «Класична», 0,7 л",
+    "en": "Khlibnyi Dar vodka \"Classic\", 0.7 l",
+    "ru": "Хлебный Дар водка «Классическая», 0,7 л",
+    "pl": "Chlibnyj Dar wódka „Klasyczna”, 0,7 l"
+   }
+  },
+  "nash-sik-vyshnia-1.93l": {
+   "name": {
+    "uk": "Наш Сік вишневий, 1,93 л",
+    "en": "Nash Sik cherry juice, 1.93 l",
+    "ru": "Наш Сок вишнёвый, 1,93 л",
+    "pl": "Nash Sik sok wiśniowy, 1,93 l"
+   }
+  },
+  "obolon-pyvo-svitle-metal-0.5": {
+   "name": {
+    "uk": "Оболонь пиво світле, банка 0,5 л",
+    "en": "Obolon lager, can 0.5 l",
+    "ru": "Оболонь пиво светлое, банка 0,5 л",
+    "pl": "Obołoń piwo jasne, puszka 0,5 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "hlibniy-dar-vodka-na-zerni-0.5l": {
+   "name": {
+    "uk": "Хлібний Дар горілка «На зерні», 0,5 л",
+    "en": "Khlibnyi Dar grain vodka, 0.5 l",
+    "ru": "Хлебный Дар водка «На зерне», 0,5 л",
+    "pl": "Chlibnyj Dar wódka zbożowa, 0,5 l"
+   }
+  },
+  "obolon-pyvo-svitle-2l": {
+   "name": {
+    "uk": "Оболонь пиво світле, 2 л",
+    "en": "Obolon lager, 2 l",
+    "ru": "Оболонь пиво светлое, 2 л",
+    "pl": "Obołoń piwo jasne, 2 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "shustov-brendy-old-history-3-years": {
+   "name": {
+    "uk": "Шустов бренді «Old History» 3 роки",
+    "en": "Shustov brandy \"Old History\" 3 years",
+    "ru": "Шустов бренди «Old History» 3 года",
+    "pl": "Szustow brandy „Old History” 3 lata"
+   }
+  },
+  "obolon-pyvo-svitle-1l": {
+   "name": {
+    "uk": "Оболонь пиво світле, 1 л",
+    "en": "Obolon lager, 1 l",
+    "ru": "Оболонь пиво светлое, 1 л",
+    "pl": "Obołoń piwo jasne, 1 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "shustov-brendy-old-history-5-years-500g": {
+   "name": {
+    "uk": "Шустов бренді «Old History» 5 років, 0,5 л",
+    "en": "Shustov brandy \"Old History\" 5 years, 0.5 l",
+    "ru": "Шустов бренди «Old History» 5 лет, 0,5 л",
+    "pl": "Szustow brandy „Old History” 5 lat, 0,5 l"
+   }
+  },
+  "ararat-konyak-3years-500g": {
+   "name": {
+    "uk": "Арарат коньяк 3 роки, 0,5 л",
+    "en": "Ararat brandy 3 years, 0.5 l",
+    "ru": "Арарат коньяк 3 года, 0,5 л",
+    "pl": "Ararat koniak 3 lata, 0,5 l"
+   }
+  },
+  "aleksandrion-konyak-5years-0.5ml": {
+   "name": {
+    "uk": "Александріон коньяк 5 років, 0,5 л",
+    "en": "Aleksandrion brandy 5 years, 0.5 l",
+    "ru": "Александрион коньяк 5 лет, 0,5 л",
+    "pl": "Aleksandrion koniak 5 lat, 0,5 l"
+   }
+  },
+  "zhigulivske-pyvo-1l": {
+   "name": {
+    "uk": "Жигулівське пиво, 1 л",
+    "en": "Zhyhulivske beer, 1 l",
+    "ru": "Жигулёвское пиво, 1 л",
+    "pl": "Żyhuliwskie piwo, 1 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 3 kr",
+    "en": "Deposit (pant) 3 kr",
+    "ru": "Залог (пант) 3 kr",
+    "pl": "Kaucja (pant) 3 kr"
+   }
+  },
+  "garage-orange-spritz-0.4l": {
+   "name": {
+    "uk": "Garage «Orange Spritz», 0,4 л",
+    "en": "Garage Orange Spritz, 0.4 l",
+    "ru": "Garage «Orange Spritz», 0,4 л",
+    "pl": "Garage „Orange Spritz”, 0,4 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "garage-limon-0.4l": {
+   "name": {
+    "uk": "Garage «Лимон», 0,4 л",
+    "en": "Garage Lemon, 0.4 l",
+    "ru": "Garage «Лимон», 0,4 л",
+    "pl": "Garage „Cytryna”, 0,4 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "garage-strauberry-margarita-0.4l": {
+   "name": {
+    "uk": "Garage «Strawberry Margarita», 0,4 л",
+    "en": "Garage Strawberry Margarita, 0.4 l",
+    "ru": "Garage «Strawberry Margarita», 0,4 л",
+    "pl": "Garage „Strawberry Margarita”, 0,4 l"
+   },
+   "description": {
+    "uk": "Застава (пант) 1 kr",
+    "en": "Deposit (pant) 1 kr",
+    "ru": "Залог (пант) 1 kr",
+    "pl": "Kaucja (pant) 1 kr"
+   }
+  },
+  "nizhin-ogyrki-920g": {
+   "name": {
+    "uk": "Ніжин огірки, 920 г",
+    "en": "Nizhyn cucumbers, 920 g",
+    "ru": "Нежин огурцы, 920 г",
+    "pl": "Nizhyn ogórki, 920 g"
+   }
+  },
+  "ogirki-kaszone-750g": {
+   "name": {
+    "uk": "Огірки квашені, 750 г",
+    "en": "Fermented cucumbers, 750 g",
+    "ru": "Огурцы квашеные, 750 г",
+    "pl": "Ogórki kiszone, 750 g"
+   }
+  },
+  "nyzhin-tomaty-asorti-z-zhuravlinoy-920g": {
+   "name": {
+    "uk": "Ніжин томати асорті з журавлиною, 920 г",
+    "en": "Nizhyn assorted tomatoes with cranberries, 920 g",
+    "ru": "Нежин томаты ассорти с клюквой, 920 г",
+    "pl": "Nizhyn pomidory mix z żurawiną, 920 g"
+   }
+  },
+  "nyzhin-canned-cucumbers-920gr": {
+   "name": {
+    "uk": "Ніжин консервовані огірки, 920 г",
+    "en": "Nizhyn canned cucumbers, 920 g",
+    "ru": "Нежин консервированные огурцы, 920 г",
+    "pl": "Nizhyn ogórki konserwowe, 920 g"
+   }
+  },
+  "kapusta-vagova-500g": {
+   "name": {
+    "uk": "Капуста квашена вагова, 500 г",
+    "en": "Sauerkraut, by weight, 500 g",
+    "ru": "Капуста квашеная весовая, 500 г",
+    "pl": "Kapusta kiszona na wagę, 500 g"
+   }
+  },
+  "nyzhin-asorty-ovocheve-450g": {
+   "name": {
+    "uk": "Ніжин асорті овочеве, 450 г",
+    "en": "Nizhyn assorted vegetables, 450 g",
+    "ru": "Нежин ассорти овощное, 450 г",
+    "pl": "Nizhyn warzywa mix, 450 g"
+   }
+  },
+  "bochkovi-ogirki-domashni-vagovi-500g": {
+   "name": {
+    "uk": "Бочкові огірки домашні вагові, 500 г",
+    "en": "Homemade barrel pickles, by weight, 500 g",
+    "ru": "Бочковые огурцы домашние весовые, 500 г",
+    "pl": "Ogórki beczkowe domowe na wagę, 500 g"
+   }
+  },
+  "nizhin-tomati-marynovani-920gr": {
+   "name": {
+    "uk": "Ніжин томати мариновані, 920 г",
+    "en": "Nizhyn pickled tomatoes, 920 g",
+    "ru": "Нежин томаты маринованные, 920 г",
+    "pl": "Nizhyn pomidory marynowane, 920 g"
+   }
+  },
+  "nizhyn-ikra-kabachkova-450g": {
+   "name": {
+    "uk": "Ніжин ікра кабачкова, 450 г",
+    "en": "Nizhyn zucchini caviar (spread), 450 g",
+    "ru": "Нежин икра кабачковая, 450 г",
+    "pl": "Nizhyn kawior z cukinii, 450 g"
+   }
+  },
+  "morkva-koreyska-price-za-500gr": {
+   "name": {
+    "uk": "Морква по-корейськи (ціна за 500 г)",
+    "en": "Korean-style carrot salad (price per 500 g)",
+    "ru": "Морковь по-корейски (цена за 500 г)",
+    "pl": "Marchewka po koreańsku (cena za 500 g)"
+   }
+  },
+  "nizhin-kvasolya-z-ovochamy-450g": {
+   "name": {
+    "uk": "Ніжин квасоля з овочами, 450 г",
+    "en": "Nizhyn beans with vegetables, 450 g",
+    "ru": "Нежин фасоль с овощами, 450 г",
+    "pl": "Nizhyn fasola z warzywami, 450 g"
+   }
+  },
+  "veres-pomidory-cherry-500gr": {
+   "name": {
+    "uk": "Верес помідори черрі мариновані, 500 г",
+    "en": "Veres pickled cherry tomatoes, 500 g",
+    "ru": "Верес помидоры черри маринованные, 500 г",
+    "pl": "Veres pomidorki koktajlowe marynowane, 500 g"
+   },
+   "description": {
+    "uk": "Мариновані",
+    "en": "Pickled",
+    "ru": "Маринованные",
+    "pl": "Marynowane"
+   }
+  },
+  "veres-pomidory-marynovane-760gr": {
+   "name": {
+    "uk": "Верес помідори мариновані, 760 г",
+    "en": "Veres pickled tomatoes, 760 g",
+    "ru": "Верес помидоры маринованные, 760 г",
+    "pl": "Veres pomidory marynowane, 760 g"
+   }
+  },
+  "leon-ogurzi-ukropnye-s-chesnokom-880gr": {
+   "name": {
+    "uk": "Leon огірки кропові з часником, 880 г",
+    "en": "Leon dill pickles with garlic, 880 g",
+    "ru": "Leon огурцы укропные с чесноком, 880 г",
+    "pl": "Leon ogórki koperkowe z czosnkiem, 880 g"
+   }
+  },
+  "leon-pomidory-s-lystjami-vinograda-880gr": {
+   "name": {
+    "uk": "Leon помідори з листям винограду, 880 г",
+    "en": "Leon tomatoes with grape leaves, 880 g",
+    "ru": "Leon помидоры с листьями винограда, 880 г",
+    "pl": "Leon pomidory z liśćmi winogron, 880 g"
+   }
+  },
+  "leon-pomidory-s-ogurcami-880g": {
+   "name": {
+    "uk": "Leon помідори з огірками, 880 г",
+    "en": "Leon tomatoes with cucumbers, 880 g",
+    "ru": "Leon помидоры с огурцами, 880 г",
+    "pl": "Leon pomidory z ogórkami, 880 g"
+   }
+  },
+  "leon-pomidory-ostrye-900gr": {
+   "name": {
+    "uk": "Leon помідори гострі, 900 г",
+    "en": "Leon spicy tomatoes, 900 g",
+    "ru": "Leon помидоры острые, 900 г",
+    "pl": "Leon pomidory pikantne, 900 g"
+   }
+  },
+  "leon-ogurtsy-pod-vodochku-900gr": {
+   "name": {
+    "uk": "Leon огірки «Під горілочку», 900 г",
+    "en": "Leon \"Pid Horilochku\" pickles, 900 g",
+    "ru": "Leon огурцы «Под водочку», 900 г",
+    "pl": "Leon ogórki „Pod wódeczkę”, 900 g"
+   }
+  },
+  "leon-pomidopy-krasnye-kvashenye-900gr": {
+   "name": {
+    "uk": "Leon помідори червоні квашені, 900 г",
+    "en": "Leon fermented red tomatoes, 900 g",
+    "ru": "Leon помидоры красные квашеные, 900 г",
+    "pl": "Leon pomidory czerwone kiszone, 900 g"
+   }
+  },
+  "moja-semja-ogurtsy-s-ukropom-860gr": {
+   "name": {
+    "uk": "Моя Сім'я огірки з кропом, 860 г",
+    "en": "Moya Semya pickles with dill, 860 g",
+    "ru": "Моя Семья огурцы с укропом, 860 г",
+    "pl": "Moja Rodzina ogórki z koperkiem, 860 g"
+   }
+  },
+  "z-babushkinoi-grjadki-perez-solodky-510gr": {
+   "name": {
+    "uk": "З бабусиної грядки перець солодкий, 510 г",
+    "en": "Z Babusynoi Hriadky sweet peppers, 510 g",
+    "ru": "С бабушкиной грядки перец сладкий, 510 г",
+    "pl": "Z Babcinej Grządki papryka słodka, 510 g"
+   }
+  },
+  "veres-ikra-kabachkova-500g": {
+   "name": {
+    "uk": "Верес ікра кабачкова, 500 г",
+    "en": "Veres zucchini caviar (spread), 500 g",
+    "ru": "Верес икра кабачковая, 500 г",
+    "pl": "Veres kawior z cukinii, 500 g"
+   }
+  },
+  "veres-zakuska-ovocheva-zakarpatska-500g": {
+   "name": {
+    "uk": "Верес закуска овочева «Закарпатська», 500 г",
+    "en": "Veres \"Zakarpatska\" vegetable appetizer, 500 g",
+    "ru": "Верес закуска овощная «Закарпатская», 500 г",
+    "pl": "Veres przekąska warzywna „Zakarpacka”, 500 g"
+   }
+  },
+  "veres-baklazhahy-v-adzhyci-500g": {
+   "name": {
+    "uk": "Верес баклажани в аджиці, 500 г",
+    "en": "Veres eggplant in adjika, 500 g",
+    "ru": "Верес баклажаны в аджике, 500 г",
+    "pl": "Veres bakłażany w adżice, 500 g"
+   }
+  },
+  "green-garden-goroshek-400g": {
+   "name": {
+    "uk": "Green Garden горошок зелений, 400 г",
+    "en": "Green Garden green peas, 400 g",
+    "ru": "Green Garden горошек зелёный, 400 г",
+    "pl": "Green Garden groszek zielony, 400 g"
+   }
+  },
+  "green-garden-kukurudza-400gr": {
+   "name": {
+    "uk": "Green Garden кукурудза, 400 г",
+    "en": "Green Garden sweet corn, 400 g",
+    "ru": "Green Garden кукуруза, 400 г",
+    "pl": "Green Garden kukurydza, 400 g"
+   }
+  },
+  "frutico-shavel-850g": {
+   "name": {
+    "uk": "Frutico щавель, 850 г",
+    "en": "Frutico sorrel, 850 g",
+    "ru": "Frutico щавель, 850 г",
+    "pl": "Frutico szczaw, 850 g"
+   }
+  },
+  "miwina-o-kurka-ne-gostryj": {
+   "name": {
+    "uk": "Мівіна з куркою (не гостра)",
+    "en": "Mivina instant noodles, chicken (mild)",
+    "ru": "Мивина с курицей (неострая)",
+    "pl": "Mivina zupka chińska z kurczakiem (łagodna)"
+   },
+   "description": {
+    "uk": "59,2 г",
+    "en": "59.2 g",
+    "ru": "59,2 г",
+    "pl": "59,2 g"
+   }
+  },
+  "mivina-kurka-pikantnyj": {
+   "name": {
+    "uk": "Мівіна з куркою пікантна",
+    "en": "Mivina instant noodles, spicy chicken",
+    "ru": "Мивина с курицей пикантная",
+    "pl": "Mivina zupka chińska z kurczakiem pikantna"
+   },
+   "description": {
+    "uk": "59,2 г",
+    "en": "59.2 g",
+    "ru": "59,2 г",
+    "pl": "59,2 g"
+   }
+  },
+  "maccoffee-lisoviy-gorih-3v1-10ps": {
+   "name": {
+    "uk": "MacCoffee 3в1 «Лісовий горіх», 10 шт",
+    "en": "MacCoffee 3in1 hazelnut, 10 pcs",
+    "ru": "MacCoffee 3в1 «Лесной орех», 10 шт",
+    "pl": "MacCoffee 3w1 orzech laskowy, 10 szt."
+   }
+  },
+  "lovare-tea-strawberry-marshmallow": {
+   "name": {
+    "uk": "Lovare чай «Strawberry Marshmallow»",
+    "en": "Lovare tea \"Strawberry Marshmallow\"",
+    "ru": "Lovare чай «Strawberry Marshmallow»",
+    "pl": "Lovare herbata „Strawberry Marshmallow”"
+   }
+  },
+  "maccoffee-original-3v1-10ps": {
+   "name": {
+    "uk": "MacCoffee 3в1 «Original», 10 шт",
+    "en": "MacCoffee 3in1 Original, 10 pcs",
+    "ru": "MacCoffee 3в1 «Original», 10 шт",
+    "pl": "MacCoffee 3w1 Original, 10 szt."
+   }
+  },
+  "lovare-tea-white-peach": {
+   "name": {
+    "uk": "Lovare чай «White Peach»",
+    "en": "Lovare tea \"White Peach\"",
+    "ru": "Lovare чай «White Peach»",
+    "pl": "Lovare herbata „White Peach”"
+   }
+  },
+  "maccoffee-strong-3v1-25ps": {
+   "name": {
+    "uk": "MacCoffee 3в1 «Strong», 25 шт",
+    "en": "MacCoffee 3in1 Strong, 25 pcs",
+    "ru": "MacCoffee 3в1 «Strong», 25 шт",
+    "pl": "MacCoffee 3w1 Strong, 25 szt."
+   }
+  },
+  "lovare-tea-berry-jam": {
+   "name": {
+    "uk": "Lovare чай «Berry Jam»",
+    "en": "Lovare tea \"Berry Jam\"",
+    "ru": "Lovare чай «Berry Jam»",
+    "pl": "Lovare herbata „Berry Jam”"
+   }
+  },
+  "maccoffee-3v1-z-aromatom-zgushene-moloko-20ps": {
+   "name": {
+    "uk": "MacCoffee 3в1 з ароматом згущеного молока, 20 шт",
+    "en": "MacCoffee 3in1 condensed milk flavour, 20 pcs",
+    "ru": "MacCoffee 3в1 со вкусом сгущённого молока, 20 шт",
+    "pl": "MacCoffee 3w1 o smaku mleka skondensowanego, 20 szt."
+   }
+  },
+  "lovare-tea-1001-night": {
+   "name": {
+    "uk": "Lovare чай «1001 ніч»",
+    "en": "Lovare tea \"1001 Nights\"",
+    "ru": "Lovare чай «1001 ночь»",
+    "pl": "Lovare herbata „1001 nocy”"
+   }
+  },
+  "lovare-tea-milk-oolong": {
+   "name": {
+    "uk": "Lovare чай «Молочний улун»",
+    "en": "Lovare tea \"Milk Oolong\"",
+    "ru": "Lovare чай «Молочный улун»",
+    "pl": "Lovare herbata „Mleczny oolong”"
+   }
+  },
+  "lovare-tea-cherry-confiture": {
+   "name": {
+    "uk": "Lovare чай «Cherry Confiture»",
+    "en": "Lovare tea \"Cherry Confiture\"",
+    "ru": "Lovare чай «Cherry Confiture»",
+    "pl": "Lovare herbata „Cherry Confiture”"
+   }
+  },
+  "lovare-tea-passion-fruit": {
+   "name": {
+    "uk": "Lovare чай «Маракуя»",
+    "en": "Lovare tea \"Passion Fruit\"",
+    "ru": "Lovare чай «Маракуйя»",
+    "pl": "Lovare herbata „Marakuja”"
+   }
+  },
+  "lovare-tea-cleopatra-s-night": {
+   "name": {
+    "uk": "Lovare чай «Ніч Клеопатри»",
+    "en": "Lovare tea \"Cleopatra's Night\"",
+    "ru": "Lovare чай «Ночь Клеопатры»",
+    "pl": "Lovare herbata „Noc Kleopatry”"
+   }
+  },
+  "lovare-tea-pomegranate-sheke": {
+   "name": {
+    "uk": "Lovare чай «Гранатовий шейк»",
+    "en": "Lovare tea \"Pomegranate Shake\"",
+    "ru": "Lovare чай «Гранатовый шейк»",
+    "pl": "Lovare herbata „Granatowy shake”"
+   }
+  },
+  "roshen-wafel-milk": {
+   "name": {
+    "uk": "Roshen вафлі молочні",
+    "en": "Roshen wafers, milk",
+    "ru": "Roshen вафли молочные",
+    "pl": "Roshen wafle mleczne"
+   }
+  },
+  "lubisie-molochny": {
+   "name": {
+    "uk": "Łubisie бісквіт молочний",
+    "en": "Lubisie milk sponge cake (Barny)",
+    "ru": "Łubisie бисквит молочный",
+    "pl": "Łubisie biszkopt z mlekiem"
+   },
+   "description": {
+    "uk": "Barny",
+    "en": "Barny",
+    "ru": "Barny",
+    "pl": "Barny"
+   }
+  },
+  "milka-nazelnuts": {
+   "name": {
+    "uk": "Milka шоколад з лісовими горіхами",
+    "en": "Milka chocolate, hazelnuts",
+    "ru": "Milka шоколад с лесными орехами",
+    "pl": "Milka czekolada z orzechami laskowymi"
+   }
+  },
+  "zolotoy-vek-halva-500gr": {
+   "name": {
+    "uk": "Золотий Вік халва, 500 г",
+    "en": "Zolotyi Vik halva, 500 g",
+    "ru": "Золотой Век халва, 500 г",
+    "pl": "Złoty Wiek chałwa, 500 g"
+   }
+  },
+  "klim-marmelad-fantazy-fruts-250g": {
+   "name": {
+    "uk": "Klim мармелад «Фантазія фруктів», 250 г",
+    "en": "Klim fruit fantasy marmalade, 250 g",
+    "ru": "Klim мармелад «Фантазия фруктов», 250 г",
+    "pl": "Klim marmolada „Owocowa fantazja”, 250 g"
+   }
+  },
+  "roshen-wafel-kakao": {
+   "name": {
+    "uk": "Roshen вафлі какао",
+    "en": "Roshen wafers, cocoa",
+    "ru": "Roshen вафли какао",
+    "pl": "Roshen wafle kakaowe"
+   }
+  },
+  "lubisie-chocolate": {
+   "name": {
+    "uk": "Łubisie бісквіт шоколадний",
+    "en": "Lubisie chocolate sponge cake (Barny)",
+    "ru": "Łubisie бисквит шоколадный",
+    "pl": "Łubisie biszkopt czekoladowy"
+   },
+   "description": {
+    "uk": "Barny",
+    "en": "Barny",
+    "ru": "Barny",
+    "pl": "Barny"
+   }
+  },
+  "milka-yoghurt": {
+   "name": {
+    "uk": "Milka шоколад з йогуртом",
+    "en": "Milka chocolate, yoghurt",
+    "ru": "Milka шоколад с йогуртом",
+    "pl": "Milka czekolada jogurtowa"
+   }
+  },
+  "leis-halva-350gr": {
+   "name": {
+    "uk": "Leis халва, 350 г",
+    "en": "Leis halva, 350 g",
+    "ru": "Leis халва, 350 г",
+    "pl": "Leis chałwa, 350 g"
+   }
+  },
+  "oho-corn-stiks-sweet-classic-170g": {
+   "name": {
+    "uk": "OHO кукурудзяні палички солодкі класичні, 170 г",
+    "en": "OHO sweet corn sticks classic, 170 g",
+    "ru": "OHO кукурузные палочки сладкие классические, 170 г",
+    "pl": "OHO chrupki kukurydziane słodkie klasyczne, 170 g"
+   }
+  },
+  "laima-zefir-golubika-200g": {
+   "name": {
+    "uk": "Laima зефір з лохиною, 200 г",
+    "en": "Laima zefir (marshmallow), blueberry, 200 g",
+    "ru": "Laima зефир с голубикой, 200 г",
+    "pl": "Laima pianki zefir borówkowe, 200 g"
+   }
+  },
+  "roshen-wafel-z-gorishkamy": {
+   "name": {
+    "uk": "Roshen вафлі з горішками",
+    "en": "Roshen wafers with nuts",
+    "ru": "Roshen вафли с орешками",
+    "pl": "Roshen wafle z orzechami"
+   }
+  },
+  "milka-rodzinki-nut": {
+   "name": {
+    "uk": "Milka шоколад з родзинками та горіхами",
+    "en": "Milka chocolate, raisins & nuts",
+    "ru": "Milka шоколад с изюмом и орехами",
+    "pl": "Milka czekolada z rodzynkami i orzechami"
+   }
+  },
+  "leis-halva-270gr": {
+   "name": {
+    "uk": "Leis халва, 270 г",
+    "en": "Leis halva, 270 g",
+    "ru": "Leis халва, 270 г",
+    "pl": "Leis chałwa, 270 g"
+   }
+  },
+  "laima-zefir-malina-200g": {
+   "name": {
+    "uk": "Laima зефір з малиною, 200 г",
+    "en": "Laima zefir (marshmallow), raspberry, 200 g",
+    "ru": "Laima зефир с малиной, 200 г",
+    "pl": "Laima pianki zefir malinowe, 200 g"
+   }
+  },
+  "palichki-solodki-kukurudzyani-vkusnyasha": {
+   "name": {
+    "uk": "Вкусняша палички кукурудзяні солодкі",
+    "en": "Vkusniasha sweet corn sticks",
+    "ru": "Вкусняша палочки кукурузные сладкие",
+    "pl": "Vkusniasha chrupki kukurydziane słodkie"
+   }
+  },
+  "roshen-wafel-coconut": {
+   "name": {
+    "uk": "Roshen вафлі кокосові",
+    "en": "Roshen wafers, coconut",
+    "ru": "Roshen вафли кокосовые",
+    "pl": "Roshen wafle kokosowe"
+   }
+  },
+  "milka-milk": {
+   "name": {
+    "uk": "Milka молочний шоколад",
+    "en": "Milka milk chocolate",
+    "ru": "Milka молочный шоколад",
+    "pl": "Milka czekolada mleczna"
+   }
+  },
+  "roshen-marmalade-bonny-fruit-200g-mix-summer": {
+   "name": {
+    "uk": "Roshen мармелад Bonny Fruit «Літній мікс», 200 г",
+    "en": "Roshen Bonny Fruit marmalade, summer mix, 200 g",
+    "ru": "Roshen мармелад Bonny Fruit «Летний микс», 200 г",
+    "pl": "Roshen żelki Bonny Fruit, letni mix, 200 g"
+   }
+  },
+  "laima-zefir-200g-vanil": {
+   "name": {
+    "uk": "Laima зефір ванільний, 200 г",
+    "en": "Laima zefir (marshmallow), vanilla, 200 g",
+    "ru": "Laima зефир ванильный, 200 г",
+    "pl": "Laima pianki zefir waniliowe, 200 g"
+   }
+  },
+  "milka-raspberry": {
+   "name": {
+    "uk": "Milka шоколад з малиною",
+    "en": "Milka chocolate, raspberry",
+    "ru": "Milka шоколад с малиной",
+    "pl": "Milka czekolada malinowa"
+   }
+  },
+  "laima-zefir-z-zhuravlynoy-200g": {
+   "name": {
+    "uk": "Laima зефір з журавлиною, 200 г",
+    "en": "Laima zefir (marshmallow), cranberry, 200 g",
+    "ru": "Laima зефир с клюквой, 200 г",
+    "pl": "Laima pianki zefir żurawinowe, 200 g"
+   }
+  },
+  "roshen-marmalade-bonny-fruit-200g-mix-berry": {
+   "name": {
+    "uk": "Roshen мармелад Bonny Fruit «Ягідний мікс», 200 г",
+    "en": "Roshen Bonny Fruit marmalade, berry mix, 200 g",
+    "ru": "Roshen мармелад Bonny Fruit «Ягодный микс», 200 г",
+    "pl": "Roshen żelki Bonny Fruit, mix jagodowy, 200 g"
+   }
+  },
+  "milka-oreo": {
+   "name": {
+    "uk": "Milka шоколад з Oreo",
+    "en": "Milka chocolate with Oreo",
+    "ru": "Milka шоколад с Oreo",
+    "pl": "Milka czekolada z Oreo"
+   }
+  },
+  "lekorna-korzhi-vafelni-classic": {
+   "name": {
+    "uk": "Lekorna коржі вафельні класичні",
+    "en": "Lekorna wafer sheets, classic",
+    "ru": "Lekorna коржи вафельные классические",
+    "pl": "Lekorna wafle tortowe klasyczne"
+   }
+  },
+  "laima-zefir-500g-vanil": {
+   "name": {
+    "uk": "Laima зефір ванільний, 500 г",
+    "en": "Laima zefir (marshmallow), vanilla, 500 g",
+    "ru": "Laima зефир ванильный, 500 г",
+    "pl": "Laima pianki zefir waniliowe, 500 g"
+   }
+  },
+  "lekorna-korzhi-vafelni-chokolade": {
+   "name": {
+    "uk": "Lekorna коржі вафельні шоколадні",
+    "en": "Lekorna wafer sheets, chocolate",
+    "ru": "Lekorna коржи вафельные шоколадные",
+    "pl": "Lekorna wafle tortowe czekoladowe"
+   }
+  },
+  "pergale-zefir-vanil-500g": {
+   "name": {
+    "uk": "Pergalė зефір ванільний, 500 г",
+    "en": "Pergalė zefir (marshmallow), vanilla, 500 g",
+    "ru": "Pergalė зефир ванильный, 500 г",
+    "pl": "Pergalė pianki zefir waniliowe, 500 g"
+   }
+  },
+  "bkk-pryaniki-glazurovani-z-abrikosom-300g": {
+   "name": {
+    "uk": "БКК пряники глазуровані з абрикосом, 300 г",
+    "en": "BKK glazed gingerbread with apricot, 300 g",
+    "ru": "БКК пряники глазированные с абрикосом, 300 г",
+    "pl": "BKK pierniki lukrowane z morelą, 300 g"
+   }
+  },
+  "zefir-bilo-rozhevyj-260g": {
+   "name": {
+    "uk": "Зефір біло-рожевий, 260 г",
+    "en": "White & pink zefir (marshmallow), 260 g",
+    "ru": "Зефир бело-розовый, 260 г",
+    "pl": "Pianki zefir biało-różowe, 260 g"
+   }
+  },
+  "bkk-pryaniki-z-malynoy-190g": {
+   "name": {
+    "uk": "БКК пряники з малиною, 190 г",
+    "en": "BKK gingerbread with raspberry, 190 g",
+    "ru": "БКК пряники с малиной, 190 г",
+    "pl": "BKK pierniki z maliną, 190 g"
+   }
+  },
+  "bkk-pryaniki-zgushene-moloko-380g": {
+   "name": {
+    "uk": "БКК пряники зі згущеним молоком, 380 г",
+    "en": "BKK gingerbread with condensed milk, 380 g",
+    "ru": "БКК пряники со сгущённым молоком, 380 г",
+    "pl": "BKK pierniki z mlekiem skondensowanym, 380 g"
+   }
+  },
+  "bkk-prianiki-molochni": {
+   "name": {
+    "uk": "БКК пряники молочні",
+    "en": "BKK milk gingerbread",
+    "ru": "БКК пряники молочные",
+    "pl": "BKK pierniki mleczne"
+   }
+  },
+  "bkk-pechivo-vivsyane-klasychne-300g": {
+   "name": {
+    "uk": "БКК печиво вівсяне класичне, 300 г",
+    "en": "BKK oat cookies classic, 300 g",
+    "ru": "БКК печенье овсяное классическое, 300 г",
+    "pl": "BKK ciastka owsiane klasyczne, 300 g"
+   }
+  },
+  "bkk-pechivo-vivsyane-kupezke-300g": {
+   "name": {
+    "uk": "БКК печиво вівсяне «Купецьке», 300 г",
+    "en": "BKK \"Kupetske\" oat cookies, 300 g",
+    "ru": "БКК печенье овсяное «Купеческое», 300 г",
+    "pl": "BKK ciastka owsiane „Kupieckie”, 300 g"
+   }
+  },
+  "ametist-ax-odesa-500g": {
+   "name": {
+    "uk": "Аметист цукерки «Ах, Одеса!», 500 г",
+    "en": "Ametyst \"Akh, Odesa!\" candies, 500 g",
+    "ru": "Аметист конфеты «Ах, Одесса!», 500 г",
+    "pl": "Ametyst cukierki „Ach, Odessa!”, 500 g"
+   }
+  },
+  "marke-1-sushki-z-makom-300g": {
+   "name": {
+    "uk": "Marke #1 сушки з маком, 300 г",
+    "en": "Marke #1 sushki (mini bagels) with poppy seed, 300 g",
+    "ru": "Marke #1 сушки с маком, 300 г",
+    "pl": "Marke #1 suszki z makiem, 300 g"
+   }
+  },
+  "marke-1-sushki-vanilnie-300g": {
+   "name": {
+    "uk": "Marke #1 сушки ванільні, 300 г",
+    "en": "Marke #1 sushki (mini bagels), vanilla, 300 g",
+    "ru": "Marke #1 сушки ванильные, 300 г",
+    "pl": "Marke #1 suszki waniliowe, 300 g"
+   }
+  },
+  "slyvki-lenivki-200g": {
+   "name": {
+    "uk": "Цукерки «Вершки-ліньки», 200 г",
+    "en": "\"Vershky-Linky\" toffee candies, 200 g",
+    "ru": "Конфеты «Сливки-ленивки», 200 г",
+    "pl": "Cukierki „Śmietankowe leniuszki”, 200 g"
+   }
+  },
+  "rosher-salena-bdzhilka-500g": {
+   "name": {
+    "uk": "Roshen цукерки «Солона бджілка», 500 г",
+    "en": "Roshen \"Salty Bee\" candies, 500 g",
+    "ru": "Roshen конфеты «Солёная пчёлка», 500 г",
+    "pl": "Roshen cukierki „Słona pszczółka”, 500 g"
+   }
+  },
+  "roshen-assortment-compliment-dark-145g": {
+   "name": {
+    "uk": "Roshen асорті «Compliment» чорний шоколад, 145 г",
+    "en": "Roshen Compliment dark chocolate assortment, 145 g",
+    "ru": "Roshen ассорти «Compliment» тёмный шоколад, 145 г",
+    "pl": "Roshen bombonierka Compliment gorzka czekolada, 145 g"
+   }
+  },
+  "roshen-chervonyj-mak-300g": {
+   "name": {
+    "uk": "Roshen цукерки «Червоний мак», 300 г",
+    "en": "Roshen \"Chervonyi Mak\" (Red Poppy) candies, 300 g",
+    "ru": "Roshen конфеты «Красный мак», 300 г",
+    "pl": "Roshen cukierki „Czerwony mak”, 300 g"
+   }
+  },
+  "chupa-chups-cola": {
+   "name": {
+    "uk": "Chupa Chups льодяник «Кола»",
+    "en": "Chupa Chups lollipop, cola",
+    "ru": "Chupa Chups леденец «Кола»",
+    "pl": "Chupa Chups lizak cola"
+   }
+  },
+  "romashka-200g": {
+   "name": {
+    "uk": "Цукерки «Ромашка», 200 г",
+    "en": "\"Romashka\" candies, 200 g",
+    "ru": "Конфеты «Ромашка», 200 г",
+    "pl": "Cukierki „Rumianek”, 200 g"
+   }
+  },
+  "roshen-assortment-classic-dark145g": {
+   "name": {
+    "uk": "Roshen асорті «Classic» чорний шоколад, 145 г",
+    "en": "Roshen Classic dark chocolate assortment, 145 g",
+    "ru": "Roshen ассорти «Classic» тёмный шоколад, 145 г",
+    "pl": "Roshen bombonierka Classic gorzka czekolada, 145 g"
+   }
+  },
+  "roshen-korivka-500g": {
+   "name": {
+    "uk": "Roshen цукерки «Корівка», 500 г",
+    "en": "Roshen \"Korivka\" milk fudge candies, 500 g",
+    "ru": "Roshen конфеты «Коровка», 500 г",
+    "pl": "Roshen krówki, 500 g"
+   }
+  },
+  "roshen-karakum-300g": {
+   "name": {
+    "uk": "Roshen цукерки «Каракум», 300 г",
+    "en": "Roshen \"Karakum\" candies, 300 g",
+    "ru": "Roshen конфеты «Каракум», 300 г",
+    "pl": "Roshen cukierki „Karakum”, 300 g"
+   }
+  },
+  "chupa-chups-strawberry": {
+   "name": {
+    "uk": "Chupa Chups льодяник «Полуниця»",
+    "en": "Chupa Chups lollipop, strawberry",
+    "ru": "Chupa Chups леденец «Клубника»",
+    "pl": "Chupa Chups lizak truskawkowy"
+   }
+  },
+  "roshen-assortment-elegant-milk-145g": {
+   "name": {
+    "uk": "Roshen асорті «Elegant» молочний шоколад, 145 г",
+    "en": "Roshen Elegant milk chocolate assortment, 145 g",
+    "ru": "Roshen ассорти «Elegant» молочный шоколад, 145 г",
+    "pl": "Roshen bombonierka Elegant mleczna czekolada, 145 g"
+   }
+  },
+  "roshen-milky-splash-500g": {
+   "name": {
+    "uk": "Roshen цукерки «Milky Splash», 500 г",
+    "en": "Roshen \"Milky Splash\" candies, 500 g",
+    "ru": "Roshen конфеты «Milky Splash», 500 г",
+    "pl": "Roshen cukierki „Milky Splash”, 500 g"
+   }
+  },
+  "roshen-choko-koko-300g": {
+   "name": {
+    "uk": "Roshen цукерки «Choko Koko», 300 г",
+    "en": "Roshen \"Choko Koko\" candies, 300 g",
+    "ru": "Roshen конфеты «Choko Koko», 300 г",
+    "pl": "Roshen cukierki „Choko Koko”, 300 g"
+   }
+  },
+  "ferrero-raffaello": {
+   "name": {
+    "uk": "Ferrero Raffaello",
+    "en": "Ferrero Raffaello",
+    "ru": "Ferrero Raffaello",
+    "pl": "Ferrero Raffaello"
+   }
+  },
+  "roshen-dyushes-500g": {
+   "name": {
+    "uk": "Roshen цукерки «Дюшес», 500 г",
+    "en": "Roshen \"Duchess\" hard candies, 500 g",
+    "ru": "Roshen конфеты «Дюшес», 500 г",
+    "pl": "Roshen cukierki „Duszes”, 500 g"
+   }
+  },
+  "slywka-w-shokoladi-300g": {
+   "name": {
+    "uk": "Слива в шоколаді, 300 г",
+    "en": "Chocolate-covered prunes, 300 g",
+    "ru": "Слива в шоколаде, 300 г",
+    "pl": "Śliwka w czekoladzie, 300 g"
+   }
+  },
+  "roshen-strila-200g": {
+   "name": {
+    "uk": "Roshen цукерки «Стріла», 200 г",
+    "en": "Roshen \"Strila\" candies, 200 g",
+    "ru": "Roshen конфеты «Стрела», 200 г",
+    "pl": "Roshen cukierki „Strzała”, 200 g"
+   }
+  },
+  "roshen-rachky-200g": {
+   "name": {
+    "uk": "Roshen цукерки «Рачки», 200 г",
+    "en": "Roshen \"Rachky\" caramel candies, 200 g",
+    "ru": "Roshen конфеты «Рачки», 200 г",
+    "pl": "Roshen cukierki „Raczki”, 200 g"
+   }
+  },
+  "roshen-mon-blanc-300g": {
+   "name": {
+    "uk": "Roshen цукерки «Mon Blanc», 300 г",
+    "en": "Roshen \"Mon Blanc\" candies, 300 g",
+    "ru": "Roshen конфеты «Mon Blanc», 300 г",
+    "pl": "Roshen cukierki „Mon Blanc”, 300 g"
+   }
+  },
+  "meteorit-lviv-200g": {
+   "name": {
+    "uk": "Цукерки «Метеорит» (Львів), 200 г",
+    "en": "\"Meteoryt\" candies (Lviv), 200 g",
+    "ru": "Конфеты «Метеорит» (Львов), 200 г",
+    "pl": "Cukierki „Meteoryt” (Lwów), 200 g"
+   }
+  },
+  "roshen-gelly-500g": {
+   "name": {
+    "uk": "Roshen цукерки «Jelly», 500 г",
+    "en": "Roshen \"Jelly\" candies, 500 g",
+    "ru": "Roshen конфеты «Jelly», 500 г",
+    "pl": "Roshen cukierki „Jelly”, 500 g"
+   }
+  },
+  "konti-zolota-lilia-300g": {
+   "name": {
+    "uk": "Конті цукерки «Золота лілія», 300 г",
+    "en": "Konti \"Zolota Liliia\" (Golden Lily) candies, 300 g",
+    "ru": "Конти конфеты «Золотая лилия», 300 г",
+    "pl": "Konti cukierki „Złota lilia”, 300 g"
+   }
+  },
+  "abk-podarunok-rizdvianiy-500g": {
+   "name": {
+    "uk": "АВК подарунок різдвяний, 500 г",
+    "en": "AVK Christmas candy gift box, 500 g",
+    "ru": "АВК подарок рождественский, 500 г",
+    "pl": "AVK zestaw świąteczny słodyczy, 500 g"
+   }
+  },
+  "ametist-griljazh-z-zhuravlynoy-200g": {
+   "name": {
+    "uk": "Аметист гриляж з журавлиною, 200 г",
+    "en": "Ametyst grillage with cranberry, 200 g",
+    "ru": "Аметист грильяж с клюквой, 200 г",
+    "pl": "Ametyst grylaż z żurawiną, 200 g"
+   }
+  },
+  "zolotyj-vik-halva-porcijna-200g": {
+   "name": {
+    "uk": "Золотий Вік халва порційна, 200 г",
+    "en": "Zolotyi Vik halva portions, 200 g",
+    "ru": "Золотой Век халва порционная, 200 г",
+    "pl": "Złoty Wiek chałwa porcjowana, 200 g"
+   }
+  },
+  "roshen-lishina-200g": {
+   "name": {
+    "uk": "Roshen цукерки «Ліщина», 200 г",
+    "en": "Roshen \"Lishchyna\" (Hazel) candies, 200 g",
+    "ru": "Roshen конфеты «Лещина», 200 г",
+    "pl": "Roshen cukierki „Leszczyna”, 200 g"
+   }
+  },
+  "roshen-fizzy-boom-500g": {
+   "name": {
+    "uk": "Roshen цукерки «Fizzy Boom», 500 г",
+    "en": "Roshen \"Fizzy Boom\" candies, 500 g",
+    "ru": "Roshen конфеты «Fizzy Boom», 500 г",
+    "pl": "Roshen cukierki „Fizzy Boom”, 500 g"
+   }
+  },
+  "roshen-fruktovi-500g": {
+   "name": {
+    "uk": "Roshen цукерки фруктові, 500 г",
+    "en": "Roshen fruit candies, 500 g",
+    "ru": "Roshen конфеты фруктовые, 500 г",
+    "pl": "Roshen cukierki owocowe, 500 g"
+   }
+  },
+  "roshen-galiaretki-200g": {
+   "name": {
+    "uk": "Roshen цукерки «Галаретки», 200 г",
+    "en": "Roshen \"Haliaretky\" jelly candies, 200 g",
+    "ru": "Roshen конфеты «Галаретки», 200 г",
+    "pl": "Roshen galaretki, 200 g"
+   }
+  },
+  "roshen-barbarys-500g": {
+   "name": {
+    "uk": "Roshen цукерки «Барбарис», 500 г",
+    "en": "Roshen \"Barberry\" hard candies, 500 g",
+    "ru": "Roshen конфеты «Барбарис», 500 г",
+    "pl": "Roshen cukierki „Berberys”, 500 g"
+   }
+  },
+  "ananas-vafel-chocolate-200g": {
+   "name": {
+    "uk": "Ананас у вафлі з шоколадом, 200 г",
+    "en": "Pineapple in wafer with chocolate, 200 g",
+    "ru": "Ананас в вафле с шоколадом, 200 г",
+    "pl": "Ananas w waflu z czekoladą, 200 g"
+   }
+  },
+  "candy-sweetale-plombirni-300g": {
+   "name": {
+    "uk": "Sweetale цукерки «Пломбірні», 300 г",
+    "en": "Sweetale \"Plombir\" candies, 300 g",
+    "ru": "Sweetale конфеты «Пломбирные», 300 г",
+    "pl": "Sweetale cukierki „Plombirowe”, 300 g"
+   }
+  },
+  "candy-sweetale-cherry-300g": {
+   "name": {
+    "uk": "Sweetale цукерки «Вишня», 300 г",
+    "en": "Sweetale cherry candies, 300 g",
+    "ru": "Sweetale конфеты «Вишня», 300 г",
+    "pl": "Sweetale cukierki wiśniowe, 300 g"
+   }
+  },
+  "maslo-sonyachnyka-aromatne-1l-nerafinovane": {
+   "name": {
+    "uk": "Олія соняшникова ароматна нерафінована, 1 л",
+    "en": "Aromatic unrefined sunflower oil, 1 l",
+    "ru": "Масло подсолнечное ароматное нерафинированное, 1 л",
+    "pl": "Olej słonecznikowy aromatyczny nierafinowany, 1 l"
+   },
+   "description": {
+    "uk": "Вищий ґатунок",
+    "en": "Premium grade",
+    "ru": "Высший сорт",
+    "pl": "Najwyższa jakość"
+   }
+  },
+  "salt-hill-soda-500g": {
+   "name": {
+    "uk": "Salt Hill сода харчова, 500 г",
+    "en": "Salt Hill baking soda, 500 g",
+    "ru": "Salt Hill сода пищевая, 500 г",
+    "pl": "Salt Hill soda oczyszczona, 500 g"
+   }
+  },
+  "dr-oetker-zhelatin": {
+   "name": {
+    "uk": "Dr. Oetker желатин",
+    "en": "Dr. Oetker gelatine",
+    "ru": "Dr. Oetker желатин",
+    "pl": "Dr. Oetker żelatyna"
+   }
+  },
+  "gelatin-25g": {
+   "name": {
+    "uk": "Желатин, 25 г",
+    "en": "Gelatine, 25 g",
+    "ru": "Желатин, 25 г",
+    "pl": "Żelatyna, 25 g"
+   }
+  },
+  "agar-agar-8g": {
+   "name": {
+    "uk": "Агар-агар, 8 г",
+    "en": "Agar-agar, 8 g",
+    "ru": "Агар-агар, 8 г",
+    "pl": "Agar-agar, 8 g"
+   }
+  },
+  "bioset-zhelatin-10g": {
+   "name": {
+    "uk": "Bioset желатин, 10 г",
+    "en": "Bioset gelatine, 10 g",
+    "ru": "Bioset желатин, 10 г",
+    "pl": "Bioset żelatyna, 10 g"
+   }
+  },
+  "dr-oetker-drizzle-7g": {
+   "name": {
+    "uk": "Dr. Oetker посипка Drizzle, 7 г",
+    "en": "Dr. Oetker Drizzle decoration, 7 g",
+    "ru": "Dr. Oetker посыпка Drizzle, 7 г",
+    "pl": "Dr. Oetker posypka Drizzle, 7 g"
+   }
+  },
+  "dr-oetker-limonna-kyslota": {
+   "name": {
+    "uk": "Dr. Oetker лимонна кислота",
+    "en": "Dr. Oetker citric acid",
+    "ru": "Dr. Oetker лимонная кислота",
+    "pl": "Dr. Oetker kwasek cytrynowy"
+   }
+  },
+  "dr-oetker-vanylny-zucker": {
+   "name": {
+    "uk": "Dr. Oetker ванільний цукор",
+    "en": "Dr. Oetker vanilla sugar",
+    "ru": "Dr. Oetker ванильный сахар",
+    "pl": "Dr. Oetker cukier waniliowy"
+   }
+  },
+  "dr-oetker-babechki-z-chocolate-250g": {
+   "name": {
+    "uk": "Dr. Oetker суміш для бабки з шоколадом, 250 г",
+    "en": "Dr. Oetker babka cake mix with chocolate, 250 g",
+    "ru": "Dr. Oetker смесь для бабки с шоколадом, 250 г",
+    "pl": "Dr. Oetker babka czekoladowa, 250 g"
+   }
+  },
+  "dr-oetker-babichki-z-vanil-i-chokolade-250g": {
+   "name": {
+    "uk": "Dr. Oetker суміш для бабки ваніль-шоколад, 250 г",
+    "en": "Dr. Oetker babka cake mix, vanilla & chocolate, 250 g",
+    "ru": "Dr. Oetker смесь для бабки ваниль-шоколад, 250 г",
+    "pl": "Dr. Oetker babka waniliowo-czekoladowa, 250 g"
+   }
+  },
+  "lymonna-kyslota-50g": {
+   "name": {
+    "uk": "Лимонна кислота, 50 г",
+    "en": "Citric acid, 50 g",
+    "ru": "Лимонная кислота, 50 г",
+    "pl": "Kwasek cytrynowy, 50 g"
+   }
+  },
+  "lietuvos-kepejas-bread": {
+   "name": {
+    "uk": "Lietuvos Kepėjas хліб",
+    "en": "Lietuvos Kepėjas bread",
+    "ru": "Lietuvos Kepėjas хлеб",
+    "pl": "Lietuvos Kepėjas chleb"
+   }
+  },
+  "mylo-szczedro-200g-folia": {
+   "name": {
+    "uk": "Szczedro мило, 200 г (у плівці)",
+    "en": "Szczedro soap, 200 g (film-wrapped)",
+    "ru": "Szczedro мыло, 200 г (в плёнке)",
+    "pl": "Szczedro mydło, 200 g (w folii)"
+   }
+  }
+ }
+}

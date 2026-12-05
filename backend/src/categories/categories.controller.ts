@@ -1,17 +1,20 @@
-import { Controller, Get, Param } from '@nestjs/common';
+import { Controller, Get, Param, Query } from '@nestjs/common';
+import { DataService } from '../data/data.service';
 import { CategoriesService } from './categories.service';
 
 @Controller('categories')
 export class CategoriesController {
   constructor(private readonly categoriesService: CategoriesService) {}
 
+  /** GET /categories?lang=uk|en|ru|pl */
   @Get()
-  async findAll() {
-    return this.categoriesService.findAll();
+  findAll(@Query('lang') lang?: string) {
+    return this.categoriesService.findAll(DataService.parseLang(lang));
   }
 
-  @Get(':id')
-  async findOne(@Param('id') id: string) {
-    return this.categoriesService.findOne(parseInt(id));
+  /** Accepts a section slug (e.g. "frozen") or numeric id. */
+  @Get(':slug')
+  findOne(@Param('slug') slug: string, @Query('lang') lang?: string) {
+    return this.categoriesService.findOne(slug, DataService.parseLang(lang));
   }
 }

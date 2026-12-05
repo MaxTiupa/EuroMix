@@ -1,11 +1,11 @@
 # Dependencies
 node_modules/
-package-lock.json
 yarn.lock
 pnpm-lock.yaml
 
 # IDE
 .vscode/
+.claude/settings.local.json
 .idea/
 *.swp
 *.swo
@@ -38,3 +38,6 @@ Thumbs.db
 .cache/
 tmp/
 temp/
+
+# Frontend dev config has no secrets — keep it in git
+!frontend/.env
