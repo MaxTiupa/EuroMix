@@ -1,0 +1,16 @@
+{
+  "name": "euromix",
+  "version": "1.0.0",
+  "description": "EuroMix - E-commerce platform",
+  "private": true,
+  "scripts": {
+    "backend:dev": "cd backend && npm run start:dev",
+    "backend:build": "cd backend && npm run build",
+    "frontend:dev": "cd frontend && npm start",
+    "frontend:build": "cd frontend && npm run build",
+    "scraper": "node scripts/scraper.js"
+  },
+  "keywords": ["ecommerce", "euromix"],
+  "author": "EuroMix Dev",
+  "license": "MIT"
+}
